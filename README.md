@@ -1,7 +1,5 @@
 # AdaQC: Hardware-adaptive quantum chemistry on GPUs
 
-> **Status:** this repository is being prepared for its first release (1.0). `run.sh` has been tested on a simulated computer, but not yet on a GPU.
-
 AdaQC runs DFT, DF-MP2, and double-hybrid calculations on a single NVIDIA GPU. It is built on [PySCF](https://github.com/pyscf/pyscf) and [GPU4PySCF](https://github.com/pyscf/gpu4pyscf). It measures the speed and free memory of your GPU, then chooses the precision, exchange algorithm, and memory use for each task. Your functional and basis set are never changed.
 
 ## Benchmark results
