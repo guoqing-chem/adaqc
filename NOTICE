@@ -1,0 +1,32 @@
+Required Notice: Copyright 2026 Guoqing Zhang
+
+AdaQC is free for academic and other noncommercial use under the PolyForm
+Noncommercial License 1.0.0 (see LICENSE). Commercial use needs a separate paid
+license from the author, z.guoqing@outlook.com.
+
+The license covers everything in this folder, including the contents of
+algorithm/adaqc-1.0.tar.gz, except for the parts by others listed below.
+
+
+JoltQC
+  Location:   third_party/JoltQC inside algorithm/adaqc-1.0.tar.gz
+  Source:     https://github.com/ByteDance-Seed/JoltQC
+              commit fd55a75e12887b60dc3a22645a589716c415e9a3
+  Copyright:  2025 ByteDance Inc., with parts adapted from GPU4PySCF,
+              copyright 2021-2025 The PySCF Developers
+  License:    Apache License 2.0 (LICENSE file in the same folder)
+  Changes:    jqc/pyscf/rks.py also accepts a one-dimensional array of
+              exchange-correlation energies. The folders .github, benchmarks,
+              and examples are not included. Nothing else was changed.
+
+Ubiquitin structure
+  Location:   tasks/ubiquitin.xyz
+  Source:     Williams-Young et al., Front. Chem. 2020, 8, 581058, Data Sheet 1
+  License:    Creative Commons Attribution 4.0 (CC BY 4.0)
+
+Other structures
+  The second line of each file in tasks/ names the source of its coordinates.
+
+
+PySCF, GPU4PySCF, CuPy, and the NVIDIA CUDA libraries are not part of this
+folder. run.sh installs them from PyPI under their own licenses.
