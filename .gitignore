@@ -1,0 +1,10 @@
+# Software installed by run.sh
+.adaqc/
+
+# Your own results and the kernels compiled on your computer
+output/results/*
+!output/results/.gitkeep
+kernels/*/*
+!kernels/*/.gitkeep
+
+.DS_Store

@@ -1,0 +1,20 @@
+The PySCF output of this calculation was not saved, because the calculation ended early.
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = supra_cpp10_c60_df_dft_wb97m_v_def2_tzvp
+xyz = supra_cpp10_c60.xyz
+method = df-dft
+xc = wb97m-v
+basis = def2-tzvp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 160
+basis_functions = 3960
+status = out_of_memory
+failure = process killed by the operating system, out of host memory
+exchange = density-fitted
+time_s = 1722.196

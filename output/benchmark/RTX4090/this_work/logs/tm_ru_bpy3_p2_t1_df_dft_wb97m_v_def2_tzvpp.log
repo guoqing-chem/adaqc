@@ -1,0 +1,2099 @@
+System: uname_result(system='Linux', release='6.8.0-138-generic', version='#138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC ', machine='x86_64')  Threads 255
+Python 3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]
+numpy 2.1.0  scipy 1.18.0  h5py 3.16.0
+Date: Fri Dec 11 12:58:12 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.12/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.0.1
+    CUDA Path /usr/local/cuda
+    CUDA Build Version 13000
+    CUDA Driver Version 13010
+    CUDA Runtime Version 13000
+CUDA toolkit
+    cuSolver (12, 3, 2)
+    cuBLAS 130700
+    cuTENSOR 20900
+Device info
+    Device name b'NVIDIA GeForce RTX 4090'
+    Device global memory 23.52 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.12/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 61
+[INPUT] num. electrons = 260
+[INPUT] charge = 2
+[INPUT] spin (= nelec alpha-beta = 2S) = 2
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 Ru     0.000000000000   0.000000000000   0.000000000000 AA    0.000000000000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT]  2 N      2.053862356600   0.160230396600   0.000000000000 AA    3.881237351528   0.302791566404   0.000000000000 Bohr   0.0
+[INPUT]  3 C      2.729432175400   1.682914139200   0.000000000000 AA    5.157879287082   3.180246814246   0.000000000000 Bohr   0.0
+[INPUT]  4 C      3.959797974600   2.375878784800   0.000000000000 AA    7.482933680601   4.489760208436   0.000000000000 Bohr   0.0
+[INPUT]  5 C      5.204305909500   1.753624817300   0.000000000000 AA    9.834712837410   3.313870629937   0.000000000000 Bohr   0.0
+[INPUT]  6 C      5.275016587700   0.381837661800   0.000000000000 AA    9.968336653291   0.721568604846   0.000000000000 Bohr   0.0
+[INPUT]  7 C      4.065863991800  -0.318198051500   0.000000000000 AA    7.683369404233  -0.601307170705   0.000000000000 Bohr   0.0
+[INPUT]  8 H      4.020951701000   3.444129795400   0.000000000000 AA    7.598497474994   6.508462050760   0.000000000000 Bohr   0.0
+[INPUT]  9 H      6.135857601600   2.280038575700   0.000000000000 AA   11.595090406355   4.308648461516   0.000000000000 Bohr   0.0
+[INPUT] 10 H      6.251538417300  -0.055546741500   0.000000000000 AA   11.813695465894  -0.104968128547   0.000000000000 Bohr   0.0
+[INPUT] 11 H      4.213502676400  -1.377963506200   0.000000000000 AA    7.962366083518  -2.603973636363   0.000000000000 Bohr   0.0
+[INPUT] 12 N      0.160230396600   2.053862356600   0.000000000000 AA    0.302791566404   3.881237351528   0.000000000000 Bohr   0.0
+[INPUT] 13 C      1.682914139200   2.729432175400   0.000000000000 AA    3.180246814246   5.157879287082   0.000000000000 Bohr   0.0
+[INPUT] 14 C      2.375878784800   3.959797974600   0.000000000000 AA    4.489760208436   7.482933680601   0.000000000000 Bohr   0.0
+[INPUT] 15 C      1.753624817300   5.204305909500   0.000000000000 AA    3.313870629937   9.834712837410   0.000000000000 Bohr   0.0
+[INPUT] 16 C      0.381837661800   5.275016587700   0.000000000000 AA    0.721568604846   9.968336653291   0.000000000000 Bohr   0.0
+[INPUT] 17 C     -0.318198051500   4.065863991800   0.000000000000 AA   -0.601307170705   7.683369404233   0.000000000000 Bohr   0.0
+[INPUT] 18 H      3.444129795400   4.020951701000   0.000000000000 AA    6.508462050760   7.598497474994   0.000000000000 Bohr   0.0
+[INPUT] 19 H      2.280038575700   6.135857601600   0.000000000000 AA    4.308648461516  11.595090406355   0.000000000000 Bohr   0.0
+[INPUT] 20 H     -0.055546741500   6.251538417300   0.000000000000 AA   -0.104968128547  11.813695465894   0.000000000000 Bohr   0.0
+[INPUT] 21 H     -1.377963506200   4.213502676400   0.000000000000 AA   -2.603973636363   7.962366083518   0.000000000000 Bohr   0.0
+[INPUT] 22 N     -2.053862356600   0.000000000000   0.160230396600 AA   -3.881237351528   0.000000000000   0.302791566404 Bohr   0.0
+[INPUT] 23 C     -2.729432175400   0.000000000000   1.682914139200 AA   -5.157879287082   0.000000000000   3.180246814246 Bohr   0.0
+[INPUT] 24 C     -3.959797974600   0.000000000000   2.375878784800 AA   -7.482933680601   0.000000000000   4.489760208436 Bohr   0.0
+[INPUT] 25 C     -5.204305909500   0.000000000000   1.753624817300 AA   -9.834712837410   0.000000000000   3.313870629937 Bohr   0.0
+[INPUT] 26 C     -5.275016587700   0.000000000000   0.381837661800 AA   -9.968336653291   0.000000000000   0.721568604846 Bohr   0.0
+[INPUT] 27 C     -4.065863991800   0.000000000000  -0.318198051500 AA   -7.683369404233   0.000000000000  -0.601307170705 Bohr   0.0
+[INPUT] 28 H     -4.020951701000   0.000000000000   3.444129795400 AA   -7.598497474994   0.000000000000   6.508462050760 Bohr   0.0
+[INPUT] 29 H     -6.135857601600   0.000000000000   2.280038575700 AA  -11.595090406355   0.000000000000   4.308648461516 Bohr   0.0
+[INPUT] 30 H     -6.251538417300   0.000000000000  -0.055546741500 AA  -11.813695465894   0.000000000000  -0.104968128547 Bohr   0.0
+[INPUT] 31 H     -4.213502676400   0.000000000000  -1.377963506200 AA   -7.962366083518   0.000000000000  -2.603973636363 Bohr   0.0
+[INPUT] 32 N     -0.160230396600   0.000000000000   2.053862356600 AA   -0.302791566404   0.000000000000   3.881237351528 Bohr   0.0
+[INPUT] 33 C     -1.682914139200   0.000000000000   2.729432175400 AA   -3.180246814246   0.000000000000   5.157879287082 Bohr   0.0
+[INPUT] 34 C     -2.375878784800   0.000000000000   3.959797974600 AA   -4.489760208436   0.000000000000   7.482933680601 Bohr   0.0
+[INPUT] 35 C     -1.753624817300   0.000000000000   5.204305909500 AA   -3.313870629937   0.000000000000   9.834712837410 Bohr   0.0
+[INPUT] 36 C     -0.381837661800   0.000000000000   5.275016587700 AA   -0.721568604846   0.000000000000   9.968336653291 Bohr   0.0
+[INPUT] 37 C      0.318198051500   0.000000000000   4.065863991800 AA    0.601307170705   0.000000000000   7.683369404233 Bohr   0.0
+[INPUT] 38 H     -3.444129795400   0.000000000000   4.020951701000 AA   -6.508462050760   0.000000000000   7.598497474994 Bohr   0.0
+[INPUT] 39 H     -2.280038575700   0.000000000000   6.135857601600 AA   -4.308648461516   0.000000000000  11.595090406355 Bohr   0.0
+[INPUT] 40 H      0.055546741500   0.000000000000   6.251538417300 AA    0.104968128547   0.000000000000  11.813695465894 Bohr   0.0
+[INPUT] 41 H      1.377963506200   0.000000000000   4.213502676400 AA    2.603973636363   0.000000000000   7.962366083518 Bohr   0.0
+[INPUT] 42 N      0.000000000000  -2.053862356600  -0.160230396600 AA    0.000000000000  -3.881237351528  -0.302791566404 Bohr   0.0
+[INPUT] 43 C      0.000000000000  -2.729432175400  -1.682914139200 AA    0.000000000000  -5.157879287082  -3.180246814246 Bohr   0.0
+[INPUT] 44 C      0.000000000000  -3.959797974600  -2.375878784800 AA    0.000000000000  -7.482933680601  -4.489760208436 Bohr   0.0
+[INPUT] 45 C      0.000000000000  -5.204305909500  -1.753624817300 AA    0.000000000000  -9.834712837410  -3.313870629937 Bohr   0.0
+[INPUT] 46 C      0.000000000000  -5.275016587700  -0.381837661800 AA    0.000000000000  -9.968336653291  -0.721568604846 Bohr   0.0
+[INPUT] 47 C      0.000000000000  -4.065863991800   0.318198051500 AA    0.000000000000  -7.683369404233   0.601307170705 Bohr   0.0
+[INPUT] 48 H      0.000000000000  -4.020951701000  -3.444129795400 AA    0.000000000000  -7.598497474994  -6.508462050760 Bohr   0.0
+[INPUT] 49 H      0.000000000000  -6.135857601600  -2.280038575700 AA    0.000000000000 -11.595090406355  -4.308648461516 Bohr   0.0
+[INPUT] 50 H      0.000000000000  -6.251538417300   0.055546741500 AA    0.000000000000 -11.813695465894   0.104968128547 Bohr   0.0
+[INPUT] 51 H      0.000000000000  -4.213502676400   1.377963506200 AA    0.000000000000  -7.962366083518   2.603973636363 Bohr   0.0
+[INPUT] 52 N      0.000000000000  -0.160230396600  -2.053862356600 AA    0.000000000000  -0.302791566404  -3.881237351528 Bohr   0.0
+[INPUT] 53 C      0.000000000000  -1.682914139200  -2.729432175400 AA    0.000000000000  -3.180246814246  -5.157879287082 Bohr   0.0
+[INPUT] 54 C      0.000000000000  -2.375878784800  -3.959797974600 AA    0.000000000000  -4.489760208436  -7.482933680601 Bohr   0.0
+[INPUT] 55 C      0.000000000000  -1.753624817300  -5.204305909500 AA    0.000000000000  -3.313870629937  -9.834712837410 Bohr   0.0
+[INPUT] 56 C      0.000000000000  -0.381837661800  -5.275016587700 AA    0.000000000000  -0.721568604846  -9.968336653291 Bohr   0.0
+[INPUT] 57 C      0.000000000000   0.318198051500  -4.065863991800 AA    0.000000000000   0.601307170705  -7.683369404233 Bohr   0.0
+[INPUT] 58 H      0.000000000000  -3.444129795400  -4.020951701000 AA    0.000000000000  -6.508462050760  -7.598497474994 Bohr   0.0
+[INPUT] 59 H      0.000000000000  -2.280038575700  -6.135857601600 AA    0.000000000000  -4.308648461516 -11.595090406355 Bohr   0.0
+[INPUT] 60 H      0.000000000000   0.055546741500  -6.251538417300 AA    0.000000000000   0.104968128547 -11.813695465894 Bohr   0.0
+[INPUT] 61 H      0.000000000000   1.377963506200  -4.213502676400 AA    0.000000000000   2.603973636363  -7.962366083518 Bohr   0.0
+
+nuclear repulsion = 3957.17007310736
+number of shells = 556
+number of NR pGTOs = 2116
+number of NR cGTOs = 1508
+basis = def2-tzvpp
+ecp = {'Ru': 'def2-tzvpp'}
+CPU time:        12.72
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70e89ef789a0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70e89efc4860>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70e89ef789a0>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70e89efc4860>
+small_rho_cutoff = 0
+Overwritten attributes  get_jk get_k get_j get_veff  of <class 'gpu4pyscf.df.df_jk.DFUKS'>
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 764672
+tot grids = 253696
+vj = False and vk = True take 1114.162 sec
+vj = False and vk = True take 1207.054 sec
+init E= -1570.02463738512
+alpha HOMO = -0.598222782266  LUMO = -0.598222782265
+beta HOMO = -0.635657512294  LUMO = -0.594703602665
+
+WARN: HOMO -0.598222782265886 >= LUMO -0.598222782265116
+
+vj = False and vk = True take 4.446 sec
+vj = False and vk = True take 3.729 sec
+cycle= 1 E= -1566.60159732966  delta_E= 3.42  |g|= 4.65  |ddm|= 6.68
+alpha HOMO = -0.0398402244246  LUMO = -0.0385359862667
+beta HOMO = -0.0431989554173  LUMO = -0.0393095421905
+
+WARN: HOMO -0.0398402244246231 >= LUMO -0.0393095421904866
+
+vj = False and vk = True take 5.184 sec
+vj = False and vk = True take 4.399 sec
+cycle= 2 E= -1334.75601326336  delta_E=  232  |g|= 15.8  |ddm|=  727
+alpha HOMO = -0.224031902022  LUMO = -0.215501069397
+beta HOMO = -0.229167038026  LUMO = -0.226344599579
+
+WARN: HOMO -0.224031902022375 >= LUMO -0.226344599579111
+
+vj = False and vk = True take 4.490 sec
+vj = False and vk = True take 3.709 sec
+cycle= 3 E= -1546.92552098826  delta_E= -212  |g|= 6.89  |ddm|=  727
+alpha HOMO = -0.423650119263  LUMO = -0.418244735979
+beta HOMO = -0.460956686869  LUMO = -0.412810612981
+  HOMO = -0.423650119263079  LUMO = -0.418244735978625  gap/eV = 0.14709
+vj = False and vk = True take 4.477 sec
+vj = False and vk = True take 3.711 sec
+cycle= 4 E= -1570.13504321485  delta_E= -23.2  |g|= 4.01  |ddm|= 6.38
+alpha HOMO = -0.519023530829  LUMO = -0.502201441166
+beta HOMO = -0.524235609154  LUMO = -0.518395156227
+
+WARN: HOMO -0.519023530828755 >= LUMO -0.518395156226743
+
+vj = False and vk = True take 4.190 sec
+vj = False and vk = True take 3.419 sec
+cycle= 5 E= -1573.34171234084  delta_E= -3.21  |g|= 3.11  |ddm|= 2.42
+alpha HOMO = -0.492817077276  LUMO = -0.373661033599
+beta HOMO = -0.4459091641  LUMO = -0.427013854066
+  HOMO = -0.445909164100301  LUMO = -0.427013854066491  gap/eV = 0.51417
+vj = False and vk = True take 4.080 sec
+vj = False and vk = True take 3.346 sec
+cycle= 6 E= -1574.64998772146  delta_E= -1.31  |g|= 2.72  |ddm|= 1.95
+alpha HOMO = -0.431481812574  LUMO = -0.420294548954
+beta HOMO = -0.447728883372  LUMO = -0.39926930785
+  HOMO = -0.431481812574183  LUMO = -0.420294548954177  gap/eV = 0.30442
+vj = False and vk = True take 3.908 sec
+vj = False and vk = True take 3.179 sec
+cycle= 7 E= -1575.7231019624  delta_E= -1.07  |g|= 2.37  |ddm|= 1.31
+alpha HOMO = -0.422280544119  LUMO = -0.327217302232
+beta HOMO = -0.411685356091  LUMO = -0.405983761322
+  HOMO = -0.411685356091376  LUMO = -0.405983761322475  gap/eV = 0.15515
+vj = False and vk = True take 3.840 sec
+vj = False and vk = True take 3.139 sec
+cycle= 8 E= -1577.03927588117  delta_E= -1.32  |g|= 1.67  |ddm|= 1.14
+alpha HOMO = -0.408269751923  LUMO = -0.311788428448
+beta HOMO = -0.398726546141  LUMO = -0.340894124354
+  HOMO = -0.398726546141372  LUMO = -0.340894124354147  gap/eV = 1.57370
+vj = False and vk = True take 3.990 sec
+vj = False and vk = True take 3.264 sec
+cycle= 9 E= -1577.87977059737  delta_E= -0.84  |g|= 1.02  |ddm|= 1.58
+alpha HOMO = -0.38923823232  LUMO = -0.271965298462
+beta HOMO = -0.379275337873  LUMO = -0.344170515032
+  HOMO = -0.379275337873334  LUMO = -0.344170515032344  gap/eV = 0.95525
+vj = False and vk = True take 3.794 sec
+vj = False and vk = True take 3.132 sec
+cycle= 10 E= -1578.23414182535  delta_E= -0.354  |g|= 0.527  |ddm|= 1.04
+alpha HOMO = -0.371664751805  LUMO = -0.310222036323
+beta HOMO = -0.363862044859  LUMO = -0.316750703361
+  HOMO = -0.363862044858881  LUMO = -0.316750703361209  gap/eV = 1.28196
+vj = False and vk = True take 3.800 sec
+vj = False and vk = True take 3.078 sec
+cycle= 11 E= -1578.32984809389  delta_E= -0.0957  |g|= 0.316  |ddm|= 0.842
+alpha HOMO = -0.386688681713  LUMO = -0.325788955614
+beta HOMO = -0.37703126731  LUMO = -0.317872993083
+  HOMO = -0.377031267309609  LUMO = -0.325788955614468  gap/eV = 1.39437
+vj = False and vk = True take 3.447 sec
+vj = False and vk = True take 2.808 sec
+cycle= 12 E= -1578.37484842136  delta_E= -0.045  |g|= 0.173  |ddm|= 0.452
+alpha HOMO = -0.391618010307  LUMO = -0.325576504429
+beta HOMO = -0.385686876065  LUMO = -0.319203977127
+  HOMO = -0.385686876064947  LUMO = -0.325576504429134  gap/eV = 1.63569
+vj = False and vk = True take 3.227 sec
+vj = False and vk = True take 2.654 sec
+cycle= 13 E= -1578.39544216801  delta_E= -0.0206  |g|= 0.137  |ddm|= 0.259
+alpha HOMO = -0.395980922339  LUMO = -0.323570818866
+beta HOMO = -0.394204482618  LUMO = -0.323060259119
+  HOMO = -0.394204482617736  LUMO = -0.323570818865629  gap/eV = 1.92204
+vj = False and vk = True take 5.644 sec
+vj = False and vk = True take 4.852 sec
+cycle= 14 E= -1578.41475261381  delta_E= -0.0193  |g|= 0.121  |ddm|= 0.232
+alpha HOMO = -0.398243024901  LUMO = -0.327815014705
+beta HOMO = -0.401470618622  LUMO = -0.325384600224
+  HOMO = -0.398243024900978  LUMO = -0.327815014705187  gap/eV = 1.91644
+vj = False and vk = True take 3.975 sec
+vj = False and vk = True take 3.225 sec
+cycle= 15 E= -1578.42830903629  delta_E= -0.0136  |g|= 0.128  |ddm|= 0.175
+alpha HOMO = -0.399082583827  LUMO = -0.327987048332
+beta HOMO = -0.399445729678  LUMO = -0.324974393359
+  HOMO = -0.399082583826677  LUMO = -0.327987048331767  gap/eV = 1.93461
+vj = False and vk = True take 3.642 sec
+vj = False and vk = True take 2.894 sec
+cycle= 16 E= -1578.4337122317  delta_E= -0.0054  |g|= 0.135  |ddm|= 0.092
+alpha HOMO = -0.401001335731  LUMO = -0.327812717768
+beta HOMO = -0.405798412116  LUMO = -0.323105368147
+  HOMO = -0.401001335731376  LUMO = -0.327812717768181  gap/eV = 1.99156
+vj = False and vk = True take 3.863 sec
+vj = False and vk = True take 3.121 sec
+cycle= 17 E= -1578.4281095204  delta_E= 0.0056  |g|= 0.104  |ddm|= 0.14
+alpha HOMO = -0.405021993055  LUMO = -0.319424172902
+beta HOMO = -0.414134242029  LUMO = -0.323847727447
+  HOMO = -0.40502199305539  LUMO = -0.323847727446619  gap/eV = 2.20886
+vj = False and vk = True take 4.181 sec
+vj = False and vk = True take 3.432 sec
+cycle= 18 E= -1578.41629437772  delta_E= 0.0118  |g|= 0.097  |ddm|= 0.267
+alpha HOMO = -0.404197038507  LUMO = -0.310669314856
+beta HOMO = -0.423680594815  LUMO = -0.324329813691
+  HOMO = -0.404197038506793  LUMO = -0.324329813690678  gap/eV = 2.17330
+vj = False and vk = True take 4.033 sec
+vj = False and vk = True take 3.280 sec
+cycle= 19 E= -1578.41119208889  delta_E= 0.0051  |g|= 0.0918  |ddm|= 0.187
+alpha HOMO = -0.40736774694  LUMO = -0.302846865887
+beta HOMO = -0.427557173841  LUMO = -0.324907422239
+  HOMO = -0.407367746939698  LUMO = -0.324907422239437  gap/eV = 2.24386
+vj = False and vk = True take 4.201 sec
+vj = False and vk = True take 3.430 sec
+cycle= 20 E= -1578.40816897437  delta_E= 0.00302  |g|=  0.1  |ddm|= 0.266
+alpha HOMO = -0.408202246077  LUMO = -0.30091707642
+beta HOMO = -0.43213496014  LUMO = -0.326097385094
+  HOMO = -0.408202246077323  LUMO = -0.326097385094118  gap/eV = 2.23419
+vj = False and vk = True take 3.768 sec
+vj = False and vk = True take 3.022 sec
+cycle= 21 E= -1578.40906678653  delta_E= -0.000898  |g|= 0.101  |ddm|= 0.105
+alpha HOMO = -0.408207578971  LUMO = -0.302360651799
+beta HOMO = -0.432945840219  LUMO = -0.326435796905
+  HOMO = -0.408207578970702  LUMO = -0.326435796905394  gap/eV = 2.22512
+vj = False and vk = True take 3.300 sec
+vj = False and vk = True take 2.581 sec
+cycle= 22 E= -1578.41019821949  delta_E= -0.00113  |g|= 0.0979  |ddm|= 0.0409
+alpha HOMO = -0.410598177913  LUMO = -0.306219470751
+beta HOMO = -0.426061971044  LUMO = -0.331409385404
+  HOMO = -0.410598177913204  LUMO = -0.331409385403694  gap/eV = 2.15484
+vj = False and vk = True take 3.993 sec
+vj = False and vk = True take 3.241 sec
+cycle= 23 E= -1578.42288828575  delta_E= -0.0127  |g|= 0.084  |ddm|= 0.181
+alpha HOMO = -0.4121170401  LUMO = -0.310628897866
+beta HOMO = -0.426119630088  LUMO = -0.330950275721
+  HOMO = -0.412117040099865  LUMO = -0.330950275720728  gap/eV = 2.20866
+vj = False and vk = True take 3.868 sec
+vj = False and vk = True take 3.110 sec
+cycle= 24 E= -1578.43155870085  delta_E= -0.00867  |g|= 0.0874  |ddm|= 0.124
+alpha HOMO = -0.416728823554  LUMO = -0.346500351833
+beta HOMO = -0.44444128595  LUMO = -0.344968059418
+  HOMO = -0.416728823553722  LUMO = -0.346500351832788  gap/eV = 1.91101
+vj = False and vk = True take 4.694 sec
+vj = False and vk = True take 3.915 sec
+cycle= 25 E= -1578.47490501264  delta_E= -0.0433  |g|= 0.12  |ddm|= 0.616
+alpha HOMO = -0.405705148862  LUMO = -0.33121605676
+beta HOMO = -0.421615171207  LUMO = -0.339454386828
+  HOMO = -0.405705148862322  LUMO = -0.339454386827875  gap/eV = 1.80278
+vj = False and vk = True take 4.289 sec
+vj = False and vk = True take 3.526 sec
+cycle= 26 E= -1578.46126321743  delta_E= 0.0136  |g|= 0.0874  |ddm|= 0.289
+alpha HOMO = -0.410502245263  LUMO = -0.330033851058
+beta HOMO = -0.425020568919  LUMO = -0.339871872393
+  HOMO = -0.410502245262953  LUMO = -0.339871872393375  gap/eV = 1.92195
+vj = False and vk = True take 5.648 sec
+vj = False and vk = True take 4.856 sec
+cycle= 27 E= -1578.47246221602  delta_E= -0.0112  |g|= 0.0969  |ddm|= 0.155
+alpha HOMO = -0.414465540594  LUMO = -0.326010908455
+beta HOMO = -0.425566661366  LUMO = -0.33968209566
+  HOMO = -0.414465540594301  LUMO = -0.339682095659599  gap/eV = 2.03496
+vj = False and vk = True take 3.638 sec
+vj = False and vk = True take 2.903 sec
+cycle= 28 E= -1578.47694361216  delta_E= -0.00448  |g|= 0.105  |ddm|= 0.0911
+alpha HOMO = -0.414495722131  LUMO = -0.324034216855
+beta HOMO = -0.423668581062  LUMO = -0.338413553428
+  HOMO = -0.414495722130675  LUMO = -0.338413553427533  gap/eV = 2.07030
+vj = False and vk = True take 3.686 sec
+vj = False and vk = True take 2.939 sec
+cycle= 29 E= -1578.47007427278  delta_E= 0.00687  |g|= 0.103  |ddm|= 0.0984
+alpha HOMO = -0.417502530704  LUMO = -0.320714029973
+beta HOMO = -0.425382177032  LUMO = -0.335799250458
+  HOMO = -0.417502530703834  LUMO = -0.335799250457758  gap/eV = 2.22326
+vj = False and vk = True take 3.913 sec
+vj = False and vk = True take 3.160 sec
+cycle= 30 E= -1578.46606822398  delta_E= 0.00401  |g|= 0.0926  |ddm|= 0.151
+alpha HOMO = -0.420751735129  LUMO = -0.319791469177
+beta HOMO = -0.438761227932  LUMO = -0.333401241675
+  HOMO = -0.420751735128607  LUMO = -0.333401241675463  gap/eV = 2.37693
+vj = False and vk = True take 4.137 sec
+vj = False and vk = True take 3.380 sec
+cycle= 31 E= -1578.47358564222  delta_E= -0.00752  |g|= 0.0655  |ddm|= 0.22
+alpha HOMO = -0.421453666745  LUMO = -0.315396485637
+beta HOMO = -0.445881125099  LUMO = -0.328284228784
+  HOMO = -0.421453666744881  LUMO = -0.328284228783604  gap/eV = 2.53527
+vj = False and vk = True take 4.245 sec
+vj = False and vk = True take 3.481 sec
+cycle= 32 E= -1578.47830723803  delta_E= -0.00472  |g|= 0.0529  |ddm|= 0.264
+alpha HOMO = -0.422365395415  LUMO = -0.321555503597
+beta HOMO = -0.446040737498  LUMO = -0.325733293052
+  HOMO = -0.422365395414552  LUMO = -0.325733293051895  gap/eV = 2.62949
+vj = False and vk = True take 3.897 sec
+vj = False and vk = True take 3.138 sec
+cycle= 33 E= -1578.48230661724  delta_E= -0.004  |g|= 0.0346  |ddm|= 0.137
+alpha HOMO = -0.421165417454  LUMO = -0.318146120585
+beta HOMO = -0.446161982584  LUMO = -0.32474090917
+  HOMO = -0.421165417453507  LUMO = -0.324740909169791  gap/eV = 2.62384
+vj = False and vk = True take 3.828 sec
+vj = False and vk = True take 3.060 sec
+cycle= 34 E= -1578.48317054556  delta_E= -0.000864  |g|= 0.0571  |ddm|= 0.119
+alpha HOMO = -0.422535343189  LUMO = -0.309088060162
+beta HOMO = -0.44719108857  LUMO = -0.318379992764
+  HOMO = -0.422535343188862  LUMO = -0.318379992764008  gap/eV = 2.83421
+vj = False and vk = True take 3.920 sec
+vj = False and vk = True take 3.153 sec
+cycle= 35 E= -1578.48377296217  delta_E= -0.000602  |g|= 0.0635  |ddm|= 0.141
+alpha HOMO = -0.424468519682  LUMO = -0.314844301023
+beta HOMO = -0.44891544395  LUMO = -0.322005226976
+  HOMO = -0.424468519682308  LUMO = -0.322005226976088  gap/eV = 2.78817
+vj = False and vk = True take 3.778 sec
+vj = False and vk = True take 3.019 sec
+cycle= 36 E= -1578.48407502434  delta_E= -0.000302  |g|= 0.036  |ddm|= 0.105
+alpha HOMO = -0.424259147871  LUMO = -0.319952639833
+beta HOMO = -0.448379142981  LUMO = -0.325913757622
+  HOMO = -0.424259147870826  LUMO = -0.325913757622372  gap/eV = 2.67611
+vj = False and vk = True take 3.731 sec
+vj = False and vk = True take 3.014 sec
+cycle= 37 E= -1578.48668183407  delta_E= -0.00261  |g|= 0.0403  |ddm|= 0.106
+alpha HOMO = -0.424367596658  LUMO = -0.323345380917
+beta HOMO = -0.447244371565  LUMO = -0.330112376288
+  HOMO = -0.42436759665792  LUMO = -0.330112376288341  gap/eV = 2.56482
+vj = False and vk = True take 3.682 sec
+vj = False and vk = True take 2.934 sec
+cycle= 38 E= -1578.48956822917  delta_E= -0.00289  |g|= 0.036  |ddm|= 0.0934
+alpha HOMO = -0.424305011311  LUMO = -0.323297892858
+beta HOMO = -0.447755565203  LUMO = -0.330085245013
+  HOMO = -0.424305011311153  LUMO = -0.330085245013455  gap/eV = 2.56385
+vj = False and vk = True take 3.035 sec
+vj = False and vk = True take 2.382 sec
+cycle= 39 E= -1578.49001990314  delta_E= -0.000452  |g|= 0.0369  |ddm|= 0.0228
+alpha HOMO = -0.422699018261  LUMO = -0.323998431557
+beta HOMO = -0.445867876681  LUMO = -0.332085418716
+  HOMO = -0.422699018261268  LUMO = -0.332085418715866  gap/eV = 2.46572
+vj = False and vk = True take 5.626 sec
+vj = False and vk = True take 4.827 sec
+cycle= 40 E= -1578.48956509716  delta_E= 0.000455  |g|= 0.0396  |ddm|= 0.0763
+alpha HOMO = -0.422393116949  LUMO = -0.32404621622
+beta HOMO = -0.445809063703  LUMO = -0.33189411676
+  HOMO = -0.42239311694878  LUMO = -0.331894116759506  gap/eV = 2.46260
+vj = False and vk = True take 3.043 sec
+vj = False and vk = True take 2.362 sec
+cycle= 41 E= -1578.48894407413  delta_E= 0.000621  |g|= 0.0378  |ddm|= 0.0245
+alpha HOMO = -0.421531394163  LUMO = -0.323292077376
+beta HOMO = -0.446334268586  LUMO = -0.331875800089
+  HOMO = -0.421531394162759  LUMO = -0.331875800089104  gap/eV = 2.43965
+vj = False and vk = True take 3.554 sec
+vj = False and vk = True take 2.805 sec
+cycle= 42 E= -1578.48830969695  delta_E= 0.000634  |g|= 0.0346  |ddm|= 0.0692
+alpha HOMO = -0.422085228537  LUMO = -0.322670787526
+beta HOMO = -0.44725986837  LUMO = -0.3316709492
+  HOMO = -0.422085228537203  LUMO = -0.331670949199676  gap/eV = 2.46030
+vj = False and vk = True take 3.429 sec
+vj = False and vk = True take 2.676 sec
+cycle= 43 E= -1578.48938895698  delta_E= -0.00108  |g|= 0.0371  |ddm|= 0.0533
+alpha HOMO = -0.421014643663  LUMO = -0.321200231207
+beta HOMO = -0.448762581514  LUMO = -0.33030979986
+  HOMO = -0.421014643662775  LUMO = -0.33030979986024  gap/eV = 2.46820
+vj = False and vk = True take 3.975 sec
+vj = False and vk = True take 3.201 sec
+cycle= 44 E= -1578.49036233548  delta_E= -0.000973  |g|= 0.0317  |ddm|= 0.149
+alpha HOMO = -0.423743061725  LUMO = -0.32140659328
+beta HOMO = -0.447745183653  LUMO = -0.333151230012
+  HOMO = -0.423743061725331  LUMO = -0.333151230012035  gap/eV = 2.46513
+vj = False and vk = True take 3.816 sec
+vj = False and vk = True take 3.073 sec
+cycle= 45 E= -1578.49517027889  delta_E= -0.00481  |g|= 0.0358  |ddm|= 0.133
+alpha HOMO = -0.422936765643  LUMO = -0.321551537907
+beta HOMO = -0.447682800922  LUMO = -0.332664438742
+  HOMO = -0.422936765643378  LUMO = -0.332664438742113  gap/eV = 2.45644
+vj = False and vk = True take 3.156 sec
+vj = False and vk = True take 2.459 sec
+cycle= 46 E= -1578.49502344646  delta_E= 0.000147  |g|= 0.0346  |ddm|= 0.0285
+alpha HOMO = -0.420084782066  LUMO = -0.323966029494
+beta HOMO = -0.447199559283  LUMO = -0.332745415198
+  HOMO = -0.420084782065964  LUMO = -0.332745415198268  gap/eV = 2.37663
+vj = False and vk = True take 3.473 sec
+vj = False and vk = True take 2.743 sec
+cycle= 47 E= -1578.49539136025  delta_E= -0.000368  |g|= 0.0355  |ddm|= 0.0599
+alpha HOMO = -0.421859006562  LUMO = -0.322179108036
+beta HOMO = -0.447854911888  LUMO = -0.333467851702
+  HOMO = -0.421859006561851  LUMO = -0.333467851701697  gap/eV = 2.40525
+vj = False and vk = True take 3.656 sec
+vj = False and vk = True take 2.909 sec
+cycle= 48 E= -1578.49765153226  delta_E= -0.00226  |g|= 0.0423  |ddm|= 0.093
+alpha HOMO = -0.421807430833  LUMO = -0.324116412099
+beta HOMO = -0.448622460815  LUMO = -0.333986831441
+  HOMO = -0.421807430833293  LUMO = -0.333986831440855  gap/eV = 2.38972
+vj = False and vk = True take 3.610 sec
+vj = False and vk = True take 2.886 sec
+cycle= 49 E= -1578.49690620916  delta_E= 0.000745  |g|= 0.0429  |ddm|= 0.0819
+alpha HOMO = -0.424752885795  LUMO = -0.322266449646
+beta HOMO = -0.448260461272  LUMO = -0.333645384041
+  HOMO = -0.424752885794929  LUMO = -0.333645384040781  gap/eV = 2.47916
+vj = False and vk = True take 3.887 sec
+vj = False and vk = True take 3.118 sec
+cycle= 50 E= -1578.49526784379  delta_E= 0.00164  |g|= 0.0473  |ddm|= 0.134
+alpha HOMO = -0.427627140347  LUMO = -0.318495476388
+beta HOMO = -0.448621990869  LUMO = -0.330140281361
+  HOMO = -0.427627140346969  LUMO = -0.330140281360527  gap/eV = 2.65275
+vj = False and vk = True take 4.027 sec
+vj = False and vk = True take 3.265 sec
+cycle= 51 E= -1578.49719216482  delta_E= -0.00192  |g|= 0.0598  |ddm|= 0.181
+alpha HOMO = -0.427742985082  LUMO = -0.319172584794
+beta HOMO = -0.449073402965  LUMO = -0.331049985815
+  HOMO = -0.427742985081803  LUMO = -0.331049985814688  gap/eV = 2.63115
+vj = False and vk = True take 3.423 sec
+vj = False and vk = True take 2.688 sec
+cycle= 52 E= -1578.49602749086  delta_E= 0.00116  |g|= 0.0515  |ddm|= 0.0546
+alpha HOMO = -0.426586268591  LUMO = -0.318159639616
+beta HOMO = -0.448247978731  LUMO = -0.332812040315
+  HOMO = -0.426586268590584  LUMO = -0.332812040314739  gap/eV = 2.55173
+vj = False and vk = True take 5.618 sec
+vj = False and vk = True take 4.817 sec
+cycle= 53 E= -1578.4969984648  delta_E= -0.000971  |g|= 0.0582  |ddm|= 0.0974
+alpha HOMO = -0.427869396691  LUMO = -0.315102312833
+beta HOMO = -0.448800160556  LUMO = -0.327861165799
+  HOMO = -0.427869396691211  LUMO = -0.327861165798904  gap/eV = 2.72136
+vj = False and vk = True take 3.712 sec
+vj = False and vk = True take 2.963 sec
+cycle= 54 E= -1578.4977037498  delta_E= -0.000705  |g|= 0.0732  |ddm|= 0.0976
+alpha HOMO = -0.426949405811  LUMO = -0.317250083813
+beta HOMO = -0.448989928173  LUMO = -0.33251358325
+  HOMO = -0.426949405811341  LUMO = -0.332513583249949  gap/eV = 2.56973
+vj = False and vk = True take 3.907 sec
+vj = False and vk = True take 3.150 sec
+cycle= 55 E= -1578.49987345498  delta_E= -0.00217  |g|= 0.0614  |ddm|= 0.147
+alpha HOMO = -0.424092004379  LUMO = -0.316027212705
+beta HOMO = -0.444940567938  LUMO = -0.335902656368
+  HOMO = -0.424092004379318  LUMO = -0.33590265636826  gap/eV = 2.39975
+vj = False and vk = True take 4.267 sec
+vj = False and vk = True take 3.497 sec
+cycle= 56 E= -1578.5071033281  delta_E= -0.00723  |g|= 0.0506  |ddm|= 0.323
+alpha HOMO = -0.426437216758  LUMO = -0.31364475067
+beta HOMO = -0.445336184069  LUMO = -0.33639041117
+  HOMO = -0.426437216757562  LUMO = -0.336390411169544  gap/eV = 2.45030
+vj = False and vk = True take 3.526 sec
+vj = False and vk = True take 2.802 sec
+cycle= 57 E= -1578.51197530419  delta_E= -0.00487  |g|= 0.0566  |ddm|= 0.085
+alpha HOMO = -0.425313923563  LUMO = -0.31044951558
+beta HOMO = -0.448070866522  LUMO = -0.330639320008
+  HOMO = -0.425313923563172  LUMO = -0.33063932000832  gap/eV = 2.57623
+vj = False and vk = True take 4.359 sec
+vj = False and vk = True take 3.608 sec
+cycle= 58 E= -1578.49293296349  delta_E= 0.019  |g|= 0.0515  |ddm|= 0.425
+alpha HOMO = -0.426320121067  LUMO = -0.310189239678
+beta HOMO = -0.447829000741  LUMO = -0.330446327735
+  HOMO = -0.42632012106717  LUMO = -0.330446327735414  gap/eV = 2.60886
+vj = False and vk = True take 3.725 sec
+vj = False and vk = True take 2.959 sec
+cycle= 59 E= -1578.49279766415  delta_E= 0.000135  |g|= 0.0609  |ddm|= 0.0995
+alpha HOMO = -0.423592074669  LUMO = -0.30098925563
+beta HOMO = -0.448027778565  LUMO = -0.326078597339
+  HOMO = -0.423592074669142  LUMO = -0.326078597339364  gap/eV = 2.65348
+vj = False and vk = True take 3.922 sec
+vj = False and vk = True take 3.187 sec
+cycle= 60 E= -1578.48865141293  delta_E= 0.00415  |g|= 0.0736  |ddm|= 0.175
+alpha HOMO = -0.423980586001  LUMO = -0.294586857076
+beta HOMO = -0.45001616089  LUMO = -0.323132942874
+  HOMO = -0.423980586000686  LUMO = -0.323132942873586  gap/eV = 2.74420
+vj = False and vk = True take 3.850 sec
+vj = False and vk = True take 3.106 sec
+cycle= 61 E= -1578.48672579504  delta_E= 0.00193  |g|= 0.0687  |ddm|= 0.129
+alpha HOMO = -0.42309619053  LUMO = -0.296605203116
+beta HOMO = -0.449314218627  LUMO = -0.323041400842
+  HOMO = -0.423096190529608  LUMO = -0.323041400842273  gap/eV = 2.72263
+vj = False and vk = True take 3.436 sec
+vj = False and vk = True take 2.720 sec
+cycle= 62 E= -1578.48645412772  delta_E= 0.000272  |g|= 0.0624  |ddm|= 0.0545
+alpha HOMO = -0.423140898607  LUMO = -0.30354373513
+beta HOMO = -0.448397416409  LUMO = -0.326692646549
+  HOMO = -0.423140898607117  LUMO = -0.326692646548597  gap/eV = 2.62449
+vj = False and vk = True take 3.905 sec
+vj = False and vk = True take 3.142 sec
+cycle= 63 E= -1578.48967863724  delta_E= -0.00322  |g|= 0.0546  |ddm|= 0.142
+alpha HOMO = -0.421581225212  LUMO = -0.305245734226
+beta HOMO = -0.448064336497  LUMO = -0.327151003816
+  HOMO = -0.421581225212143  LUMO = -0.327151003815595  gap/eV = 2.56958
+vj = False and vk = True take 3.537 sec
+vj = False and vk = True take 2.802 sec
+cycle= 64 E= -1578.48902622474  delta_E= 0.000652  |g|= 0.0513  |ddm|= 0.0698
+alpha HOMO = -0.422146858463  LUMO = -0.319979216018
+beta HOMO = -0.444141273986  LUMO = -0.330561970646
+  HOMO = -0.42214685846253  LUMO = -0.330561970646201  gap/eV = 2.49215
+vj = False and vk = True take 3.911 sec
+vj = False and vk = True take 3.142 sec
+cycle= 65 E= -1578.49183742273  delta_E= -0.00281  |g|= 0.0392  |ddm|= 0.145
+alpha HOMO = -0.421691047223  LUMO = -0.324719327918
+beta HOMO = -0.446206265562  LUMO = -0.329478499098
+  HOMO = -0.421691047222752  LUMO = -0.329478499098413  gap/eV = 2.50923
+vj = False and vk = True take 5.623 sec
+vj = False and vk = True take 4.853 sec
+cycle= 66 E= -1578.49467844237  delta_E= -0.00284  |g|= 0.0302  |ddm|= 0.084
+alpha HOMO = -0.423040120887  LUMO = -0.322197509493
+beta HOMO = -0.446367323591  LUMO = -0.32755980015
+  HOMO = -0.423040120887043  LUMO = -0.327559800150314  gap/eV = 2.59815
+vj = False and vk = True take 3.768 sec
+vj = False and vk = True take 3.036 sec
+cycle= 67 E= -1578.49734639504  delta_E= -0.00267  |g|= 0.0381  |ddm|= 0.117
+alpha HOMO = -0.423857694659  LUMO = -0.321933185303
+beta HOMO = -0.446769277392  LUMO = -0.327506996098
+  HOMO = -0.423857694659475  LUMO = -0.327506996097739  gap/eV = 2.62184
+vj = False and vk = True take 3.248 sec
+vj = False and vk = True take 2.544 sec
+cycle= 68 E= -1578.49676439227  delta_E= 0.000582  |g|= 0.039  |ddm|= 0.04
+alpha HOMO = -0.427753669796  LUMO = -0.320903614224
+beta HOMO = -0.449356780835  LUMO = -0.330670481195
+  HOMO = -0.427753669795825  LUMO = -0.330670481195355  gap/eV = 2.64177
+vj = False and vk = True take 4.047 sec
+vj = False and vk = True take 3.285 sec
+cycle= 69 E= -1578.49856838496  delta_E= -0.0018  |g|= 0.0409  |ddm|= 0.208
+alpha HOMO = -0.428627406037  LUMO = -0.318920933207
+beta HOMO = -0.448178283323  LUMO = -0.33167320284
+  HOMO = -0.428627406036793  LUMO = -0.331673202840074  gap/eV = 2.63826
+vj = False and vk = True take 3.539 sec
+vj = False and vk = True take 2.842 sec
+cycle= 70 E= -1578.4994044318  delta_E= -0.000836  |g|= 0.0452  |ddm|= 0.0762
+alpha HOMO = -0.424251982056  LUMO = -0.316788704714
+beta HOMO = -0.447696738853  LUMO = -0.326985552555
+  HOMO = -0.424251982056129  LUMO = -0.326985552555024  gap/eV = 2.64675
+vj = False and vk = True take 4.169 sec
+vj = False and vk = True take 3.420 sec
+cycle= 71 E= -1578.49467846071  delta_E= 0.00473  |g|= 0.0442  |ddm|= 0.294
+alpha HOMO = -0.426430465007  LUMO = -0.310139054934
+beta HOMO = -0.448410623136  LUMO = -0.325276344763
+  HOMO = -0.426430465007238  LUMO = -0.325276344763446  gap/eV = 2.75254
+vj = False and vk = True take 3.769 sec
+vj = False and vk = True take 3.027 sec
+cycle= 72 E= -1578.49062274818  delta_E= 0.00406  |g|= 0.0498  |ddm|= 0.131
+alpha HOMO = -0.427092568395  LUMO = -0.306966974656
+beta HOMO = -0.448655338178  LUMO = -0.32428164917
+  HOMO = -0.427092568394703  LUMO = -0.32428164916969  gap/eV = 2.79763
+vj = False and vk = True take 3.347 sec
+vj = False and vk = True take 2.638 sec
+cycle= 73 E= -1578.48944142518  delta_E= 0.00118  |g|= 0.0492  |ddm|= 0.0569
+alpha HOMO = -0.427014910128  LUMO = -0.307221617033
+beta HOMO = -0.448374062897  LUMO = -0.324248999899
+  HOMO = -0.427014910127544  LUMO = -0.324248999898853  gap/eV = 2.79640
+vj = False and vk = True take 3.207 sec
+vj = False and vk = True take 2.520 sec
+cycle= 74 E= -1578.48876650454  delta_E= 0.000675  |g|= 0.0467  |ddm|= 0.0444
+alpha HOMO = -0.42056802252  LUMO = -0.318576890376
+beta HOMO = -0.447027181935  LUMO = -0.324968005273
+  HOMO = -0.420568022519741  LUMO = -0.324968005273383  gap/eV = 2.60141
+vj = False and vk = True take 4.166 sec
+vj = False and vk = True take 3.392 sec
+cycle= 75 E= -1578.48992771468  delta_E= -0.00116  |g|= 0.0226  |ddm|= 0.275
+alpha HOMO = -0.422738304078  LUMO = -0.318985117079
+beta HOMO = -0.446875748566  LUMO = -0.325806022049
+  HOMO = -0.422738304078362  LUMO = -0.325806022049176  gap/eV = 2.63766
+vj = False and vk = True take 3.482 sec
+vj = False and vk = True take 2.749 sec
+cycle= 76 E= -1578.49092537989  delta_E= -0.000998  |g|= 0.0221  |ddm|= 0.0594
+alpha HOMO = -0.422958234625  LUMO = -0.323099941111
+beta HOMO = -0.447503436833  LUMO = -0.32604050761
+  HOMO = -0.422958234624863  LUMO = -0.326040507610164  gap/eV = 2.63727
+vj = False and vk = True take 3.698 sec
+vj = False and vk = True take 2.968 sec
+cycle= 77 E= -1578.49096063463  delta_E= -3.53e-05  |g|= 0.0177  |ddm|= 0.101
+alpha HOMO = -0.421090471614  LUMO = -0.325953636674
+beta HOMO = -0.447872057289  LUMO = -0.326289333622
+  HOMO = -0.42109047161375  LUMO = -0.326289333621884  gap/eV = 2.57967
+vj = False and vk = True take 3.644 sec
+vj = False and vk = True take 2.896 sec
+cycle= 78 E= -1578.49118479977  delta_E= -0.000224  |g|= 0.0193  |ddm|= 0.0866
+alpha HOMO = -0.423817301432  LUMO = -0.319257990776
+beta HOMO = -0.448772033162  LUMO = -0.323642569668
+  HOMO = -0.423817301432348  LUMO = -0.323642569667742  gap/eV = 2.72589
+vj = False and vk = True take 5.610 sec
+vj = False and vk = True take 4.829 sec
+cycle= 79 E= -1578.49224027194  delta_E= -0.00106  |g|= 0.0245  |ddm|= 0.134
+alpha HOMO = -0.423769839226  LUMO = -0.320420937854
+beta HOMO = -0.44843869194  LUMO = -0.323919761859
+  HOMO = -0.423769839225531  LUMO = -0.32391976185875  gap/eV = 2.71706
+vj = False and vk = True take 3.455 sec
+vj = False and vk = True take 2.730 sec
+cycle= 80 E= -1578.49351753049  delta_E= -0.00128  |g|= 0.0261  |ddm|= 0.0611
+alpha HOMO = -0.423691607689  LUMO = -0.321983938034
+beta HOMO = -0.447936946566  LUMO = -0.324772062377
+  HOMO = -0.423691607689445  LUMO = -0.32477206237652  gap/eV = 2.69174
+vj = False and vk = True take 3.781 sec
+vj = False and vk = True take 3.032 sec
+cycle= 81 E= -1578.4914359314  delta_E= 0.00208  |g|= 0.0206  |ddm|= 0.124
+alpha HOMO = -0.424016446573  LUMO = -0.320804153803
+beta HOMO = -0.448505132727  LUMO = -0.323714955005
+  HOMO = -0.424016446572924  LUMO = -0.323714955004992  gap/eV = 2.72934
+vj = False and vk = True take 3.734 sec
+vj = False and vk = True take 2.993 sec
+cycle= 82 E= -1578.48994621394  delta_E= 0.00149  |g|= 0.0224  |ddm|= 0.117
+alpha HOMO = -0.424477225097  LUMO = -0.315947585665
+beta HOMO = -0.448965131877  LUMO = -0.322598582012
+  HOMO = -0.424477225096931  LUMO = -0.322598582012427  gap/eV = 2.77226
+vj = False and vk = True take 3.793 sec
+vj = False and vk = True take 3.041 sec
+cycle= 83 E= -1578.48854564296  delta_E= 0.0014  |g|= 0.0298  |ddm|= 0.125
+alpha HOMO = -0.425267201305  LUMO = -0.313281512873
+beta HOMO = -0.449194692713  LUMO = -0.321692354326
+  HOMO = -0.425267201304522  LUMO = -0.321692354325501  gap/eV = 2.81842
+vj = False and vk = True take 3.463 sec
+vj = False and vk = True take 2.733 sec
+cycle= 84 E= -1578.48788185215  delta_E= 0.000664  |g|= 0.0342  |ddm|= 0.0625
+alpha HOMO = -0.425206819935  LUMO = -0.314234160156
+beta HOMO = -0.448846874275  LUMO = -0.322148010872
+  HOMO = -0.425206819934687  LUMO = -0.322148010872287  gap/eV = 2.80437
+vj = False and vk = True take 2.885 sec
+vj = False and vk = True take 2.248 sec
+cycle= 85 E= -1578.48779758582  delta_E= 8.43e-05  |g|= 0.031  |ddm|= 0.0168
+alpha HOMO = -0.425727960821  LUMO = -0.315152946207
+beta HOMO = -0.448790395681  LUMO = -0.322462711493
+  HOMO = -0.425727960820746  LUMO = -0.322462711492842  gap/eV = 2.80999
+vj = False and vk = True take 3.080 sec
+vj = False and vk = True take 2.388 sec
+cycle= 86 E= -1578.48761095723  delta_E= 0.000187  |g|= 0.0282  |ddm|= 0.0269
+alpha HOMO = -0.424063415154  LUMO = -0.31831241232
+beta HOMO = -0.448209242853  LUMO = -0.323983704961
+  HOMO = -0.424063415153792  LUMO = -0.323983704960679  gap/eV = 2.72331
+vj = False and vk = True take 3.480 sec
+vj = False and vk = True take 2.749 sec
+cycle= 87 E= -1578.48829208942  delta_E= -0.000681  |g|= 0.024  |ddm|= 0.0619
+alpha HOMO = -0.421950436396  LUMO = -0.327374853165
+beta HOMO = -0.447305243489  LUMO = -0.32701493539
+  HOMO = -0.421950436396347  LUMO = -0.327374853165462  gap/eV = 2.57353
+vj = False and vk = True take 3.741 sec
+vj = False and vk = True take 3.008 sec
+cycle= 88 E= -1578.48778286843  delta_E= 0.000509  |g|= 0.0105  |ddm|= 0.108
+alpha HOMO = -0.424259278064  LUMO = -0.324285740043
+beta HOMO = -0.447431341432  LUMO = -0.326001606455
+  HOMO = -0.424259278063937  LUMO = -0.326001606455411  gap/eV = 2.67373
+vj = False and vk = True take 3.484 sec
+vj = False and vk = True take 2.741 sec
+cycle= 89 E= -1578.48840662923  delta_E= -0.000624  |g|= 0.0163  |ddm|= 0.07
+alpha HOMO = -0.424627064765  LUMO = -0.324936347823
+beta HOMO = -0.447578049446  LUMO = -0.32630906167
+  HOMO = -0.42462706476545  LUMO = -0.326309061670354  gap/eV = 2.67537
+vj = False and vk = True take 3.419 sec
+vj = False and vk = True take 2.683 sec
+cycle= 90 E= -1578.48908900038  delta_E= -0.000682  |g|= 0.0171  |ddm|= 0.0619
+alpha HOMO = -0.42411005973  LUMO = -0.326065897194
+beta HOMO = -0.447485784334  LUMO = -0.326777353407
+  HOMO = -0.424110059730394  LUMO = -0.326777353407487  gap/eV = 2.64856
+vj = False and vk = True take 2.756 sec
+vj = False and vk = True take 2.128 sec
+cycle= 91 E= -1578.48922859734  delta_E= -0.00014  |g|= 0.0155  |ddm|= 0.0121
+alpha HOMO = -0.423747214616  LUMO = -0.326752464856
+beta HOMO = -0.447574323212  LUMO = -0.326948744551
+  HOMO = -0.423747214616354  LUMO = -0.326948744551455  gap/eV = 2.63402
+vj = False and vk = True take 5.608 sec
+vj = False and vk = True take 4.819 sec
+cycle= 92 E= -1578.48934921112  delta_E= -0.000121  |g|= 0.0143  |ddm|= 0.0192
+alpha HOMO = -0.423702320911  LUMO = -0.326521654844
+beta HOMO = -0.44750163978  LUMO = -0.326941641733
+  HOMO = -0.423702320910785  LUMO = -0.326941641733065  gap/eV = 2.63299
+vj = False and vk = True take 2.949 sec
+vj = False and vk = True take 2.298 sec
+cycle= 93 E= -1578.48940437108  delta_E= -5.52e-05  |g|= 0.0153  |ddm|= 0.0206
+alpha HOMO = -0.423576326392  LUMO = -0.326517918376
+beta HOMO = -0.447502165949  LUMO = -0.326943210109
+  HOMO = -0.42357632639159  LUMO = -0.326943210109138  gap/eV = 2.62952
+vj = False and vk = True take 2.469 sec
+vj = False and vk = True take 1.928 sec
+cycle= 94 E= -1578.48932219906  delta_E= 8.22e-05  |g|= 0.015  |ddm|= 0.0065
+alpha HOMO = -0.423545657733  LUMO = -0.326380231107
+beta HOMO = -0.447454849363  LUMO = -0.326974814733
+  HOMO = -0.42354565773293  LUMO = -0.326974814732994  gap/eV = 2.62783
+vj = False and vk = True take 2.643 sec
+vj = False and vk = True take 2.061 sec
+cycle= 95 E= -1578.48928784105  delta_E= 3.44e-05  |g|= 0.015  |ddm|= 0.0104
+alpha HOMO = -0.42331368936  LUMO = -0.32631488235
+beta HOMO = -0.447461537465  LUMO = -0.326907452566
+  HOMO = -0.423313689359614  LUMO = -0.326907452566139  gap/eV = 2.62335
+vj = False and vk = True take 2.853 sec
+vj = False and vk = True take 2.231 sec
+cycle= 96 E= -1578.48910553677  delta_E= 0.000182  |g|= 0.0142  |ddm|= 0.0179
+alpha HOMO = -0.423396965576  LUMO = -0.327296361576
+beta HOMO = -0.447484638869  LUMO = -0.327939963329
+  HOMO = -0.423396965576268  LUMO = -0.327939963328961  gap/eV = 2.59752
+vj = False and vk = True take 3.558 sec
+vj = False and vk = True take 2.809 sec
+cycle= 97 E= -1578.49037677935  delta_E= -0.00127  |g|= 0.0164  |ddm|= 0.0837
+alpha HOMO = -0.423500599565  LUMO = -0.327149287187
+beta HOMO = -0.447669346885  LUMO = -0.327770135234
+  HOMO = -0.423500599564978  LUMO = -0.327770135234476  gap/eV = 2.60496
+vj = False and vk = True take 2.917 sec
+vj = False and vk = True take 2.256 sec
+cycle= 98 E= -1578.4901366418  delta_E= 0.00024  |g|= 0.0154  |ddm|= 0.0202
+alpha HOMO = -0.423691349244  LUMO = -0.324155830441
+beta HOMO = -0.447762170803  LUMO = -0.326499848831
+  HOMO = -0.423691349243782  LUMO = -0.326499848831076  gap/eV = 2.64472
+vj = False and vk = True take 3.583 sec
+vj = False and vk = True take 2.847 sec
+cycle= 99 E= -1578.48910191703  delta_E= 0.00103  |g|= 0.015  |ddm|= 0.092
+alpha HOMO = -0.423611156148  LUMO = -0.322280785957
+beta HOMO = -0.447754443962  LUMO = -0.325744481517
+  HOMO = -0.423611156147596  LUMO = -0.325744481517114  gap/eV = 2.66309
+vj = False and vk = True take 3.517 sec
+vj = False and vk = True take 2.790 sec
+cycle= 100 E= -1578.48807597458  delta_E= 0.00103  |g|= 0.0137  |ddm|= 0.0669
+
+WARN: SCF failed to converge
+
+SCF not converged.
+SCF energy = -1578.48807597458 after 100 cycles  <S^2> = 4.3521695  2S+1 = 4.2905335
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70e89ef789a0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70e89efc4860>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70e89ef789a0>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70e89efc4860>
+small_rho_cutoff = 0
+Overwritten attributes  get_jk get_k get_j get_veff  of <class 'gpu4pyscf.scf.smearing.SmearingDFUKS'>
+Set gradient conv threshold to 3.16228e-05
+vj = False and vk = True take 6.894 sec
+vj = False and vk = True take 6.128 sec
+init E= -1578.48778286861
+    sigma = 0.005  Optimized mu_alpha = -0.273978799892  entropy = 9.43612034084e-12
+    sigma = 0.005  Optimized mu_beta  = -0.285019963606  entropy = 9.43612034084e-12
+vj = False and vk = True take 4.093 sec
+vj = False and vk = True take 3.340 sec
+    Total E(T) = -1578.48817636259  Free energy = -1578.48817636259  E0 = -1578.48817636259
+cycle= 1 E= -1578.48817636259  delta_E= -0.000393  |g|= 0.044  |ddm|= 0.0266
+    sigma = 0.005  Optimized mu_alpha = -0.232210375378  entropy = 3.21819858173e-13
+    sigma = 0.005  Optimized mu_beta  = -0.23046652793  entropy = 3.21819858173e-13
+vj = False and vk = True take 3.892 sec
+vj = False and vk = True take 3.120 sec
+    Total E(T) = -1578.48841980526  Free energy = -1578.48841980526  E0 = -1578.48841980526
+cycle= 2 E= -1578.48841980526  delta_E= -0.000243  |g|= 0.0313  |ddm|= 0.0178
+    sigma = 0.005  Optimized mu_alpha = -0.226215639842  entropy = 2.59281132918e-14
+    sigma = 0.005  Optimized mu_beta  = -0.226188022434  entropy = 2.59281132918e-14
+vj = False and vk = True take 3.846 sec
+vj = False and vk = True take 3.082 sec
+    Total E(T) = -1578.48865456772  Free energy = -1578.48865456772  E0 = -1578.48865456772
+cycle= 3 E= -1578.48865456772  delta_E= -0.000235  |g|= 0.0358  |ddm|= 0.0162
+    sigma = 0.005  Optimized mu_alpha = -0.227391861034  entropy = 8.03668402843e-15
+    sigma = 0.005  Optimized mu_beta  = -0.226765649081  entropy = 8.03668402843e-15
+vj = False and vk = True take 3.847 sec
+vj = False and vk = True take 3.095 sec
+    Total E(T) = -1578.48889128061  Free energy = -1578.48889128061  E0 = -1578.48889128061
+cycle= 4 E= -1578.48889128061  delta_E= -0.000237  |g|= 0.0299  |ddm|= 0.0167
+    sigma = 0.005  Optimized mu_alpha = -0.225003762443  entropy = 8.76869339739e-15
+    sigma = 0.005  Optimized mu_beta  = -0.224996888306  entropy = 8.76869339739e-15
+vj = False and vk = True take 3.836 sec
+vj = False and vk = True take 3.068 sec
+    Total E(T) = -1578.48913456329  Free energy = -1578.48913456329  E0 = -1578.48913456329
+cycle= 5 E= -1578.48913456329  delta_E= -0.000243  |g|= 0.0356  |ddm|= 0.016
+    sigma = 0.005  Optimized mu_alpha = -0.226824171255  entropy = 5.92280381232e-15
+    sigma = 0.005  Optimized mu_beta  = -0.226792353258  entropy = 5.92280381232e-15
+vj = False and vk = True take 3.853 sec
+vj = False and vk = True take 3.109 sec
+    Total E(T) = -1578.4893871228  Free energy = -1578.4893871228  E0 = -1578.4893871228
+cycle= 6 E= -1578.4893871228  delta_E= -0.000253  |g|= 0.029  |ddm|= 0.017
+    sigma = 0.005  Optimized mu_alpha = -0.224890365222  entropy = 8.04217800677e-15
+    sigma = 0.005  Optimized mu_beta  = -0.225209528414  entropy = 8.04217800677e-15
+vj = False and vk = True take 3.859 sec
+vj = False and vk = True take 3.105 sec
+    Total E(T) = -1578.48965200951  Free energy = -1578.48965200951  E0 = -1578.48965200951
+cycle= 7 E= -1578.48965200951  delta_E= -0.000265  |g|= 0.0356  |ddm|= 0.0165
+    sigma = 0.005  Optimized mu_alpha = -0.226687120072  entropy = 5.83956716628e-15
+    sigma = 0.005  Optimized mu_beta  = -0.227160763286  entropy = 5.83956716628e-15
+vj = False and vk = True take 3.882 sec
+vj = False and vk = True take 3.129 sec
+    Total E(T) = -1578.48993177769  Free energy = -1578.48993177769  E0 = -1578.48993177769
+cycle= 8 E= -1578.48993177769  delta_E= -0.00028  |g|= 0.0284  |ddm|= 0.0177
+    sigma = 0.005  Optimized mu_alpha = -0.224859275583  entropy = 7.99893681313e-15
+    sigma = 0.005  Optimized mu_beta  = -0.225638260091  entropy = 7.99893681313e-15
+vj = False and vk = True take 3.889 sec
+vj = False and vk = True take 3.122 sec
+    Total E(T) = -1578.49022995146  Free energy = -1578.49022995146  E0 = -1578.49022995146
+cycle= 9 E= -1578.49022995146  delta_E= -0.000298  |g|= 0.0358  |ddm|= 0.0173
+    sigma = 0.005  Optimized mu_alpha = -0.275505772986  entropy = 9.17677722429e-12
+    sigma = 0.005  Optimized mu_beta  = -0.28466500101  entropy = 9.17677722429e-12
+vj = False and vk = True take 4.205 sec
+vj = False and vk = True take 3.440 sec
+    Total E(T) = -1578.49077584351  Free energy = -1578.49077584351  E0 = -1578.49077584351
+cycle= 10 E= -1578.49077584351  delta_E= -0.000546  |g|= 0.0549  |ddm|= 0.0323
+    sigma = 0.005  Optimized mu_alpha = -0.273906281686  entropy = 1.14814781031e-11
+    sigma = 0.005  Optimized mu_beta  = -0.288307923146  entropy = 1.14814781031e-11
+vj = False and vk = True take 4.332 sec
+vj = False and vk = True take 3.550 sec
+    Total E(T) = -1578.49128506952  Free energy = -1578.49128506952  E0 = -1578.49128506952
+cycle= 11 E= -1578.49128506952  delta_E= -0.000509  |g|= 0.138  |ddm|= 0.0392
+    sigma = 0.005  Optimized mu_alpha = -0.27491051144  entropy = 9.69523315092e-12
+    sigma = 0.005  Optimized mu_beta  = -0.287419926246  entropy = 9.69523315092e-12
+vj = False and vk = True take 4.072 sec
+vj = False and vk = True take 3.312 sec
+    Total E(T) = -1578.49195737084  Free energy = -1578.49195737084  E0 = -1578.49195737084
+cycle= 12 E= -1578.49195737084  delta_E= -0.000672  |g|= 0.0741  |ddm|= 0.026
+    sigma = 0.005  Optimized mu_alpha = -0.274363430421  entropy = 9.23849275902e-12
+    sigma = 0.005  Optimized mu_beta  = -0.288775034186  entropy = 9.23849275902e-12
+vj = False and vk = True take 6.895 sec
+vj = False and vk = True take 6.141 sec
+    Total E(T) = -1578.49105117461  Free energy = -1578.49105117461  E0 = -1578.49105117461
+cycle= 13 E= -1578.49105117461  delta_E= 0.000906  |g|= 0.171  |ddm|= 0.0398
+    sigma = 0.005  Optimized mu_alpha = -0.273247906768  entropy = 7.36151519835e-12
+    sigma = 0.005  Optimized mu_beta  = -0.28803323694  entropy = 7.36151519835e-12
+vj = False and vk = True take 4.466 sec
+vj = False and vk = True take 3.688 sec
+    Total E(T) = -1578.48984995598  Free energy = -1578.48984995598  E0 = -1578.48984995598
+cycle= 14 E= -1578.48984995598  delta_E= 0.0012  |g|= 0.203  |ddm|= 0.054
+    sigma = 0.005  Optimized mu_alpha = -0.272863578522  entropy = 5.92894848704e-12
+    sigma = 0.005  Optimized mu_beta  = -0.287141940794  entropy = 5.92894848704e-12
+vj = False and vk = True take 4.433 sec
+vj = False and vk = True take 3.663 sec
+    Total E(T) = -1578.48891847424  Free energy = -1578.48891847424  E0 = -1578.48891847424
+cycle= 15 E= -1578.48891847424  delta_E= 0.000931  |g|= 0.202  |ddm|= 0.0511
+    sigma = 0.005  Optimized mu_alpha = -0.271880444788  entropy = 5.29953392079e-12
+    sigma = 0.005  Optimized mu_beta  = -0.28715195875  entropy = 5.29953392079e-12
+vj = False and vk = True take 4.307 sec
+vj = False and vk = True take 3.537 sec
+    Total E(T) = -1578.48837330945  Free energy = -1578.48837330945  E0 = -1578.48837330945
+cycle= 16 E= -1578.48837330945  delta_E= 0.000545  |g|= 0.186  |ddm|= 0.0403
+    sigma = 0.005  Optimized mu_alpha = -0.271774982311  entropy = 5.13079709589e-12
+    sigma = 0.005  Optimized mu_beta  = -0.28704129106  entropy = 5.13079709589e-12
+vj = False and vk = True take 4.202 sec
+vj = False and vk = True take 3.431 sec
+    Total E(T) = -1578.48804699616  Free energy = -1578.48804699616  E0 = -1578.48804699616
+cycle= 17 E= -1578.48804699616  delta_E= 0.000326  |g|= 0.163  |ddm|= 0.033
+    sigma = 0.005  Optimized mu_alpha = -0.272062467401  entropy = 5.42780307776e-12
+    sigma = 0.005  Optimized mu_beta  = -0.286718999616  entropy = 5.42780307776e-12
+vj = False and vk = True take 4.316 sec
+vj = False and vk = True take 3.546 sec
+    Total E(T) = -1578.48779384198  Free energy = -1578.48779384198  E0 = -1578.48779384198
+cycle= 18 E= -1578.48779384198  delta_E= 0.000253  |g|= 0.138  |ddm|= 0.0394
+    sigma = 0.005  Optimized mu_alpha = -0.271949680375  entropy = 5.6559345454e-12
+    sigma = 0.005  Optimized mu_beta  = -0.286601803963  entropy = 5.6559345454e-12
+vj = False and vk = True take 4.379 sec
+vj = False and vk = True take 3.613 sec
+    Total E(T) = -1578.48763501374  Free energy = -1578.48763501374  E0 = -1578.48763501374
+cycle= 19 E= -1578.48763501374  delta_E= 0.000159  |g|= 0.115  |ddm|= 0.0454
+    sigma = 0.005  Optimized mu_alpha = -0.271979353803  entropy = 5.49835376713e-12
+    sigma = 0.005  Optimized mu_beta  = -0.285969424592  entropy = 5.49835376713e-12
+vj = False and vk = True take 4.353 sec
+vj = False and vk = True take 3.578 sec
+    Total E(T) = -1578.48758541194  Free energy = -1578.48758541194  E0 = -1578.48758541194
+cycle= 20 E= -1578.48758541194  delta_E= 4.96e-05  |g|=  0.1  |ddm|= 0.0395
+    sigma = 0.005  Optimized mu_alpha = -0.272144105631  entropy = 5.5635836252e-12
+    sigma = 0.005  Optimized mu_beta  = -0.285503302283  entropy = 5.5635836252e-12
+vj = False and vk = True take 4.437 sec
+vj = False and vk = True take 3.661 sec
+    Total E(T) = -1578.48763289984  Free energy = -1578.48763289984  E0 = -1578.48763289984
+cycle= 21 E= -1578.48763289984  delta_E= -4.75e-05  |g|= 0.0903  |ddm|= 0.048
+    sigma = 0.005  Optimized mu_alpha = -0.271930955103  entropy = 5.36700596028e-12
+    sigma = 0.005  Optimized mu_beta  = -0.285477892817  entropy = 5.36700596028e-12
+vj = False and vk = True take 4.206 sec
+vj = False and vk = True take 3.452 sec
+    Total E(T) = -1578.4877053627  Free energy = -1578.4877053627  E0 = -1578.4877053627
+cycle= 22 E= -1578.4877053627  delta_E= -7.25e-05  |g|= 0.0817  |ddm|= 0.0314
+    sigma = 0.005  Optimized mu_alpha = -0.272393168269  entropy = 5.60728498717e-12
+    sigma = 0.005  Optimized mu_beta  = -0.283844289909  entropy = 5.60728498717e-12
+vj = False and vk = True take 4.655 sec
+vj = False and vk = True take 3.876 sec
+    Total E(T) = -1578.48782837252  Free energy = -1578.48782837252  E0 = -1578.48782837252
+cycle= 23 E= -1578.48782837252  delta_E= -0.000123  |g|= 0.0784  |ddm|= 0.0741
+    sigma = 0.005  Optimized mu_alpha = -0.27214044953  entropy = 5.1661881234e-12
+    sigma = 0.005  Optimized mu_beta  = -0.283642954529  entropy = 5.1661881234e-12
+vj = False and vk = True take 4.470 sec
+vj = False and vk = True take 3.696 sec
+    Total E(T) = -1578.48792945597  Free energy = -1578.48792945597  E0 = -1578.48792945597
+cycle= 24 E= -1578.48792945597  delta_E= -0.000101  |g|= 0.0718  |ddm|= 0.0526
+    sigma = 0.005  Optimized mu_alpha = -0.271354036069  entropy = 4.78652413271e-12
+    sigma = 0.005  Optimized mu_beta  = -0.283146797485  entropy = 4.78652413271e-12
+vj = False and vk = True take 4.470 sec
+vj = False and vk = True take 3.707 sec
+    Total E(T) = -1578.48797743406  Free energy = -1578.48797743406  E0 = -1578.48797743406
+cycle= 25 E= -1578.48797743406  delta_E= -4.8e-05  |g|= 0.0763  |ddm|= 0.0532
+    sigma = 0.005  Optimized mu_alpha = -0.271216321369  entropy = 4.52316064842e-12
+    sigma = 0.005  Optimized mu_beta  = -0.282974563628  entropy = 4.52316064842e-12
+vj = False and vk = True take 6.875 sec
+vj = False and vk = True take 6.108 sec
+    Total E(T) = -1578.48798960939  Free energy = -1578.48798960939  E0 = -1578.48798960939
+cycle= 26 E= -1578.48798960939  delta_E= -1.22e-05  |g|= 0.077  |ddm|= 0.0321
+    sigma = 0.005  Optimized mu_alpha = -0.269876932633  entropy = 3.45032086335e-12
+    sigma = 0.005  Optimized mu_beta  = -0.28254288583  entropy = 3.45032086335e-12
+vj = False and vk = True take 4.268 sec
+vj = False and vk = True take 3.497 sec
+    Total E(T) = -1578.48783417232  Free energy = -1578.48783417232  E0 = -1578.48783417232
+cycle= 27 E= -1578.48783417232  delta_E= 0.000155  |g|= 0.108  |ddm|= 0.0361
+    sigma = 0.005  Optimized mu_alpha = -0.271933283991  entropy = 5.08684163906e-12
+    sigma = 0.005  Optimized mu_beta  = -0.283479465206  entropy = 5.08684163906e-12
+vj = False and vk = True take 3.930 sec
+vj = False and vk = True take 3.167 sec
+    Total E(T) = -1578.48804590178  Free energy = -1578.48804590178  E0 = -1578.48804590178
+cycle= 28 E= -1578.48804590178  delta_E= -0.000212  |g|= 0.068  |ddm|= 0.02
+    sigma = 0.005  Optimized mu_alpha = -0.273029939477  entropy = 6.63372227146e-12
+    sigma = 0.005  Optimized mu_beta  = -0.283710309135  entropy = 6.63372227146e-12
+vj = False and vk = True take 4.039 sec
+vj = False and vk = True take 3.278 sec
+    Total E(T) = -1578.4882346775  Free energy = -1578.4882346775  E0 = -1578.4882346775
+cycle= 29 E= -1578.4882346775  delta_E= -0.000189  |g|= 0.0305  |ddm|= 0.0241
+    sigma = 0.005  Optimized mu_alpha = -0.273685838551  entropy = 7.48357163856e-12
+    sigma = 0.005  Optimized mu_beta  = -0.283386547385  entropy = 7.48357163856e-12
+vj = False and vk = True take 3.883 sec
+vj = False and vk = True take 3.126 sec
+    Total E(T) = -1578.48836728731  Free energy = -1578.48836728731  E0 = -1578.48836728731
+cycle= 30 E= -1578.48836728731  delta_E= -0.000133  |g|= 0.0102  |ddm|= 0.0183
+    sigma = 0.005  Optimized mu_alpha = -0.273959201052  entropy = 7.87843580577e-12
+    sigma = 0.005  Optimized mu_beta  = -0.283331344214  entropy = 7.87843580577e-12
+vj = False and vk = True take 3.821 sec
+vj = False and vk = True take 3.063 sec
+    Total E(T) = -1578.48847426477  Free energy = -1578.48847426477  E0 = -1578.48847426477
+cycle= 31 E= -1578.48847426477  delta_E= -0.000107  |g|= 0.00707  |ddm|= 0.0164
+    sigma = 0.005  Optimized mu_alpha = -0.273851131684  entropy = 7.77942006403e-12
+    sigma = 0.005  Optimized mu_beta  = -0.282892115392  entropy = 7.77942006403e-12
+vj = False and vk = True take 3.697 sec
+vj = False and vk = True take 2.967 sec
+    Total E(T) = -1578.48855249512  Free energy = -1578.48855249512  E0 = -1578.48855249512
+cycle= 32 E= -1578.48855249512  delta_E= -7.82e-05  |g|= 0.00877  |ddm|= 0.013
+    sigma = 0.005  Optimized mu_alpha = -0.274263052203  entropy = 7.86235810511e-12
+    sigma = 0.005  Optimized mu_beta  = -0.28281087393  entropy = 7.86235810511e-12
+vj = False and vk = True take 3.695 sec
+vj = False and vk = True take 2.961 sec
+    Total E(T) = -1578.48863377605  Free energy = -1578.48863377605  E0 = -1578.48863377605
+cycle= 33 E= -1578.48863377605  delta_E= -8.13e-05  |g|= 0.00904  |ddm|= 0.0131
+    sigma = 0.005  Optimized mu_alpha = -0.273886860054  entropy = 7.89507077353e-12
+    sigma = 0.005  Optimized mu_beta  = -0.282833689234  entropy = 7.89507077353e-12
+vj = False and vk = True take 3.492 sec
+vj = False and vk = True take 2.764 sec
+    Total E(T) = -1578.48869052234  Free energy = -1578.48869052234  E0 = -1578.48869052234
+cycle= 34 E= -1578.48869052234  delta_E= -5.67e-05  |g|= 0.0092  |ddm|= 0.00853
+    sigma = 0.005  Optimized mu_alpha = -0.274164713055  entropy = 7.84260184638e-12
+    sigma = 0.005  Optimized mu_beta  = -0.282878411385  entropy = 7.84260184638e-12
+vj = False and vk = True take 3.532 sec
+vj = False and vk = True take 2.783 sec
+    Total E(T) = -1578.48870448077  Free energy = -1578.48870448077  E0 = -1578.48870448077
+cycle= 35 E= -1578.48870448077  delta_E= -1.4e-05  |g|= 0.0171  |ddm|= 0.00871
+
+WARN: SCF failed to converge
+
+SCF not converged.
+SCF energy = -1578.48870448077 after 35 cycles  <S^2> = 3.6504522  2S+1 = 3.9499125
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70e89ef789a0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70e89efc4860>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70e89ef789a0>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70e89efc4860>
+small_rho_cutoff = 0
+<class 'gpu4pyscf.df.df_jk.DFUKS'> does not have attributes  mu0
+Set gradient conv threshold to 3.16228e-05
+vj = False and vk = True take 7.817 sec
+vj = False and vk = True take 7.116 sec
+init E= -1578.48870448059
+alpha HOMO = -0.423096795898  LUMO = -0.325220364408
+beta HOMO = -0.448042089577  LUMO = -0.319271207439
+  HOMO = -0.423096795898113  LUMO = -0.325220364408207  gap/eV = 2.66335
+vj = False and vk = True take 4.852 sec
+vj = False and vk = True take 4.085 sec
+cycle= 1 E= -1578.48886168905  delta_E= -0.000157  |g|= 0.0056  |ddm|= 0.0247
+alpha HOMO = -0.42230887436  LUMO = -0.325146128699
+beta HOMO = -0.447479393027  LUMO = -0.319125916621
+  HOMO = -0.422308874360431  LUMO = -0.3251461286994  gap/eV = 2.64393
+vj = False and vk = True take 4.922 sec
+vj = False and vk = True take 4.150 sec
+cycle= 2 E= -1578.48897778816  delta_E= -0.000116  |g|= 0.0149  |ddm|= 0.0288
+alpha HOMO = -0.422968334175  LUMO = -0.325081305916
+beta HOMO = -0.447964190669  LUMO = -0.319097503362
+  HOMO = -0.422968334174755  LUMO = -0.325081305915987  gap/eV = 2.66364
+vj = False and vk = True take 4.469 sec
+vj = False and vk = True take 3.690 sec
+cycle= 3 E= -1578.48910172393  delta_E= -0.000124  |g|= 0.00514  |ddm|= 0.0112
+alpha HOMO = -0.422998330874  LUMO = -0.325130744604
+beta HOMO = -0.447953797414  LUMO = -0.3191411688
+  HOMO = -0.422998330873598  LUMO = -0.325130744604299  gap/eV = 2.66311
+vj = False and vk = True take 4.209 sec
+vj = False and vk = True take 3.450 sec
+cycle= 4 E= -1578.48903725448  delta_E= 6.45e-05  |g|= 0.00536  |ddm|= 0.00831
+alpha HOMO = -0.423478743014  LUMO = -0.324395857801
+beta HOMO = -0.447697576794  LUMO = -0.319664726771
+  HOMO = -0.423478743013566  LUMO = -0.324395857801209  gap/eV = 2.69618
+vj = False and vk = True take 5.572 sec
+vj = False and vk = True take 4.835 sec
+cycle= 5 E= -1578.48841466845  delta_E= 0.000623  |g|= 0.00541  |ddm|= 0.101
+alpha HOMO = -0.423764645054  LUMO = -0.323942241509
+beta HOMO = -0.447449349677  LUMO = -0.319968080382
+  HOMO = -0.423764645053774  LUMO = -0.323942241508794  gap/eV = 2.71631
+vj = False and vk = True take 4.982 sec
+vj = False and vk = True take 4.212 sec
+cycle= 6 E= -1578.4882829538  delta_E= 0.000132  |g|= 0.00553  |ddm|= 0.0359
+alpha HOMO = -0.42402072345  LUMO = -0.323598489658
+beta HOMO = -0.447514709739  LUMO = -0.319899158363
+  HOMO = -0.424020723450116  LUMO = -0.323598489657538  gap/eV = 2.73263
+vj = False and vk = True take 3.692 sec
+vj = False and vk = True take 2.937 sec
+cycle= 7 E= -1578.48826912878  delta_E= 1.38e-05  |g|= 0.00623  |ddm|= 0.00295
+alpha HOMO = -0.423552277144  LUMO = -0.32435503171
+beta HOMO = -0.447437503848  LUMO = -0.319952918546
+  HOMO = -0.423552277143988  LUMO = -0.32435503170998  gap/eV = 2.69929
+vj = False and vk = True take 4.310 sec
+vj = False and vk = True take 3.560 sec
+cycle= 8 E= -1578.48828590668  delta_E= -1.68e-05  |g|= 0.00558  |ddm|= 0.0124
+alpha HOMO = -0.422948011026  LUMO = -0.325273240219
+beta HOMO = -0.447386626562  LUMO = -0.3199497524
+  HOMO = -0.422948011026051  LUMO = -0.32527324021877  gap/eV = 2.65787
+vj = False and vk = True take 4.567 sec
+vj = False and vk = True take 3.803 sec
+cycle= 9 E= -1578.48836847215  delta_E= -8.26e-05  |g|= 0.00453  |ddm|= 0.0155
+alpha HOMO = -0.422759602251  LUMO = -0.325519084459
+beta HOMO = -0.447407668818  LUMO = -0.319889367156
+  HOMO = -0.422759602251305  LUMO = -0.325519084459191  gap/eV = 2.64605
+vj = False and vk = True take 4.630 sec
+vj = False and vk = True take 3.877 sec
+cycle= 10 E= -1578.48845627319  delta_E= -8.78e-05  |g|= 0.00467  |ddm|= 0.0178
+alpha HOMO = -0.422745708098  LUMO = -0.325508315074
+beta HOMO = -0.44741482131  LUMO = -0.319847281124
+  HOMO = -0.422745708097934  LUMO = -0.325508315073575  gap/eV = 2.64596
+vj = False and vk = True take 4.362 sec
+vj = False and vk = True take 3.603 sec
+cycle= 11 E= -1578.48851276583  delta_E= -5.65e-05  |g|= 0.00476  |ddm|= 0.0109
+alpha HOMO = -0.421461792078  LUMO = -0.327272256249
+beta HOMO = -0.447263421617  LUMO = -0.319916322813
+  HOMO = -0.421461792078031  LUMO = -0.327272256249476  gap/eV = 2.56303
+vj = False and vk = True take 4.655 sec
+vj = False and vk = True take 3.886 sec
+cycle= 12 E= -1578.48859379134  delta_E= -8.1e-05  |g|= 0.00329  |ddm|= 0.0169
+alpha HOMO = -0.421313153874  LUMO = -0.327400554453
+beta HOMO = -0.447255815441  LUMO = -0.319895985333
+  HOMO = -0.421313153874134  LUMO = -0.327400554452688  gap/eV = 2.55549
+vj = False and vk = True take 7.831 sec
+vj = False and vk = True take 7.094 sec
+cycle= 13 E= -1578.48863027017  delta_E= -3.65e-05  |g|= 0.00342  |ddm|= 0.0069
+alpha HOMO = -0.422100995614  LUMO = -0.326594716377
+beta HOMO = -0.447348912743  LUMO = -0.319918416917
+  HOMO = -0.422100995614377  LUMO = -0.326594716377094  gap/eV = 2.59886
+vj = False and vk = True take 5.004 sec
+vj = False and vk = True take 4.239 sec
+cycle= 14 E= -1578.48845495137  delta_E= 0.000175  |g|= 0.00362  |ddm|= 0.0361
+alpha HOMO = -0.421534248004  LUMO = -0.32708298534
+beta HOMO = -0.447365005747  LUMO = -0.319778282052
+  HOMO = -0.421534248003532  LUMO = -0.3270829853401  gap/eV = 2.57015
+vj = False and vk = True take 4.604 sec
+vj = False and vk = True take 3.841 sec
+cycle= 15 E= -1578.48841744297  delta_E= 3.75e-05  |g|= 0.00328  |ddm|= 0.0174
+alpha HOMO = -0.421352952114  LUMO = -0.326857262599
+beta HOMO = -0.447434992412  LUMO = -0.319721769817
+  HOMO = -0.421352952114314  LUMO = -0.326857262598577  gap/eV = 2.57136
+vj = False and vk = True take 5.201 sec
+vj = False and vk = True take 4.443 sec
+cycle= 16 E= -1578.48828719879  delta_E= 0.00013  |g|= 0.00379  |ddm|= 0.0536
+alpha HOMO = -0.421191437616  LUMO = -0.327083426435
+beta HOMO = -0.44747914663  LUMO = -0.319659947329
+  HOMO = -0.421191437616228  LUMO = -0.327083426435104  gap/eV = 2.56081
+vj = False and vk = True take 4.608 sec
+vj = False and vk = True take 3.847 sec
+cycle= 17 E= -1578.4882637492  delta_E= 2.34e-05  |g|= 0.00341  |ddm|= 0.0176
+alpha HOMO = -0.421171174588  LUMO = -0.327680605213
+beta HOMO = -0.447334019606  LUMO = -0.319737742163
+  HOMO = -0.421171174587605  LUMO = -0.327680605213473  gap/eV = 2.54401
+vj = False and vk = True take 4.199 sec
+vj = False and vk = True take 3.441 sec
+cycle= 18 E= -1578.4882930905  delta_E= -2.93e-05  |g|= 0.00301  |ddm|= 0.00708
+alpha HOMO = -0.421034735687  LUMO = -0.328354937887
+beta HOMO = -0.447396990685  LUMO = -0.319607612383
+  HOMO = -0.421034735686743  LUMO = -0.328354937886546  gap/eV = 2.52195
+vj = False and vk = True take 4.672 sec
+vj = False and vk = True take 3.920 sec
+cycle= 19 E= -1578.48832637675  delta_E= -3.33e-05  |g|= 0.00263  |ddm|= 0.0179
+alpha HOMO = -0.420789728211  LUMO = -0.329431883692
+beta HOMO = -0.447270147611  LUMO = -0.319482434249
+  HOMO = -0.420789728211249  LUMO = -0.329431883691779  gap/eV = 2.48597
+vj = False and vk = True take 5.014 sec
+vj = False and vk = True take 4.253 sec
+cycle= 20 E= -1578.4884481235  delta_E= -0.000122  |g|= 0.0025  |ddm|= 0.0329
+alpha HOMO = -0.420722116795  LUMO = -0.329075827822
+beta HOMO = -0.447352883996  LUMO = -0.319404077657
+  HOMO = -0.420722116794576  LUMO = -0.329075827822118  gap/eV = 2.49382
+vj = False and vk = True take 4.487 sec
+vj = False and vk = True take 3.728 sec
+cycle= 21 E= -1578.48849737577  delta_E= -4.93e-05  |g|= 0.00238  |ddm|= 0.0125
+alpha HOMO = -0.420647598997  LUMO = -0.32858280828
+beta HOMO = -0.44740153251  LUMO = -0.319413780197
+  HOMO = -0.420647598996737  LUMO = -0.328582808279543  gap/eV = 2.50521
+vj = False and vk = True take 4.257 sec
+vj = False and vk = True take 3.501 sec
+cycle= 22 E= -1578.48852732022  delta_E= -2.99e-05  |g|= 0.00286  |ddm|= 0.00864
+alpha HOMO = -0.420633466366  LUMO = -0.328614580229
+beta HOMO = -0.447397607334  LUMO = -0.319414780303
+  HOMO = -0.420633466365504  LUMO = -0.328614580228814  gap/eV = 2.50396
+vj = False and vk = True take 3.371 sec
+vj = False and vk = True take 2.635 sec
+cycle= 23 E= -1578.48853295546  delta_E= -5.64e-06  |g|= 0.00285  |ddm|= 0.00145
+alpha HOMO = -0.420748866428  LUMO = -0.328590640613
+beta HOMO = -0.447419862728  LUMO = -0.319324457097
+  HOMO = -0.420748866427836  LUMO = -0.328590640612834  gap/eV = 2.50775
+vj = False and vk = True take 4.444 sec
+vj = False and vk = True take 3.680 sec
+cycle= 24 E= -1578.48848780623  delta_E= 4.51e-05  |g|= 0.00283  |ddm|= 0.0116
+alpha HOMO = -0.420999940948  LUMO = -0.328313624638
+beta HOMO = -0.447550600471  LUMO = -0.319097088882
+  HOMO = -0.420999940947643  LUMO = -0.328313624637778  gap/eV = 2.52212
+vj = False and vk = True take 4.762 sec
+vj = False and vk = True take 4.000 sec
+cycle= 25 E= -1578.48840764638  delta_E= 8.02e-05  |g|= 0.00278  |ddm|= 0.0215
+alpha HOMO = -0.421263228679  LUMO = -0.328110764525
+beta HOMO = -0.447679836019  LUMO = -0.318714558248
+  HOMO = -0.421263228679011  LUMO = -0.328110764525429  gap/eV = 2.53481
+vj = False and vk = True take 7.813 sec
+vj = False and vk = True take 7.087 sec
+cycle= 26 E= -1578.48829703974  delta_E= 0.000111  |g|= 0.00264  |ddm|= 0.0344
+alpha HOMO = -0.421394086725  LUMO = -0.328020180747
+beta HOMO = -0.447755476095  LUMO = -0.318515791135
+  HOMO = -0.421394086724999  LUMO = -0.328020180747292  gap/eV = 2.54083
+vj = False and vk = True take 4.731 sec
+vj = False and vk = True take 3.967 sec
+cycle= 27 E= -1578.4882375739  delta_E= 5.95e-05  |g|= 0.00252  |ddm|= 0.0207
+alpha HOMO = -0.421179640697  LUMO = -0.328492364462
+beta HOMO = -0.447686834147  LUMO = -0.318562198256
+  HOMO = -0.421179640697151  LUMO = -0.328492364461508  gap/eV = 2.52215
+vj = False and vk = True take 4.214 sec
+vj = False and vk = True take 3.449 sec
+cycle= 28 E= -1578.48825491168  delta_E= -1.73e-05  |g|= 0.00218  |ddm|= 0.00724
+alpha HOMO = -0.421225790953  LUMO = -0.328542197818
+beta HOMO = -0.447779825751  LUMO = -0.318259665423
+  HOMO = -0.42122579095309  LUMO = -0.328542197818327  gap/eV = 2.52205
+vj = False and vk = True take 4.836 sec
+vj = False and vk = True take 4.074 sec
+cycle= 29 E= -1578.48822025302  delta_E= 3.47e-05  |g|= 0.00212  |ddm|= 0.0244
+alpha HOMO = -0.421156590621  LUMO = -0.328616535843
+beta HOMO = -0.447730234613  LUMO = -0.318139721939
+  HOMO = -0.421156590620831  LUMO = -0.328616535842604  gap/eV = 2.51814
+vj = False and vk = True take 4.507 sec
+vj = False and vk = True take 3.750 sec
+cycle= 30 E= -1578.48823539037  delta_E= -1.51e-05  |g|= 0.00219  |ddm|= 0.0132
+alpha HOMO = -0.421184896278  LUMO = -0.328690462896
+beta HOMO = -0.447789647379  LUMO = -0.3180390933
+  HOMO = -0.421184896278376  LUMO = -0.328690462896309  gap/eV = 2.51690
+vj = False and vk = True take 4.250 sec
+vj = False and vk = True take 3.492 sec
+cycle= 31 E= -1578.48825204251  delta_E= -1.67e-05  |g|= 0.002  |ddm|= 0.0079
+alpha HOMO = -0.421289003158  LUMO = -0.328509193828
+beta HOMO = -0.447818795284  LUMO = -0.317903279147
+  HOMO = -0.42128900315758  LUMO = -0.328509193828045  gap/eV = 2.52467
+vj = False and vk = True take 4.451 sec
+vj = False and vk = True take 3.706 sec
+cycle= 32 E= -1578.48825668446  delta_E= -4.64e-06  |g|= 0.00203  |ddm|= 0.0128
+alpha HOMO = -0.421140645071  LUMO = -0.328838030959
+beta HOMO = -0.447778901442  LUMO = -0.317899573083
+  HOMO = -0.421140645070622  LUMO = -0.328838030958657  gap/eV = 2.51168
+vj = False and vk = True take 4.345 sec
+vj = False and vk = True take 3.598 sec
+cycle= 33 E= -1578.48827982534  delta_E= -2.31e-05  |g|= 0.00191  |ddm|= 0.00958
+alpha HOMO = -0.42113738256  LUMO = -0.328825637212
+beta HOMO = -0.447782787463  LUMO = -0.317918478748
+  HOMO = -0.421137382560335  LUMO = -0.32882563721176  gap/eV = 2.51193
+vj = False and vk = True take 3.937 sec
+vj = False and vk = True take 3.187 sec
+cycle= 34 E= -1578.48829330099  delta_E= -1.35e-05  |g|= 0.00193  |ddm|= 0.00433
+alpha HOMO = -0.421135976596  LUMO = -0.32882341832
+beta HOMO = -0.447785030775  LUMO = -0.317927243372
+  HOMO = -0.42113597659642  LUMO = -0.328823418319821  gap/eV = 2.51195
+vj = False and vk = True take 3.394 sec
+vj = False and vk = True take 2.660 sec
+cycle= 35 E= -1578.48829790739  delta_E= -4.61e-06  |g|= 0.00194  |ddm|= 0.00156
+alpha HOMO = -0.421266561803  LUMO = -0.328618488448
+beta HOMO = -0.447812500993  LUMO = -0.317839244989
+  HOMO = -0.421266561802842  LUMO = -0.328618488447618  gap/eV = 2.52108
+vj = False and vk = True take 4.612 sec
+vj = False and vk = True take 3.847 sec
+cycle= 36 E= -1578.48825263939  delta_E= 4.53e-05  |g|= 0.00196  |ddm|= 0.0155
+alpha HOMO = -0.421254549584  LUMO = -0.32879700292
+beta HOMO = -0.447745916323  LUMO = -0.317772967316
+  HOMO = -0.421254549584017  LUMO = -0.328797002919647  gap/eV = 2.51590
+vj = False and vk = True take 4.520 sec
+vj = False and vk = True take 3.754 sec
+cycle= 37 E= -1578.48824571301  delta_E= 6.93e-06  |g|= 0.00189  |ddm|= 0.0148
+alpha HOMO = -0.421396016563  LUMO = -0.3285220554
+beta HOMO = -0.447814432699  LUMO = -0.317659303282
+  HOMO = -0.421396016562805  LUMO = -0.328522055400262  gap/eV = 2.52723
+vj = False and vk = True take 4.422 sec
+vj = False and vk = True take 3.656 sec
+cycle= 38 E= -1578.48821742687  delta_E= 2.83e-05  |g|= 0.00182  |ddm|= 0.0108
+alpha HOMO = -0.421542614665  LUMO = -0.328370064064
+beta HOMO = -0.447852128164  LUMO = -0.317500849868
+  HOMO = -0.421542614665431  LUMO = -0.328370064063964  gap/eV = 2.53535
+vj = False and vk = True take 7.814 sec
+vj = False and vk = True take 7.082 sec
+cycle= 39 E= -1578.48821819661  delta_E= -7.7e-07  |g|= 0.00181  |ddm|= 0.0152
+alpha HOMO = -0.421565790413  LUMO = -0.328356831778
+beta HOMO = -0.447851905101  LUMO = -0.317483485332
+  HOMO = -0.421565790412707  LUMO = -0.328356831777566  gap/eV = 2.53634
+vj = False and vk = True take 4.225 sec
+vj = False and vk = True take 3.473 sec
+cycle= 40 E= -1578.48823603546  delta_E= -1.78e-05  |g|= 0.00175  |ddm|= 0.00796
+
+WARN: SCF failed to converge
+
+SCF not converged.
+SCF energy = -1578.48823603546 after 40 cycles  <S^2> = 4.5490154  2S+1 = 4.381331
+Overwritten attributes  get_jk get_k get_j get_veff  of <class 'gpu4pyscf.scf.soscf.SecondOrderDFUKS'>
+<class 'gpu4pyscf.scf.soscf.SecondOrderDFUKS'> does not have attributes  mu0
+
+
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70e89ef789a0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70e89efc4860>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70e89ef789a0>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70e89efc4860>
+small_rho_cutoff = 0
+******** <class 'gpu4pyscf.df.df_jk.DFUKS'> Newton solver flags ********
+max_cycle_inner = 12
+max_stepsize = 0.05
+ah_start_tol = 1e+09
+ah_level_shift = 0
+ah_conv_tol = 1e-12
+ah_lindep = 1e-14
+ah_start_cycle = 1
+ah_max_cycle = 40
+ah_grad_trust_region = 2.5
+kf_interval = 4
+kf_trust_region = 5
+canonicalization = True
+Set conv_tol_grad to 3.16228e-05
+vj = False and vk = True take 7.824 sec
+vj = False and vk = True take 7.082 sec
+alpha HOMO = -0.421586893529  LUMO = -0.328349323567
+beta HOMO = -0.447858305109  LUMO = -0.31748060736
+  HOMO = -0.421586893528621  LUMO = -0.328349323566725  gap/eV = 2.53712
+Initial guess E= -1578.48823603549  |g|= 0.00174801
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 3.848 sec
+vj = False and vk = True take 3.072 sec
+vj = False and vk = True take 4.443 sec
+vj = False and vk = True take 3.662 sec
+vj = False and vk = True take 5.370 sec
+vj = False and vk = True take 4.595 sec
+vj = False and vk = True take 6.146 sec
+vj = False and vk = True take 5.375 sec
+vj = False and vk = True take 6.124 sec
+vj = False and vk = True take 5.385 sec
+macro= 0  E= -1578.4889437713  delta_E= -0.000707736  |g|= 0.00174801  1 KF 5 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.844 sec
+vj = False and vk = True take 5.092 sec
+vj = False and vk = True take 6.168 sec
+vj = False and vk = True take 5.414 sec
+vj = False and vk = True take 5.838 sec
+vj = False and vk = True take 5.085 sec
+vj = False and vk = True take 5.821 sec
+vj = False and vk = True take 5.071 sec
+vj = False and vk = True take 5.812 sec
+vj = False and vk = True take 5.059 sec
+vj = False and vk = True take 6.623 sec
+vj = False and vk = True take 5.877 sec
+vj = False and vk = True take 5.587 sec
+vj = False and vk = True take 4.829 sec
+vj = False and vk = True take 5.480 sec
+vj = False and vk = True take 4.713 sec
+vj = False and vk = True take 5.357 sec
+vj = False and vk = True take 4.594 sec
+vj = False and vk = True take 5.011 sec
+vj = False and vk = True take 4.248 sec
+vj = False and vk = True take 4.986 sec
+vj = False and vk = True take 4.215 sec
+vj = False and vk = True take 4.916 sec
+vj = False and vk = True take 4.166 sec
+vj = False and vk = True take 6.374 sec
+vj = False and vk = True take 5.633 sec
+vj = False and vk = True take 4.743 sec
+vj = False and vk = True take 3.978 sec
+vj = False and vk = True take 5.873 sec
+vj = False and vk = True take 5.120 sec
+vj = False and vk = True take 5.597 sec
+vj = False and vk = True take 4.834 sec
+vj = False and vk = True take 5.562 sec
+vj = False and vk = True take 4.795 sec
+vj = False and vk = True take 5.387 sec
+vj = False and vk = True take 4.623 sec
+vj = False and vk = True take 6.312 sec
+vj = False and vk = True take 5.556 sec
+macro= 1  E= -1578.49824507363  delta_E= -0.0093013  |g|= 0.127597  3 KF 19 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.297 sec
+vj = False and vk = True take 4.552 sec
+vj = False and vk = True take 5.850 sec
+vj = False and vk = True take 5.090 sec
+vj = False and vk = True take 5.945 sec
+vj = False and vk = True take 5.183 sec
+vj = False and vk = True take 6.019 sec
+vj = False and vk = True take 5.275 sec
+vj = False and vk = True take 5.956 sec
+vj = False and vk = True take 5.197 sec
+vj = False and vk = True take 5.623 sec
+vj = False and vk = True take 4.860 sec
+vj = False and vk = True take 6.406 sec
+vj = False and vk = True take 5.655 sec
+vj = False and vk = True take 5.420 sec
+vj = False and vk = True take 4.650 sec
+vj = False and vk = True take 5.367 sec
+vj = False and vk = True take 4.610 sec
+vj = False and vk = True take 5.173 sec
+vj = False and vk = True take 4.414 sec
+vj = False and vk = True take 5.049 sec
+vj = False and vk = True take 4.286 sec
+vj = False and vk = True take 4.978 sec
+vj = False and vk = True take 4.206 sec
+vj = False and vk = True take 6.387 sec
+vj = False and vk = True take 5.660 sec
+vj = False and vk = True take 4.879 sec
+vj = False and vk = True take 4.105 sec
+vj = False and vk = True take 5.113 sec
+vj = False and vk = True take 4.341 sec
+vj = False and vk = True take 5.046 sec
+vj = False and vk = True take 4.262 sec
+vj = False and vk = True take 5.115 sec
+vj = False and vk = True take 4.350 sec
+vj = False and vk = True take 5.127 sec
+vj = False and vk = True take 4.351 sec
+vj = False and vk = True take 6.383 sec
+vj = False and vk = True take 5.656 sec
+vj = False and vk = True take 5.078 sec
+vj = False and vk = True take 4.316 sec
+vj = False and vk = True take 5.611 sec
+vj = False and vk = True take 4.872 sec
+macro= 2  E= -1578.52157068891  delta_E= -0.0233256  |g|= 0.150411  4 KF 21 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.607 sec
+vj = False and vk = True take 4.863 sec
+vj = False and vk = True take 6.131 sec
+vj = False and vk = True take 5.386 sec
+vj = False and vk = True take 6.043 sec
+vj = False and vk = True take 5.289 sec
+vj = False and vk = True take 6.378 sec
+vj = False and vk = True take 5.637 sec
+vj = False and vk = True take 6.207 sec
+vj = False and vk = True take 5.456 sec
+vj = False and vk = True take 5.900 sec
+vj = False and vk = True take 5.143 sec
+vj = False and vk = True take 6.583 sec
+vj = False and vk = True take 5.836 sec
+vj = False and vk = True take 5.722 sec
+vj = False and vk = True take 4.973 sec
+vj = False and vk = True take 5.584 sec
+vj = False and vk = True take 4.816 sec
+vj = False and vk = True take 5.333 sec
+vj = False and vk = True take 4.566 sec
+vj = False and vk = True take 5.131 sec
+vj = False and vk = True take 4.362 sec
+vj = False and vk = True take 4.877 sec
+vj = False and vk = True take 4.099 sec
+vj = False and vk = True take 6.478 sec
+vj = False and vk = True take 5.733 sec
+vj = False and vk = True take 4.643 sec
+vj = False and vk = True take 3.864 sec
+vj = False and vk = True take 5.399 sec
+vj = False and vk = True take 4.655 sec
+vj = False and vk = True take 5.261 sec
+vj = False and vk = True take 4.498 sec
+vj = False and vk = True take 5.186 sec
+vj = False and vk = True take 4.411 sec
+vj = False and vk = True take 5.004 sec
+vj = False and vk = True take 4.243 sec
+vj = False and vk = True take 6.496 sec
+vj = False and vk = True take 5.755 sec
+macro= 3  E= -1578.54679677003  delta_E= -0.0252261  |g|= 0.102174  3 KF 19 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.581 sec
+vj = False and vk = True take 4.822 sec
+vj = False and vk = True take 6.213 sec
+vj = False and vk = True take 5.465 sec
+vj = False and vk = True take 5.782 sec
+vj = False and vk = True take 5.012 sec
+vj = False and vk = True take 6.048 sec
+vj = False and vk = True take 5.284 sec
+vj = False and vk = True take 5.735 sec
+vj = False and vk = True take 4.959 sec
+vj = False and vk = True take 6.514 sec
+vj = False and vk = True take 5.771 sec
+vj = False and vk = True take 5.461 sec
+vj = False and vk = True take 4.712 sec
+vj = False and vk = True take 5.644 sec
+vj = False and vk = True take 4.870 sec
+vj = False and vk = True take 5.615 sec
+vj = False and vk = True take 4.857 sec
+vj = False and vk = True take 5.648 sec
+vj = False and vk = True take 4.875 sec
+vj = False and vk = True take 5.870 sec
+vj = False and vk = True take 5.112 sec
+vj = False and vk = True take 7.766 sec
+vj = False and vk = True take 7.035 sec
+vj = False and vk = True take 5.820 sec
+vj = False and vk = True take 5.059 sec
+vj = False and vk = True take 5.609 sec
+vj = False and vk = True take 4.872 sec
+vj = False and vk = True take 5.626 sec
+vj = False and vk = True take 4.872 sec
+vj = False and vk = True take 5.616 sec
+vj = False and vk = True take 4.860 sec
+vj = False and vk = True take 5.431 sec
+vj = False and vk = True take 4.671 sec
+vj = False and vk = True take 6.586 sec
+vj = False and vk = True take 5.834 sec
+vj = False and vk = True take 5.254 sec
+vj = False and vk = True take 4.502 sec
+vj = False and vk = True take 5.339 sec
+vj = False and vk = True take 4.564 sec
+vj = False and vk = True take 5.257 sec
+vj = False and vk = True take 4.474 sec
+vj = False and vk = True take 5.134 sec
+vj = False and vk = True take 4.348 sec
+vj = False and vk = True take 6.249 sec
+vj = False and vk = True take 5.531 sec
+macro= 4  E= -1578.57503715152  delta_E= -0.0282404  |g|= 0.024904  4 KF 23 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.466 sec
+vj = False and vk = True take 4.714 sec
+vj = False and vk = True take 5.901 sec
+vj = False and vk = True take 5.159 sec
+vj = False and vk = True take 5.855 sec
+vj = False and vk = True take 5.091 sec
+vj = False and vk = True take 6.084 sec
+vj = False and vk = True take 5.337 sec
+vj = False and vk = True take 6.114 sec
+vj = False and vk = True take 5.378 sec
+vj = False and vk = True take 6.626 sec
+vj = False and vk = True take 5.882 sec
+vj = False and vk = True take 6.069 sec
+vj = False and vk = True take 5.316 sec
+vj = False and vk = True take 6.016 sec
+vj = False and vk = True take 5.277 sec
+vj = False and vk = True take 5.775 sec
+vj = False and vk = True take 5.032 sec
+vj = False and vk = True take 5.502 sec
+vj = False and vk = True take 4.756 sec
+vj = False and vk = True take 5.373 sec
+vj = False and vk = True take 4.619 sec
+vj = False and vk = True take 6.361 sec
+vj = False and vk = True take 5.613 sec
+vj = False and vk = True take 5.383 sec
+vj = False and vk = True take 4.634 sec
+macro= 5  E= -1578.59789936465  delta_E= -0.0228622  |g|= 0.0321772  3 KF 13 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.388 sec
+vj = False and vk = True take 4.638 sec
+vj = False and vk = True take 5.870 sec
+vj = False and vk = True take 5.104 sec
+vj = False and vk = True take 5.648 sec
+vj = False and vk = True take 4.881 sec
+vj = False and vk = True take 5.524 sec
+vj = False and vk = True take 4.801 sec
+vj = False and vk = True take 5.425 sec
+vj = False and vk = True take 4.647 sec
+vj = False and vk = True take 5.290 sec
+vj = False and vk = True take 4.532 sec
+vj = False and vk = True take 6.408 sec
+vj = False and vk = True take 5.666 sec
+vj = False and vk = True take 5.050 sec
+vj = False and vk = True take 4.297 sec
+vj = False and vk = True take 4.936 sec
+vj = False and vk = True take 4.157 sec
+vj = False and vk = True take 5.024 sec
+vj = False and vk = True take 4.242 sec
+vj = False and vk = True take 5.053 sec
+vj = False and vk = True take 4.283 sec
+vj = False and vk = True take 5.044 sec
+vj = False and vk = True take 4.262 sec
+vj = False and vk = True take 5.308 sec
+vj = False and vk = True take 4.540 sec
+vj = False and vk = True take 6.488 sec
+vj = False and vk = True take 5.745 sec
+vj = False and vk = True take 5.381 sec
+vj = False and vk = True take 4.619 sec
+vj = False and vk = True take 5.199 sec
+vj = False and vk = True take 4.431 sec
+vj = False and vk = True take 5.161 sec
+vj = False and vk = True take 4.388 sec
+vj = False and vk = True take 5.253 sec
+vj = False and vk = True take 4.510 sec
+vj = False and vk = True take 5.394 sec
+vj = False and vk = True take 4.638 sec
+vj = False and vk = True take 6.935 sec
+vj = False and vk = True take 6.191 sec
+vj = False and vk = True take 5.452 sec
+vj = False and vk = True take 4.703 sec
+vj = False and vk = True take 5.056 sec
+vj = False and vk = True take 4.297 sec
+vj = False and vk = True take 6.366 sec
+vj = False and vk = True take 5.620 sec
+macro= 6  E= -1578.60488570791  delta_E= -0.00698634  |g|= 0.019065  4 KF 23 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.953 sec
+vj = False and vk = True take 5.197 sec
+vj = False and vk = True take 5.683 sec
+vj = False and vk = True take 4.902 sec
+vj = False and vk = True take 5.468 sec
+vj = False and vk = True take 4.709 sec
+vj = False and vk = True take 5.233 sec
+vj = False and vk = True take 4.473 sec
+vj = False and vk = True take 5.149 sec
+vj = False and vk = True take 4.366 sec
+vj = False and vk = True take 6.888 sec
+vj = False and vk = True take 6.146 sec
+vj = False and vk = True take 5.949 sec
+vj = False and vk = True take 5.194 sec
+macro= 7  E= -1578.60693979413  delta_E= -0.00205409  |g|= 0.0205259  2 KF 7 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.955 sec
+vj = False and vk = True take 5.190 sec
+vj = False and vk = True take 5.294 sec
+vj = False and vk = True take 4.540 sec
+vj = False and vk = True take 4.963 sec
+vj = False and vk = True take 4.191 sec
+vj = False and vk = True take 4.817 sec
+vj = False and vk = True take 4.047 sec
+vj = False and vk = True take 4.782 sec
+vj = False and vk = True take 4.011 sec
+vj = False and vk = True take 5.859 sec
+vj = False and vk = True take 5.094 sec
+vj = False and vk = True take 4.619 sec
+vj = False and vk = True take 3.845 sec
+vj = False and vk = True take 4.552 sec
+vj = False and vk = True take 3.794 sec
+vj = False and vk = True take 4.436 sec
+vj = False and vk = True take 3.664 sec
+vj = False and vk = True take 4.295 sec
+vj = False and vk = True take 3.549 sec
+vj = False and vk = True take 4.272 sec
+vj = False and vk = True take 3.515 sec
+vj = False and vk = True take 4.075 sec
+vj = False and vk = True take 3.333 sec
+vj = False and vk = True take 3.900 sec
+vj = False and vk = True take 3.146 sec
+vj = False and vk = True take 7.796 sec
+vj = False and vk = True take 7.071 sec
+vj = False and vk = True take 3.862 sec
+vj = False and vk = True take 3.113 sec
+vj = False and vk = True take 4.057 sec
+vj = False and vk = True take 3.313 sec
+vj = False and vk = True take 3.980 sec
+vj = False and vk = True take 3.237 sec
+vj = False and vk = True take 3.807 sec
+vj = False and vk = True take 3.067 sec
+vj = False and vk = True take 3.648 sec
+vj = False and vk = True take 2.909 sec
+vj = False and vk = True take 3.532 sec
+vj = False and vk = True take 2.792 sec
+vj = False and vk = True take 3.483 sec
+vj = False and vk = True take 2.748 sec
+vj = False and vk = True take 3.466 sec
+vj = False and vk = True take 2.725 sec
+vj = False and vk = True take 5.042 sec
+vj = False and vk = True take 4.275 sec
+vj = False and vk = True take 3.359 sec
+vj = False and vk = True take 2.621 sec
+vj = False and vk = True take 3.599 sec
+vj = False and vk = True take 2.854 sec
+vj = False and vk = True take 3.554 sec
+vj = False and vk = True take 2.809 sec
+vj = False and vk = True take 3.514 sec
+vj = False and vk = True take 2.763 sec
+vj = False and vk = True take 3.442 sec
+vj = False and vk = True take 2.695 sec
+vj = False and vk = True take 4.629 sec
+vj = False and vk = True take 3.863 sec
+macro= 8  E= -1578.60946712065  delta_E= -0.00252733  |g|= 0.00126888  4 KF 29 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 3.882 sec
+vj = False and vk = True take 3.134 sec
+vj = False and vk = True take 3.774 sec
+vj = False and vk = True take 3.011 sec
+vj = False and vk = True take 3.831 sec
+vj = False and vk = True take 3.068 sec
+vj = False and vk = True take 3.877 sec
+vj = False and vk = True take 3.124 sec
+vj = False and vk = True take 3.838 sec
+vj = False and vk = True take 3.075 sec
+vj = False and vk = True take 3.894 sec
+vj = False and vk = True take 3.133 sec
+vj = False and vk = True take 4.117 sec
+vj = False and vk = True take 3.351 sec
+vj = False and vk = True take 5.460 sec
+vj = False and vk = True take 4.699 sec
+vj = False and vk = True take 4.136 sec
+vj = False and vk = True take 3.375 sec
+vj = False and vk = True take 4.515 sec
+vj = False and vk = True take 3.751 sec
+vj = False and vk = True take 5.689 sec
+vj = False and vk = True take 4.935 sec
+macro= 9  E= -1578.60959861108  delta_E= -0.00013149  |g|= 0.00236127  2 KF 11 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.688 sec
+vj = False and vk = True take 4.921 sec
+vj = False and vk = True take 6.083 sec
+vj = False and vk = True take 5.307 sec
+vj = False and vk = True take 5.739 sec
+vj = False and vk = True take 4.982 sec
+vj = False and vk = True take 5.477 sec
+vj = False and vk = True take 4.710 sec
+vj = False and vk = True take 5.695 sec
+vj = False and vk = True take 4.936 sec
+vj = False and vk = True take 5.661 sec
+vj = False and vk = True take 4.904 sec
+vj = False and vk = True take 5.482 sec
+vj = False and vk = True take 4.701 sec
+vj = False and vk = True take 5.481 sec
+vj = False and vk = True take 4.705 sec
+vj = False and vk = True take 5.262 sec
+vj = False and vk = True take 4.479 sec
+vj = False and vk = True take 4.946 sec
+vj = False and vk = True take 4.159 sec
+vj = False and vk = True take 4.756 sec
+vj = False and vk = True take 3.972 sec
+vj = False and vk = True take 6.496 sec
+vj = False and vk = True take 5.738 sec
+vj = False and vk = True take 4.486 sec
+vj = False and vk = True take 3.718 sec
+vj = False and vk = True take 4.735 sec
+vj = False and vk = True take 3.965 sec
+vj = False and vk = True take 4.540 sec
+vj = False and vk = True take 3.768 sec
+vj = False and vk = True take 4.210 sec
+vj = False and vk = True take 3.444 sec
+vj = False and vk = True take 3.996 sec
+vj = False and vk = True take 3.239 sec
+vj = False and vk = True take 6.482 sec
+vj = False and vk = True take 5.741 sec
+vj = False and vk = True take 5.550 sec
+vj = False and vk = True take 4.792 sec
+macro= 10  E= -1578.61923965155  delta_E= -0.00964104  |g|= 0.0163277  3 KF 19 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.538 sec
+vj = False and vk = True take 4.788 sec
+vj = False and vk = True take 5.845 sec
+vj = False and vk = True take 5.077 sec
+vj = False and vk = True take 5.705 sec
+vj = False and vk = True take 4.932 sec
+vj = False and vk = True take 5.511 sec
+vj = False and vk = True take 4.732 sec
+vj = False and vk = True take 5.329 sec
+vj = False and vk = True take 4.555 sec
+vj = False and vk = True take 5.304 sec
+vj = False and vk = True take 4.519 sec
+vj = False and vk = True take 6.502 sec
+vj = False and vk = True take 5.776 sec
+vj = False and vk = True take 5.309 sec
+vj = False and vk = True take 4.548 sec
+vj = False and vk = True take 5.299 sec
+vj = False and vk = True take 4.537 sec
+vj = False and vk = True take 5.408 sec
+vj = False and vk = True take 4.655 sec
+vj = False and vk = True take 5.438 sec
+vj = False and vk = True take 4.687 sec
+vj = False and vk = True take 5.502 sec
+vj = False and vk = True take 4.739 sec
+vj = False and vk = True take 6.511 sec
+vj = False and vk = True take 5.778 sec
+vj = False and vk = True take 5.532 sec
+vj = False and vk = True take 4.776 sec
+vj = False and vk = True take 5.508 sec
+vj = False and vk = True take 4.752 sec
+vj = False and vk = True take 5.343 sec
+vj = False and vk = True take 4.576 sec
+vj = False and vk = True take 5.152 sec
+vj = False and vk = True take 4.413 sec
+vj = False and vk = True take 5.011 sec
+vj = False and vk = True take 4.275 sec
+vj = False and vk = True take 6.632 sec
+vj = False and vk = True take 5.878 sec
+vj = False and vk = True take 5.585 sec
+vj = False and vk = True take 4.843 sec
+macro= 11  E= -1578.62421508926  delta_E= -0.00497544  |g|= 0.0416277  4 KF 20 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.597 sec
+vj = False and vk = True take 4.844 sec
+vj = False and vk = True take 5.484 sec
+vj = False and vk = True take 4.734 sec
+vj = False and vk = True take 5.377 sec
+vj = False and vk = True take 4.612 sec
+vj = False and vk = True take 5.537 sec
+vj = False and vk = True take 4.788 sec
+vj = False and vk = True take 5.684 sec
+vj = False and vk = True take 4.925 sec
+vj = False and vk = True take 6.508 sec
+vj = False and vk = True take 5.788 sec
+vj = False and vk = True take 7.767 sec
+vj = False and vk = True take 7.030 sec
+macro= 12  E= -1578.62731774873  delta_E= -0.00310266  |g|= 0.0316589  2 KF 7 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.572 sec
+vj = False and vk = True take 4.836 sec
+vj = False and vk = True take 5.169 sec
+vj = False and vk = True take 4.409 sec
+vj = False and vk = True take 5.337 sec
+vj = False and vk = True take 4.594 sec
+vj = False and vk = True take 5.254 sec
+vj = False and vk = True take 4.477 sec
+vj = False and vk = True take 5.028 sec
+vj = False and vk = True take 4.271 sec
+vj = False and vk = True take 6.318 sec
+vj = False and vk = True take 5.582 sec
+vj = False and vk = True take 5.042 sec
+vj = False and vk = True take 4.281 sec
+vj = False and vk = True take 5.124 sec
+vj = False and vk = True take 4.367 sec
+vj = False and vk = True take 5.184 sec
+vj = False and vk = True take 4.413 sec
+vj = False and vk = True take 5.174 sec
+vj = False and vk = True take 4.428 sec
+vj = False and vk = True take 5.201 sec
+vj = False and vk = True take 4.435 sec
+vj = False and vk = True take 6.561 sec
+vj = False and vk = True take 5.806 sec
+vj = False and vk = True take 5.827 sec
+vj = False and vk = True take 5.083 sec
+macro= 13  E= -1578.62775356444  delta_E= -0.000435816  |g|= 0.019368  3 KF 13 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.841 sec
+vj = False and vk = True take 5.085 sec
+vj = False and vk = True take 5.498 sec
+vj = False and vk = True take 4.736 sec
+vj = False and vk = True take 5.223 sec
+vj = False and vk = True take 4.464 sec
+vj = False and vk = True take 4.966 sec
+vj = False and vk = True take 4.201 sec
+vj = False and vk = True take 4.943 sec
+vj = False and vk = True take 4.184 sec
+vj = False and vk = True take 4.883 sec
+vj = False and vk = True take 4.112 sec
+vj = False and vk = True take 5.927 sec
+vj = False and vk = True take 5.179 sec
+vj = False and vk = True take 4.983 sec
+vj = False and vk = True take 4.214 sec
+vj = False and vk = True take 5.085 sec
+vj = False and vk = True take 4.297 sec
+vj = False and vk = True take 5.181 sec
+vj = False and vk = True take 4.406 sec
+vj = False and vk = True take 5.341 sec
+vj = False and vk = True take 4.568 sec
+vj = False and vk = True take 5.501 sec
+vj = False and vk = True take 4.724 sec
+vj = False and vk = True take 6.437 sec
+vj = False and vk = True take 5.689 sec
+vj = False and vk = True take 5.556 sec
+vj = False and vk = True take 4.799 sec
+macro= 14  E= -1578.63109762125  delta_E= -0.00334406  |g|= 0.0116868  3 KF 14 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.523 sec
+vj = False and vk = True take 4.782 sec
+vj = False and vk = True take 5.375 sec
+vj = False and vk = True take 4.624 sec
+vj = False and vk = True take 5.217 sec
+vj = False and vk = True take 4.454 sec
+vj = False and vk = True take 5.125 sec
+vj = False and vk = True take 4.371 sec
+vj = False and vk = True take 5.025 sec
+vj = False and vk = True take 4.254 sec
+vj = False and vk = True take 4.893 sec
+vj = False and vk = True take 4.126 sec
+vj = False and vk = True take 6.146 sec
+vj = False and vk = True take 5.397 sec
+vj = False and vk = True take 4.921 sec
+vj = False and vk = True take 4.144 sec
+vj = False and vk = True take 4.905 sec
+vj = False and vk = True take 4.132 sec
+vj = False and vk = True take 4.757 sec
+vj = False and vk = True take 3.978 sec
+vj = False and vk = True take 4.781 sec
+vj = False and vk = True take 4.020 sec
+vj = False and vk = True take 4.798 sec
+vj = False and vk = True take 4.026 sec
+vj = False and vk = True take 4.739 sec
+vj = False and vk = True take 3.965 sec
+vj = False and vk = True take 6.099 sec
+vj = False and vk = True take 5.349 sec
+vj = False and vk = True take 4.689 sec
+vj = False and vk = True take 3.919 sec
+vj = False and vk = True take 4.824 sec
+vj = False and vk = True take 4.048 sec
+vj = False and vk = True take 4.614 sec
+vj = False and vk = True take 3.847 sec
+vj = False and vk = True take 4.475 sec
+vj = False and vk = True take 3.703 sec
+vj = False and vk = True take 4.332 sec
+vj = False and vk = True take 3.560 sec
+vj = False and vk = True take 4.199 sec
+vj = False and vk = True take 3.426 sec
+vj = False and vk = True take 6.248 sec
+vj = False and vk = True take 5.510 sec
+vj = False and vk = True take 4.540 sec
+vj = False and vk = True take 3.778 sec
+macro= 15  E= -1578.63217601453  delta_E= -0.00107839  |g|= 0.0104681  4 KF 22 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 4.538 sec
+vj = False and vk = True take 3.769 sec
+vj = False and vk = True take 4.989 sec
+vj = False and vk = True take 4.221 sec
+vj = False and vk = True take 4.964 sec
+vj = False and vk = True take 4.179 sec
+vj = False and vk = True take 4.971 sec
+vj = False and vk = True take 4.194 sec
+vj = False and vk = True take 4.683 sec
+vj = False and vk = True take 3.912 sec
+vj = False and vk = True take 4.664 sec
+vj = False and vk = True take 3.887 sec
+vj = False and vk = True take 5.903 sec
+vj = False and vk = True take 5.149 sec
+vj = False and vk = True take 5.060 sec
+vj = False and vk = True take 4.289 sec
+vj = False and vk = True take 4.875 sec
+vj = False and vk = True take 4.110 sec
+vj = False and vk = True take 4.773 sec
+vj = False and vk = True take 4.004 sec
+vj = False and vk = True take 4.564 sec
+vj = False and vk = True take 3.797 sec
+vj = False and vk = True take 4.592 sec
+vj = False and vk = True take 3.826 sec
+vj = False and vk = True take 4.536 sec
+vj = False and vk = True take 3.762 sec
+vj = False and vk = True take 6.182 sec
+vj = False and vk = True take 5.450 sec
+vj = False and vk = True take 4.420 sec
+vj = False and vk = True take 3.659 sec
+vj = False and vk = True take 4.400 sec
+vj = False and vk = True take 3.612 sec
+vj = False and vk = True take 4.333 sec
+vj = False and vk = True take 3.559 sec
+vj = False and vk = True take 4.331 sec
+vj = False and vk = True take 3.551 sec
+vj = False and vk = True take 4.330 sec
+vj = False and vk = True take 3.552 sec
+vj = False and vk = True take 7.777 sec
+vj = False and vk = True take 7.040 sec
+vj = False and vk = True take 5.635 sec
+vj = False and vk = True take 4.881 sec
+macro= 16  E= -1578.63211786365  delta_E= 5.81509e-05  |g|= 0.00989278  4 KF 21 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.622 sec
+vj = False and vk = True take 4.885 sec
+vj = False and vk = True take 4.789 sec
+vj = False and vk = True take 4.031 sec
+vj = False and vk = True take 4.482 sec
+vj = False and vk = True take 3.704 sec
+vj = False and vk = True take 4.449 sec
+vj = False and vk = True take 3.680 sec
+vj = False and vk = True take 4.410 sec
+vj = False and vk = True take 3.628 sec
+vj = False and vk = True take 6.580 sec
+vj = False and vk = True take 5.829 sec
+vj = False and vk = True take 5.646 sec
+vj = False and vk = True take 4.892 sec
+macro= 17  E= -1578.63245377528  delta_E= -0.000335912  |g|= 0.00834225  2 KF 7 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 5.643 sec
+vj = False and vk = True take 4.891 sec
+vj = False and vk = True take 4.330 sec
+vj = False and vk = True take 3.556 sec
+vj = False and vk = True take 4.156 sec
+vj = False and vk = True take 3.387 sec
+vj = False and vk = True take 4.179 sec
+vj = False and vk = True take 3.417 sec
+vj = False and vk = True take 5.706 sec
+vj = False and vk = True take 4.967 sec
+vj = False and vk = True take 4.000 sec
+vj = False and vk = True take 3.224 sec
+vj = False and vk = True take 3.945 sec
+vj = False and vk = True take 3.198 sec
+vj = False and vk = True take 3.859 sec
+vj = False and vk = True take 3.095 sec
+vj = False and vk = True take 3.786 sec
+vj = False and vk = True take 3.031 sec
+vj = False and vk = True take 3.770 sec
+vj = False and vk = True take 3.002 sec
+vj = False and vk = True take 3.750 sec
+vj = False and vk = True take 3.003 sec
+vj = False and vk = True take 3.743 sec
+vj = False and vk = True take 2.979 sec
+vj = False and vk = True take 3.627 sec
+vj = False and vk = True take 2.877 sec
+vj = False and vk = True take 5.120 sec
+vj = False and vk = True take 4.367 sec
+vj = False and vk = True take 3.531 sec
+vj = False and vk = True take 2.791 sec
+vj = False and vk = True take 3.488 sec
+vj = False and vk = True take 2.743 sec
+vj = False and vk = True take 3.243 sec
+vj = False and vk = True take 2.504 sec
+vj = False and vk = True take 3.139 sec
+vj = False and vk = True take 2.404 sec
+vj = False and vk = True take 3.046 sec
+vj = False and vk = True take 2.317 sec
+vj = False and vk = True take 2.967 sec
+vj = False and vk = True take 2.238 sec
+vj = False and vk = True take 2.877 sec
+vj = False and vk = True take 2.150 sec
+vj = False and vk = True take 4.253 sec
+vj = False and vk = True take 3.487 sec
+vj = False and vk = True take 2.718 sec
+vj = False and vk = True take 1.998 sec
+vj = False and vk = True take 2.657 sec
+vj = False and vk = True take 1.943 sec
+vj = False and vk = True take 2.599 sec
+vj = False and vk = True take 1.888 sec
+vj = False and vk = True take 2.474 sec
+vj = False and vk = True take 1.779 sec
+vj = False and vk = True take 2.364 sec
+vj = False and vk = True take 1.687 sec
+vj = False and vk = True take 2.308 sec
+vj = False and vk = True take 1.637 sec
+vj = False and vk = True take 2.198 sec
+vj = False and vk = True take 1.539 sec
+vj = False and vk = True take 3.703 sec
+vj = False and vk = True take 2.946 sec
+vj = False and vk = True take 2.082 sec
+vj = False and vk = True take 1.458 sec
+vj = False and vk = True take 2.059 sec
+vj = False and vk = True take 1.430 sec
+vj = False and vk = True take 1.932 sec
+vj = False and vk = True take 1.327 sec
+vj = False and vk = True take 1.798 sec
+vj = False and vk = True take 1.223 sec
+vj = False and vk = True take 3.151 sec
+vj = False and vk = True take 2.416 sec
+macro= 18  E= -1578.63295759544  delta_E= -0.00050382  |g|= 5.71849e-05  5 KF 35 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 1.949 sec
+vj = False and vk = True take 1.346 sec
+vj = False and vk = True take 1.942 sec
+vj = False and vk = True take 1.332 sec
+vj = False and vk = True take 1.928 sec
+vj = False and vk = True take 1.342 sec
+vj = False and vk = True take 1.966 sec
+vj = False and vk = True take 1.372 sec
+vj = False and vk = True take 1.922 sec
+vj = False and vk = True take 1.336 sec
+vj = False and vk = True take 1.867 sec
+vj = False and vk = True take 1.293 sec
+vj = False and vk = True take 1.888 sec
+vj = False and vk = True take 1.302 sec
+vj = False and vk = True take 1.791 sec
+vj = False and vk = True take 1.232 sec
+vj = False and vk = True take 1.690 sec
+vj = False and vk = True take 1.155 sec
+vj = False and vk = True take 2.815 sec
+vj = False and vk = True take 2.083 sec
+macro= 19  E= -1578.63295759944  delta_E= -4.00178e-09  |g|= 2.28166e-05  1 KF 10 JK
+
+WARN: NLC contribution in gen_response is NOT included
+
+vj = False and vk = True take 1.857 sec
+vj = False and vk = True take 1.283 sec
+vj = False and vk = True take 0.640 sec
+vj = False and vk = True take 0.320 sec
+macro= 20  E= -1578.6329575995  delta_E= -5.27507e-11  |g|= 9.03081e-06  1 KF 2 JK
+Canonicalize SCF orbitals
+macro X = 21  E=-1578.6329575995  |g|= 9.03081e-06  total 63 KF 362 JK
+converged SCF energy = -1578.6329575995  <S^2> = 3.4652329  2S+1 = 3.8549879
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = tm_ru_bpy3_p2_t1_df_dft_wb97m_v_def2_tzvpp
+xyz = tm_ru_bpy3_p2.xyz
+method = df-dft
+xc = wb97m-v
+basis = def2-tzvpp
+charge = 2
+spin = 2
+solvent = none
+grad = false
+hessian = false
+atoms = 61
+basis_functions = 1508
+status = converged
+exchange = exact
+scf_cycles = 197
+energy_hartree = -1578.6329575994973
+spin_squared = 3.465233
+time_s = 8746.059692
+scf_time_s = 8746.059692
+compile_time_s = 2313.323008
+kernels_compiled = 4622
+gpu_memory_gb = 4.53
+peak_power_w = 302.31
+gpu_energy_j = 1596412.701

@@ -1,0 +1,10 @@
+{
+ "task_id": "rxn_hcn_hnc_ts_df_dft_wb97m_v_def2_tzvpp_hess",
+ "imaginary_frequencies": 1,
+ "zero_point_energy_hartree": 0.00960494422445813,
+ "frequencies_cm1": [
+  -711.5426,
+  2098.7537,
+  2117.3294
+ ]
+}

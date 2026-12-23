@@ -1,0 +1,252 @@
+System: uname_result(system='Linux', release='6.6.159+', version='#1 SMP Thu Oct 22 03:07:54 UTC 2026', machine='x86_64')  Threads 12
+Python 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]
+numpy 2.4.6  scipy 1.16.3  h5py 3.14.0
+Date: Thu Dec  3 00:05:15 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.13/dist-packages/pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 5
+[INPUT] max_memory = 4000 
+[INPUT] num. atoms = 20
+[INPUT] num. electrons = 80
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 C      3.677260943100  -0.248136722400  -0.600292199700 AA    6.949016071019  -0.468910446783  -1.134387852146 Bohr   0.0
+[INPUT]  2 C      2.300857753000   0.344054035800  -0.776971903100 AA    4.347991004752   0.650167899713  -1.468264103341 Bohr   0.0
+[INPUT]  3 O      2.137962680100   1.358787972500  -1.444426515200 AA    4.040163929930   2.567737129378  -2.729570520788 Bohr   0.0
+[INPUT]  4 N      1.333978474300  -0.370362000000  -0.092446275700 AA    2.520853972492  -0.699882746946  -0.174698142309 Bohr   0.0
+[INPUT]  5 C     -0.049480074500  -0.103255040400  -0.031804611300 AA   -0.093503789428  -0.195123747337  -0.060102004855 Bohr   0.0
+[INPUT]  6 C     -0.670356935700   0.959041916900  -0.691813623200 AA   -1.266791014176   1.812326564919  -1.307338277091 Bohr   0.0
+[INPUT]  7 C     -2.051196250500   1.152465250600  -0.579370387000 AA   -3.876199141180   2.177843691712  -1.094851356113 Bohr   0.0
+[INPUT]  8 C     -2.812387173600   0.284850765900   0.191914449300 AA   -5.314641514344   0.538289933924   0.362665748524 Bohr   0.0
+[INPUT]  9 O     -4.153343161100   0.512702331900   0.271942668600 AA   -7.848681075814   0.968866990717   0.513897165237 Bohr   0.0
+[INPUT] 10 C     -2.215382662300  -0.778728716500   0.856493823500 AA   -4.186466492857  -1.471583999519   1.618538753797 Bohr   0.0
+[INPUT] 11 C     -0.834608839300  -0.970291981600   0.742670587100 AA   -1.577182127418  -1.833586106086   1.403444010389 Bohr   0.0
+[INPUT] 12 H      4.316018057400   0.062749287900  -1.432080720000 AA    8.156092077163   0.118578968642  -2.706240349070 Bohr   0.0
+[INPUT] 13 H      3.635135390100  -1.341155462600  -0.596177421000 AA    6.869410313003  -2.534416514778  -1.126612047340 Bohr   0.0
+[INPUT] 14 H      4.106636198200   0.107599222400   0.339908374200 AA    7.760417707823   0.203333061552   0.642333734684 Bohr   0.0
+[INPUT] 15 H      1.651859156400  -1.174148181100   0.433464960300 AA    3.121561401951  -2.218818491935   0.819130059562 Bohr   0.0
+[INPUT] 16 H     -0.111054862700   1.658603151900  -1.304811049500 AA   -0.209863275304   3.134305706431  -2.465735527861 Bohr   0.0
+[INPUT] 17 H     -2.526051024500   1.981862363600  -1.096242938600 AA   -4.773544612982   3.745177083787  -2.071598919942 Bohr   0.0
+[INPUT] 18 H     -4.552547303200  -0.165630952800   0.840267968100 AA   -8.603067572175  -0.312997138543   1.587876330954 Bohr   0.0
+[INPUT] 19 H     -2.799821049900  -1.463707182600   1.462130415300 AA   -5.290894982103  -2.766005701673   2.763026043314 Bohr   0.0
+[INPUT] 20 H     -0.383479308400  -1.807300058300   1.269005529400 AA   -0.724670867314  -3.415302135097   2.398072901125 Bohr   0.0
+[INPUT] ---------------- BASIS SET ---------------- 
+[INPUT] l, kappa, [nprim/nctr], expnt,             c_1 c_2 ...
+[INPUT] N
+[INPUT] 0    0    [6    /1   ]  19730.800647      0.00021887984991
+                                2957.8958745      0.0016960708803
+                                673.22133595      0.0087954603538
+                                190.68249494      0.035359382605
+                                62.295441898      0.11095789217
+                                22.654161182      0.24982972552
+[INPUT] 0    0    [2    /1   ]  8.9791477428      0.40623896148
+                                3.686300237       0.24338217176
+[INPUT] 0    0    [1    /1   ]  0.84660076805        1
+[INPUT] 0    0    [1    /1   ]  0.33647133771        1
+[INPUT] 0    0    [1    /1   ]  0.13647653675        1
+[INPUT] 1    0    [4    /1   ]  49.20038051       0.0055552416751
+                                11.346790537      0.038052379723
+                                3.4273972411      0.14953671029
+                                1.1785525134      0.3494930523
+[INPUT] 1    0    [1    /1   ]  0.41642204972        1
+[INPUT] 1    0    [1    /1   ]  0.14260826011        1
+[INPUT] 2    0    [1    /1   ]  1.654                1
+[INPUT] 2    0    [1    /1   ]  0.469                1
+[INPUT] 3    0    [1    /1   ]  1.093                1
+[INPUT] H
+[INPUT] 0    0    [3    /1   ]  34.061341         0.0060251978
+                                5.1235746         0.045021094
+                                1.1646626         0.20189726
+[INPUT] 0    0    [1    /1   ]  0.32723041           1
+[INPUT] 0    0    [1    /1   ]  0.10307241           1
+[INPUT] 1    0    [1    /1   ]  0.8                  1
+[INPUT] C
+[INPUT] 0    0    [6    /1   ]  13575.349682      0.00022245814352
+                                2035.233368       0.0017232738252
+                                463.22562359      0.0089255715314
+                                131.20019598      0.035727984502
+                                42.853015891      0.11076259931
+                                15.584185766      0.24295627626
+[INPUT] 0    0    [2    /1   ]  6.2067138508      0.41440263448
+                                2.5764896527      0.23744968655
+[INPUT] 0    0    [1    /1   ]  0.57696339419        1
+[INPUT] 0    0    [1    /1   ]  0.22972831358        1
+[INPUT] 0    0    [1    /1   ]  0.095164440028       1
+[INPUT] 1    0    [4    /1   ]  34.697232244      0.0053333657805
+                                7.9582622826      0.035864109092
+                                2.3780826883      0.14215873329
+                                0.81433208183     0.34270471845
+[INPUT] 1    0    [1    /1   ]  0.28887547253        1
+[INPUT] 1    0    [1    /1   ]  0.10056823671        1
+[INPUT] 2    0    [1    /1   ]  1.097                1
+[INPUT] 2    0    [1    /1   ]  0.318                1
+[INPUT] 3    0    [1    /1   ]  0.761                1
+[INPUT] O
+[INPUT] 0    0    [6    /1   ]  27032.382631      0.00021726302465
+                                4052.3871392      0.0016838662199
+                                922.3272271       0.0087395616265
+                                261.24070989      0.035239968808
+                                85.354641351      0.11153519115
+                                31.035035245      0.25588953961
+[INPUT] 0    0    [2    /1   ]  12.260860728      0.39768730901
+                                4.9987076005      0.2462784943
+[INPUT] 0    0    [1    /1   ]  1.1703108158         1
+[INPUT] 0    0    [1    /1   ]  0.46474740994        1
+[INPUT] 0    0    [1    /1   ]  0.18504536357        1
+[INPUT] 1    0    [4    /1   ]  63.274954801      0.0060685103418
+                                14.627049379      0.041912575824
+                                4.4501223456      0.16153841088
+                                1.5275799647      0.35706951311
+[INPUT] 1    0    [1    /1   ]  0.52935117943        1
+[INPUT] 1    0    [1    /1   ]  0.1747842127         1
+[INPUT] 2    0    [1    /1   ]  2.314                1
+[INPUT] 2    0    [1    /1   ]  0.645                1
+[INPUT] 3    0    [1    /1   ]  1.428                1
+
+nuclear repulsion = 571.069248445811
+number of shells = 157
+number of NR pGTOs = 578
+number of NR cGTOs = 395
+basis = def2-tzvp
+ecp = {}
+CPU time:         4.33
+Psi4 predefined JKFIT basis set def2-tzvp-jkfit for HF
+Default auxbasis def2-tzvp-jkfit is applied universally
+num shells = 329, num cGTOs = 993
+
+
+******** <class 'gpu4pyscf.df.df_jk.DFRHF'> ********
+method = DFRHF
+initial guess = minao
+damping factor = None
+level_shift factor = None
+DIIS = <class 'gpu4pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 100
+direct_scf = False
+chkfile to save SCF result = /tmp/tmpooxpe3n1
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+Build CDERI ...
+num shells = 329, num cGTOs = 993
+Building cderi for omega=None, lr_factor=None, sr_factor=None
+int2c2e_kernel, nimgs = 1
+    CPU time for Initialize q_cond                                       0.03 sec, wall time      0.03 sec, GPU time     29.48 ms
+E1 = -1827.5748115903934  E2 = 740.9825085065568  Ecoul = 809.9531576304669  Exc = -68.9706491239101
+init E= -515.523054638026
+cond(S) = 1134003.144686233
+    CPU time for SCF initialization                                      1.79 sec, wall time      1.54 sec, GPU time   1535.45 ms
+  HOMO = -0.176350773730087  LUMO = 0.0319444873305167  gap/eV = 5.66800
+E1 = -1829.2801710158005  E2 = 745.8950498723175  Ecoul = 813.6915451310762  Exc = -67.79649525875868
+    CPU time for cycle=1                                                 0.15 sec, wall time      0.15 sec, GPU time    152.45 ms
+cycle= 1 E= -512.315872697672  delta_E= 3.21  |g|= 0.987  |ddm|= 3.51
+  HOMO = -0.312571289357875  LUMO = 0.0751055172273325  gap/eV = 10.54922
+E1 = -1831.3176813930343  E2 = 747.7840025794432  Ecoul = 815.4633672518073  Exc = -67.67936467236416
+    CPU time for cycle=2                                                 0.12 sec, wall time      0.12 sec, GPU time    121.60 ms
+cycle= 2 E= -512.46443036778  delta_E= -0.149  |g|= 0.734  |ddm|= 1.49
+  HOMO = -0.296218394040695  LUMO = 0.105334331558562  gap/eV = 10.92681
+E1 = -1831.1407946548788  E2 = 747.5100152056477  Ecoul = 815.3878155115559  Exc = -67.87780030590818
+    CPU time for cycle=3                                                 0.12 sec, wall time      0.12 sec, GPU time    119.92 ms
+cycle= 3 E= -512.56153100342  delta_E= -0.0971  |g|= 0.123  |ddm|= 0.652
+  HOMO = -0.291534977577634  LUMO = 0.113813649593067  gap/eV = 11.03010
+E1 = -1830.9913320429248  E2 = 747.3559744480631  Ecoul = 815.2304584199028  Exc = -67.87448397183971
+    CPU time for cycle=4                                                 0.12 sec, wall time      0.12 sec, GPU time    120.15 ms
+cycle= 4 E= -512.566109149051  delta_E= -0.00458  |g|= 0.0372  |ddm|= 0.179
+  HOMO = -0.294205144698262  LUMO = 0.111669305561075  gap/eV = 11.04441
+E1 = -1831.0517374866395  E2 = 747.4159880823054  Ecoul = 815.2943393655248  Exc = -67.87835128321944
+    CPU time for cycle=5                                                 0.12 sec, wall time      0.12 sec, GPU time    122.44 ms
+cycle= 5 E= -512.566500958523  delta_E= -0.000392  |g|= 0.0118  |ddm|= 0.0625
+  HOMO = -0.294310771916822  LUMO = 0.111878516555776  gap/eV = 11.05297
+E1 = -1831.06481272313  E2 = 747.4289991079852  Ecoul = 815.310570426465  Exc = -67.88157131847981
+    CPU time for cycle=6                                                 0.12 sec, wall time      0.12 sec, GPU time    120.62 ms
+cycle= 6 E= -512.566565169334  delta_E= -6.42e-05  |g|= 0.00504  |ddm|= 0.021
+  HOMO = -0.294040934438809  LUMO = 0.112036902637602  gap/eV = 11.04994
+E1 = -1831.0539688860003  E2 = 747.4181371174277  Ecoul = 815.2993411503887  Exc = -67.88120403296102
+    CPU time for cycle=7                                                 0.12 sec, wall time      0.12 sec, GPU time    120.71 ms
+cycle= 7 E= -512.566583322762  delta_E= -1.82e-05  |g|= 0.00199  |ddm|= 0.0135
+  HOMO = -0.294149493840671  LUMO = 0.112055288203349  gap/eV = 11.05340
+E1 = -1831.0603232001542  E2 = 747.4244891106471  Ecoul = 815.3060883449052  Exc = -67.88159923425815
+    CPU time for cycle=8                                                 0.12 sec, wall time      0.12 sec, GPU time    120.67 ms
+cycle= 8 E= -512.566585643696  delta_E= -2.32e-06  |g|= 0.000786  |ddm|= 0.00428
+  HOMO = -0.294100459831729  LUMO = 0.11207252743484  gap/eV = 11.05253
+E1 = -1831.0594587387436  E2 = 747.4236242633925  Ecoul = 815.3052496176726  Exc = -67.88162535428012
+    CPU time for cycle=9                                                 0.12 sec, wall time      0.12 sec, GPU time    120.93 ms
+cycle= 9 E= -512.566586029541  delta_E= -3.86e-07  |g|= 0.000247  |ddm|= 0.00179
+  HOMO = -0.294087915662651  LUMO = 0.112070230371321  gap/eV = 11.05213
+E1 = -1831.0590489500519  E2 = 747.423214442462  Ecoul = 815.3047802039052  Exc = -67.8815657614432
+    CPU time for cycle=10                                                0.12 sec, wall time      0.12 sec, GPU time    121.06 ms
+cycle= 10 E= -512.566586061779  delta_E= -3.22e-08  |g|= 0.0001  |ddm|= 0.000477
+  HOMO = -0.294084598813187  LUMO = 0.112074006298686  gap/eV = 11.05214
+E1 = -1831.0591956168298  E2 = 747.4233611037803  Ecoul = 815.3049328610003  Exc = -67.88157175722006
+    CPU time for cycle=11                                                0.12 sec, wall time      0.12 sec, GPU time    121.08 ms
+cycle= 11 E= -512.566586067239  delta_E= -5.46e-09  |g|= 2.75e-05  |ddm|= 0.000243
+  HOMO = -0.294083640686122  LUMO = 0.112072038168257  gap/eV = 11.05206
+E1 = -1831.0591877604747  E2 = 747.4233532469839  Ecoul = 815.3049209125518  Exc = -67.8815676655679
+    CPU time for cycle=12                                                0.12 sec, wall time      0.12 sec, GPU time    120.79 ms
+cycle= 12 E= -512.56658606768  delta_E= -4.41e-10  |g|= 9.19e-06  |ddm|= 6.61e-05
+    CPU time for SCF                                                     3.31 sec, wall time      3.06 sec, GPU time   3058.04 ms
+converged SCF energy = -512.56658606768
+Psi4 predefined RIFIT basis set def2-tzvp-ri for mp2fit
+Default auxbasis def2-tzvp-ri is applied universally
+num shells = 305, num cGTOs = 971
+num shells = 305, num cGTOs = 971
+    CPU time for Initialize q_cond                                       0.03 sec, wall time      0.03 sec, GPU time     27.56 ms
+E1 = -1831.0591877604747  E2 = 747.4233532469839  Ecoul = 815.3049209125518  Exc = -67.8815676655679
+    CPU time for ehf in DFMP2                                            0.16 sec, wall time      0.16 sec, GPU time    161.14 ms
+    CPU time for in dfmp2_kernel_one_gpu, build intopt                   0.09 sec, wall time      0.09 sec, GPU time     91.37 ms
+int2c2e_kernel, nimgs = 1
+j2c decomposition by Cholesky decomposition
+    CPU time for get_j2c_decomp by cd                                    0.01 sec, wall time      0.01 sec, GPU time      5.38 ms
+    CPU time for in dfmp2_kernel_one_gpu, build j2c and decompose        0.02 sec, wall time      0.02 sec, GPU time     19.02 ms
+Estimation for j3c batch: aux_batch_size=5379, batch_ov_size=2243801
+    CPU time for get_j3c_ovl_cart_bdiv_gpu                               0.19 sec, wall time      0.19 sec, GPU time    192.47 ms
+    CPU time for sph2cart_j3c_ovl_bdiv                                   0.01 sec, wall time      0.01 sec, GPU time     13.59 ms
+    CPU time for decompose_j3c at device 0                               0.05 sec, wall time      0.05 sec, GPU time     52.90 ms
+    CPU time for in dfmp2_kernel_one_gpu, build cderi_ovl                0.27 sec, wall time      0.27 sec, GPU time    267.13 ms
+    CPU time for get_dfmp2_energy_pair_intra at device 0                 1.01 sec, wall time      1.01 sec, GPU time   1009.95 ms
+    CPU time for in dfmp2_kernel_one_gpu, mp2 occ pair corr energy       1.01 sec, wall time      1.01 sec, GPU time   1010.07 ms
+    CPU time for dfmp2_kernel_one_gpu                                    1.39 sec, wall time      1.39 sec, GPU time   1387.66 ms
+e_corr_os: -1.6018974376426809
+e_corr_ss: -0.5187741729392901
+    CPU time for DFMP2                                                   1.55 sec, wall time      1.55 sec, GPU time   1552.41 ms
+E(DFMP2) = -514.687257678262  E_corr = -2.12067161058197
+E(SCS-DFMP2) = -514.661787717165  E_corr = -2.09520164948431
+E_corr(same-spin) = -0.51877417293929
+E_corr(oppo-spin) = -1.60189743764268
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = drug_paracetamol_df_mp2_hf_def2_tzvp
+xyz = drug_paracetamol.xyz
+method = df-mp2
+xc = hf
+basis = def2-tzvp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 20
+basis_functions = 395
+status = converged
+exchange = density-fitted
+scf_cycles = 12
+energy_hartree = -514.6872576782622
+scf_energy_hartree = -512.5665860676802
+correlation_energy_hartree = -2.120671610581971
+time_s = 4.630212
+scf_time_s = 3.05812
+mp2_time_s = 1.572092
+gpu_memory_gb = 1.5363
+average_power_w = 39.59
+peak_power_w = 48.73
+gpu_energy_j = 196.731

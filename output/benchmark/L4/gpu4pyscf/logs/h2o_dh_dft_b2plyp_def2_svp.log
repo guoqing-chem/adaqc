@@ -1,0 +1,219 @@
+System: uname_result(system='Linux', release='6.6.159+', version='#1 SMP Thu Oct 22 03:07:54 UTC 2026', machine='x86_64')  Threads 12
+Python 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]
+numpy 2.4.6  scipy 1.16.3  h5py 3.14.0
+Date: Thu Dec  3 00:03:51 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.13/dist-packages/pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 5
+[INPUT] max_memory = 4000 
+[INPUT] num. atoms = 3
+[INPUT] num. electrons = 10
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 O      0.005826501800   0.397772277700   0.000000000000 AA    0.011010492666   0.751680664797   0.000000000000 Bohr   0.0
+[INPUT]  2 H     -0.766299519200  -0.187704052200   0.000000000000 AA   -1.448096220674  -0.354709251129   0.000000000000 Bohr   0.0
+[INPUT]  3 H      0.760473017400  -0.210068225400   0.000000000000 AA    1.437085728008  -0.396971413479   0.000000000000 Bohr   0.0
+[INPUT] ---------------- BASIS SET ---------------- 
+[INPUT] l, kappa, [nprim/nctr], expnt,             c_1 c_2 ...
+[INPUT] H
+[INPUT] 0    0    [3    /1   ]  13.010701         0.019682158
+                                1.9622572         0.13796524
+                                0.44453796        0.47831935
+[INPUT] 0    0    [1    /1   ]  0.12194962           1
+[INPUT] 1    0    [1    /1   ]  0.8                  1
+[INPUT] O
+[INPUT] 0    0    [5    /1   ]  2266.1767785      -0.0053431809926
+                                340.87010191      -0.03989003923
+                                77.363135167      -0.17853911985
+                                21.47964494       -0.46427684959
+                                6.6589433124      -0.44309745172
+[INPUT] 0    0    [1    /1   ]  0.80975975668        1
+[INPUT] 0    0    [1    /1   ]  0.25530772234        1
+[INPUT] 1    0    [3    /1   ]  17.721504317      0.043394573193
+                                3.863550544       0.23094120765
+                                1.0480920883      0.51375311064
+[INPUT] 1    0    [1    /1   ]  0.27641544411        1
+[INPUT] 2    0    [1    /1   ]  1.2                  1
+
+nuclear repulsion = 9.08426430237009
+number of shells = 12
+number of NR pGTOs = 38
+number of NR cGTOs = 24
+basis = def2-svp
+ecp = {}
+CPU time:         4.24
+Psi4 predefined JKFIT basis set def2-svp-jkfit for HF
+Default auxbasis def2-svp-jkfit is applied universally
+num shells = 37, num cGTOs = 113
+
+
+******** <class 'gpu4pyscf.df.df_jk.DFRKS'> ********
+method = DFRKS
+initial guess = minao
+damping factor = None
+level_shift factor = None
+DIIS = <class 'gpu4pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 100
+direct_scf = False
+chkfile to save SCF result = /tmp/tmp3s46p09c
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = 0.53*HF + 0.47*B88, 0.73*LYP
+radial grids: 
+Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x7d2381393600>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x7d2381393740>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+atom O rad-grids = 75, ang-grids = [ 50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50
+  50  50  50  50  50  86  86  86  86  86  86  86  86  86 266 266 266 266
+ 266 266 266 302 302 302 302 302 302 302 302 302 302 302 302 302 302 302
+ 302 302 302 302 302 266 266 266 266 266 266 266 266 266 266 266 266 266
+ 266 266 266]
+atom H rad-grids = 50, ang-grids = [ 50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  86  86  86
+  86 266 266 266 266 266 302 302 302 302 302 302 302 302 302 302 302 302
+ 302 266 266 266 266 266 266 266 266 266 266 266 266 266]
+Padding 94 grids
+tot grids = 33792
+    [0 1] : 4
+    [0 3] : 2
+    [0 5] : 1
+    [1 1] : 3
+    [1 3] : 1
+    [2 1] : 1
+nelec by numeric integration = 9.981188307658403
+    CPU time for vxc                                                     0.27 sec, wall time      0.27 sec, GPU time    265.53 ms
+Build CDERI ...
+num shells = 37, num cGTOs = 113
+Building cderi for omega=None, lr_factor=None, sr_factor=None
+int2c2e_kernel, nimgs = 1
+    CPU time for veff                                                    0.59 sec, wall time      0.59 sec, GPU time    594.22 ms
+    CPU time for Initialize q_cond                                       0.02 sec, wall time      0.02 sec, GPU time     16.87 ms
+E1 = -121.34758886694746  E2 = 36.14539365591989  Ecoul = 45.104896803135354  Exc = -8.959503147215463
+init E= -76.1179309086575
+cond(S) = 99.65482581697668
+    CPU time for SCF initialization                                      1.17 sec, wall time      1.04 sec, GPU time   1041.42 ms
+  HOMO = -0.450172309826521  LUMO = 0.0392154599526119  gap/eV = 13.31692
+nelec by numeric integration = 10.000000161392503
+    CPU time for vxc                                                     0.02 sec, wall time      0.02 sec, GPU time     17.72 ms
+    CPU time for veff                                                    0.00 sec, wall time      0.00 sec, GPU time      3.25 ms
+E1 = -124.45854035479992  E2 = 39.21278168513044  Ecoul = 48.637311746098995  Exc = -9.424530060968554
+    CPU time for cycle=1                                                 0.03 sec, wall time      0.03 sec, GPU time     28.76 ms
+cycle= 1 E= -76.1614943672994  delta_E= -0.0436  |g|= 0.577  |ddm|= 1.36
+  HOMO = -0.246421869224775  LUMO = 0.110200406917793  gap/eV = 9.70419
+nelec by numeric integration = 10.000000186345696
+    CPU time for vxc                                                     0.01 sec, wall time      0.01 sec, GPU time     12.63 ms
+    CPU time for veff                                                    0.00 sec, wall time      0.00 sec, GPU time      2.60 ms
+E1 = -121.23156609108834  E2 = 35.97807304282629  Ecoul = 44.97350862365263  Exc = -8.995435580826337
+    CPU time for cycle=2                                                 0.02 sec, wall time      0.02 sec, GPU time     20.84 ms
+cycle= 2 E= -76.169228745892  delta_E= -0.00773  |g|= 0.556  |ddm|= 0.705
+  HOMO = -0.380353750332949  LUMO = 0.0926461046488191  gap/eV = 12.87098
+nelec by numeric integration = 10.000000175556583
+    CPU time for vxc                                                     0.01 sec, wall time      0.01 sec, GPU time     12.28 ms
+    CPU time for veff                                                    0.00 sec, wall time      0.00 sec, GPU time      2.58 ms
+E1 = -122.94251018244682  E2 = 37.633999379457435  Ecoul = 46.85323315432676  Exc = -9.219233774869327
+    CPU time for cycle=3                                                 0.02 sec, wall time      0.02 sec, GPU time     19.13 ms
+cycle= 3 E= -76.2242465006193  delta_E= -0.055  |g|= 0.0202  |ddm|= 0.349
+  HOMO = -0.376127170717292  LUMO = 0.0971870608482677  gap/eV = 12.87954
+nelec by numeric integration = 10.000000175081649
+    CPU time for vxc                                                     0.01 sec, wall time      0.01 sec, GPU time     12.14 ms
+    CPU time for veff                                                    0.00 sec, wall time      0.00 sec, GPU time      2.52 ms
+E1 = -122.89893005890427  E2 = 37.590337293325334  Ecoul = 46.80413862208631  Exc = -9.213801328760983
+    CPU time for cycle=4                                                 0.02 sec, wall time      0.02 sec, GPU time     19.09 ms
+cycle= 4 E= -76.2243284632088  delta_E= -8.2e-05  |g|= 0.00354  |ddm|= 0.0113
+  HOMO = -0.377118239643692  LUMO = 0.0972000139741076  gap/eV = 12.90686
+nelec by numeric integration = 10.000000174967692
+    CPU time for vxc                                                     0.01 sec, wall time      0.01 sec, GPU time     13.05 ms
+    CPU time for veff                                                    0.00 sec, wall time      0.00 sec, GPU time      2.51 ms
+E1 = -122.90394272591115  E2 = 37.59534629109996  Ecoul = 46.810107997400735  Exc = -9.214761706300775
+    CPU time for cycle=5                                                 0.02 sec, wall time      0.02 sec, GPU time     20.17 ms
+cycle= 5 E= -76.2243321324411  delta_E= -3.67e-06  |g|= 0.000397  |ddm|= 0.00349
+  HOMO = -0.377279973261797  LUMO = 0.0971527375940364  gap/eV = 12.90997
+nelec by numeric integration = 10.000000174946603
+    CPU time for vxc                                                     0.01 sec, wall time      0.01 sec, GPU time     12.04 ms
+    CPU time for veff                                                    0.00 sec, wall time      0.00 sec, GPU time      2.52 ms
+E1 = -122.90453424148224  E2 = 37.59593774846269  Ecoul = 46.81079840082676  Exc = -9.214860652364075
+    CPU time for cycle=6                                                 0.02 sec, wall time      0.02 sec, GPU time     19.30 ms
+cycle= 6 E= -76.2243321906494  delta_E= -5.82e-08  |g|= 3.46e-05  |ddm|= 0.000467
+  HOMO = -0.377283435938457  LUMO = 0.0971497129344922  gap/eV = 12.90998
+nelec by numeric integration = 10.000000174944658
+    CPU time for vxc                                                     0.01 sec, wall time      0.01 sec, GPU time     12.49 ms
+    CPU time for veff                                                    0.00 sec, wall time      0.00 sec, GPU time      2.46 ms
+E1 = -122.90450081563618  E2 = 37.59590432203859  Ecoul = 46.81076071052231  Exc = -9.214856388483714
+    CPU time for cycle=7                                                 0.02 sec, wall time      0.02 sec, GPU time     19.76 ms
+cycle= 7 E= -76.2243321912275  delta_E= -5.78e-10  |g|= 3.47e-06  |ddm|= 5.3e-05
+    CPU time for SCF                                                     1.33 sec, wall time      1.21 sec, GPU time   1205.60 ms
+converged SCF energy = -76.2243321912275
+Psi4 predefined RIFIT basis set def2-svp-ri for mp2fit
+Default auxbasis def2-svp-ri is applied universally
+num shells = 28, num cGTOs = 76
+num shells = 28, num cGTOs = 76
+nelec by numeric integration = 10.000000174944658
+    CPU time for vxc                                                     0.01 sec, wall time      0.01 sec, GPU time     12.40 ms
+    CPU time for veff                                                    0.00 sec, wall time      0.00 sec, GPU time      2.54 ms
+    CPU time for Initialize q_cond                                       0.01 sec, wall time      0.01 sec, GPU time     14.26 ms
+E1 = -122.90450081563618  E2 = 37.59590432203859  Ecoul = 46.81076071052231  Exc = -9.214856388483714
+    CPU time for ehf in DFMP2                                            0.05 sec, wall time      0.05 sec, GPU time     47.97 ms
+    CPU time for in dfmp2_kernel_one_gpu, build intopt                   0.05 sec, wall time      0.05 sec, GPU time     47.22 ms
+int2c2e_kernel, nimgs = 1
+j2c decomposition by Cholesky decomposition
+    CPU time for get_j2c_decomp by cd                                    0.00 sec, wall time      0.00 sec, GPU time      1.81 ms
+    CPU time for in dfmp2_kernel_one_gpu, build j2c and decompose        0.02 sec, wall time      0.02 sec, GPU time     17.47 ms
+Estimation for j3c batch: aux_batch_size=1803886, batch_ov_size=29669181
+    CPU time for get_j3c_ovl_cart_bdiv_gpu                               0.02 sec, wall time      0.02 sec, GPU time     15.55 ms
+    CPU time for sph2cart_j3c_ovl_bdiv                                   0.00 sec, wall time      0.00 sec, GPU time      0.91 ms
+    CPU time for decompose_j3c at device 0                               0.00 sec, wall time      0.00 sec, GPU time      0.26 ms
+    CPU time for in dfmp2_kernel_one_gpu, build cderi_ovl                0.02 sec, wall time      0.02 sec, GPU time     18.08 ms
+    CPU time for get_dfmp2_energy_pair_intra at device 0                 0.01 sec, wall time      0.01 sec, GPU time      7.05 ms
+    CPU time for in dfmp2_kernel_one_gpu, mp2 occ pair corr energy       0.01 sec, wall time      0.01 sec, GPU time      7.14 ms
+    CPU time for dfmp2_kernel_one_gpu                                    0.09 sec, wall time      0.09 sec, GPU time     89.94 ms
+e_corr_os: -0.18180729975729495
+e_corr_ss: -0.060942476647349655
+    CPU time for DFMP2                                                   0.14 sec, wall time      0.14 sec, GPU time    140.09 ms
+E(DFMP2) = -76.4670819676321  E_corr = -0.242749776404645
+E(SCS-DFMP2) = -76.4628151098187  E_corr = -0.238482918591204
+E_corr(same-spin) = -0.0609424766473497
+E_corr(oppo-spin) = -0.181807299757295
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = h2o_dh_dft_b2plyp_def2_svp
+xyz = h2o.xyz
+method = dh-dft
+xc = b2plyp
+basis = def2-svp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 3
+basis_functions = 24
+status = converged
+exchange = density-fitted
+scf_cycles = 7
+energy_hartree = -76.28987463085674
+scf_energy_hartree = -76.22433219122749
+correlation_energy_hartree = -0.06554243962925406
+time_s = 1.35525
+scf_time_s = 1.205688
+mp2_time_s = 0.149562
+gpu_memory_gb = 0.9913
+average_power_w = 28.72
+peak_power_w = 29.51
+gpu_energy_j = 46.403

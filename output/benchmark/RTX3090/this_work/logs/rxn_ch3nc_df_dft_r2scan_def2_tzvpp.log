@@ -1,0 +1,125 @@
+System: uname_result(system='Linux', release='5.15.0-139-generic', version='#149~20.04.1-Ubuntu SMP Wed Apr 16 08:29:56 UTC 2025', machine='x86_64')  Threads 96
+Python 3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]
+numpy 2.1.0  scipy 1.18.0  h5py 3.16.0
+Date: Sat Dec 12 13:09:45 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.12/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.0.1
+    CUDA Path /usr/local/cuda
+    CUDA Build Version 13000
+    CUDA Driver Version 13000
+    CUDA Runtime Version 13000
+CUDA toolkit
+    cuSolver (12, 3, 2)
+    cuBLAS 130700
+    cuTENSOR 20900
+Device info
+    Device name b'NVIDIA GeForce RTX 3090'
+    Device global memory 23.56 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.12/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 6
+[INPUT] num. electrons = 22
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 C      2.111592364000   0.035881109100   0.016891830200 AA    3.990331254683   0.067805469245   0.031920932821 Bohr   0.0
+[INPUT]  2 N      0.940641870900   0.015983684800   0.007524781500 AA    1.777555517299   0.030204786733   0.014219776182 Bohr   0.0
+[INPUT]  3 C     -0.484904967100  -0.008239715300  -0.003878945800 AA   -0.916337584260  -0.015570805261  -0.007330145214 Bohr   0.0
+[INPUT]  4 H     -0.838431430100  -0.657382677100  -0.809573323400 AA   -1.584405777116  -1.242273218752  -1.529871858980 Bohr   0.0
+[INPUT]  5 H     -0.857090997300  -0.388301188800   0.951391500000 AA   -1.619667248727  -0.733782900675   1.797869372239 Bohr   0.0
+[INPUT]  6 H     -0.871806840500   1.002058787400  -0.162355842500 AA   -1.647476162067   1.893616668900  -0.306808077048 Bohr   0.0
+
+nuclear repulsion = 59.9039030204157
+number of shells = 51
+number of NR pGTOs = 186
+number of NR cGTOs = 135
+basis = def2-tzvpp
+ecp = {}
+CPU time:        10.67
+
+
+******** <class 'gpu4pyscf.df.df_jk.DFRKS'> ********
+method = DFRKS
+initial guess = minao
+damping factor = None
+level_shift factor = None
+DIIS = <class 'gpu4pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 100
+direct_scf = False
+chkfile to save SCF result = /tmp/tmpj4kcq0ha
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = r2scan
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x7f0e81b6ca40>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x7f0e81bb0900>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 71680
+init E= -132.843468126783
+  HOMO = -0.341766210266205  LUMO = -0.0469348408320951  gap/eV = 8.02277
+cycle= 1 E= -132.667265650641  delta_E= 0.176  |g|= 0.261  |ddm|= 1.79
+  HOMO = -0.217395780933355  LUMO = 0.0325891428048634  gap/eV = 6.80244
+cycle= 2 E= -132.660184362011  delta_E= 0.00708  |g|= 0.302  |ddm|= 0.571
+  HOMO = -0.279658941074789  LUMO = -0.000560229295289915  gap/eV = 7.59466
+cycle= 3 E= -132.677284305678  delta_E= -0.0171  |g|= 0.185  |ddm|= 0.338
+  HOMO = -0.277399737834816  LUMO = -0.00638975067631959  gap/eV = 7.37456
+cycle= 4 E= -132.684587224017  delta_E= -0.0073  |g|= 0.0241  |ddm|= 0.0926
+  HOMO = -0.275344916980939  LUMO = -0.00357865577090228  gap/eV = 7.39514
+cycle= 5 E= -132.684716717849  delta_E= -0.000129  |g|= 0.00325  |ddm|= 0.0153
+  HOMO = -0.276242503450959  LUMO = -0.00426683051842905  gap/eV = 7.40084
+cycle= 6 E= -132.684719500636  delta_E= -2.78e-06  |g|= 0.00104  |ddm|= 0.00449
+  HOMO = -0.276159831283017  LUMO = -0.00423473095193383  gap/eV = 7.39946
+cycle= 7 E= -132.684719750496  delta_E= -2.5e-07  |g|= 0.000366  |ddm|= 0.000771
+  HOMO = -0.276167170343274  LUMO = -0.00424966001226722  gap/eV = 7.39925
+cycle= 8 E= -132.68471977934  delta_E= -2.88e-08  |g|= 3.97e-05  |ddm|= 0.000253
+  HOMO = -0.276173725541329  LUMO = -0.00425164810900929  gap/eV = 7.39938
+cycle= 9 E= -132.684719779749  delta_E= -4.09e-10  |g|= 1.62e-06  |ddm|= 7.12e-05
+converged SCF energy = -132.684719779749
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = rxn_ch3nc_df_dft_r2scan_def2_tzvpp
+xyz = rxn_ch3nc.xyz
+method = df-dft
+xc = r2scan
+basis = def2-tzvpp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 6
+basis_functions = 135
+status = converged
+exchange = none
+scf_cycles = 9
+energy_hartree = -132.68471977974906
+time_s = 2.385517
+scf_time_s = 2.385517
+compile_time_s = 0.0
+kernels_compiled = 0
+gpu_memory_gb = 0.7148
+average_power_w = 112.61
+peak_power_w = 155.42
+gpu_energy_j = 274.039

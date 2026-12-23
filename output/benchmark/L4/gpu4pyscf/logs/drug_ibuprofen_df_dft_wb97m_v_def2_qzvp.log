@@ -1,0 +1,169 @@
+System: uname_result(system='Linux', release='6.6.159+', version='#1 SMP Thu Oct 22 03:07:54 UTC 2026', machine='x86_64')  Threads 12
+Python 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]
+numpy 2.4.6  scipy 1.16.3  h5py 3.14.0
+Date: Fri Dec  4 05:39:44 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.13/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.0.1
+    CUDA Path None
+    CUDA Build Version 13000
+    CUDA Driver Version 13000
+    CUDA Runtime Version 13000
+CUDA toolkit
+    cuSolver (12, 0, 4)
+    cuBLAS 130101
+    cuTENSOR None
+Device info
+    Device name b'NVIDIA L4'
+    Device global memory 22.03 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.13/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 33
+[INPUT] num. electrons = 112
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 C      4.581636685100   0.782630146800  -0.860229496500 AA    8.658038537099   1.478956634280  -1.625598152657 Bohr   0.0
+[INPUT]  2 C      3.207570640900   0.152950640500  -0.618517632800 AA    6.061430036497   0.289034821122  -1.168828929206 Bohr   0.0
+[INPUT]  3 C      3.321339312800  -0.938207869300   0.449169983200 AA    6.276421667943  -1.772955920889   0.848808251623 Bohr   0.0
+[INPUT]  4 C      2.195277840800   1.245623083500  -0.222422202700 AA    4.148473886439   2.353886482251  -0.420317047125 Bohr   0.0
+[INPUT]  5 C      0.765571679500   0.762347800900  -0.169673996800 AA    1.446720802978   1.440628555365  -0.320637384412 Bohr   0.0
+[INPUT]  6 C      0.067956918900   0.476858549500  -1.349007501300 AA    0.128419964990   0.901132058712  -2.549254717441 Bohr   0.0
+[INPUT]  7 C     -1.253177028800   0.025399683000  -1.302147381700 AA   -2.368161370028   0.047998444521  -2.460701925232 Bohr   0.0
+[INPUT]  8 C     -1.906286000400  -0.151042220300  -0.073580971100 AA   -3.602358455849  -0.285428429613  -0.139047883359 Bohr   0.0
+[INPUT]  9 C     -1.205951428700   0.139454042900   1.105423373000 AA   -2.278917919771   0.263529948044   2.088947426663 Bohr   0.0
+[INPUT] 10 C      0.115544360600   0.591054045100   1.057691667800 AA    0.218347196772   1.116930270055   1.998747576376 Bohr   0.0
+[INPUT] 11 C     -3.340767156300  -0.641419316100  -0.003046573200 AA   -6.313134971349  -1.212106838435  -0.005757188966 Bohr   0.0
+[INPUT] 12 C     -3.490556604300  -2.053466610900  -0.573670034800 AA   -6.596196004419  -3.880489500540  -1.084079251642 Bohr   0.0
+[INPUT] 13 C     -4.296469643900   0.311136305000  -0.697108537000 AA   -8.119150929479   0.587962403859  -1.317344214026 Bohr   0.0
+[INPUT] 14 O     -4.663099664800   0.268584853400  -1.861111999600 AA   -8.811981258023   0.507551814132  -3.516991966386 Bohr   0.0
+[INPUT] 15 O     -4.737521941600   1.294405609600   0.116039409900 AA   -8.952618978742   2.446072096245   0.219282704367 Bohr   0.0
+[INPUT] 16 H      4.961842965200   1.267781558400   0.045271511300 AA    9.376524277328   2.395759931150   0.085550757602 Bohr   0.0
+[INPUT] 17 H      5.308690256700   0.024085000500  -1.169197455000 AA   10.031970665310   0.045514054655  -2.209462975488 Bohr   0.0
+[INPUT] 18 H      4.530072247200   1.536230487600  -1.653184157500 AA    8.560595871701   2.903054885771  -3.124065291145 Bohr   0.0
+[INPUT] 19 H      2.888192129200  -0.320297001900  -1.555711470100 AA    5.457892119312  -0.605273612110  -2.939868607333 Bohr   0.0
+[INPUT] 20 H      4.077841821900  -1.678543698000   0.167204252900 AA    7.706004222688  -3.171987877335   0.315970244844 Bohr   0.0
+[INPUT] 21 H      3.607028933400  -0.516933589900   1.419038752900 AA    6.816296807508  -0.976862909499   2.681594603125 Bohr   0.0
+[INPUT] 22 H      2.374423611200  -1.472327682200   0.575169639500 AA    4.487010328869  -2.782296084974   1.086913093820 Bohr   0.0
+[INPUT] 23 H      2.240341238100   2.072707768000  -0.943753503200 AA    4.233631365578   3.916850017779  -1.783435650147 Bohr   0.0
+[INPUT] 24 H      2.477266582700   1.683185754700   0.744345166900 AA    4.681355378840   3.180760093152   1.406608507585 Bohr   0.0
+[INPUT] 25 H      0.549403661200   0.606430752000  -2.315854168200 AA    1.038222451501   1.145988034794  -4.376330122330 Bohr   0.0
+[INPUT] 26 H     -1.768763857000  -0.183251039300  -2.238188069200 AA   -3.342479268759  -0.346294276319  -4.229562466057 Bohr   0.0
+[INPUT] 27 H     -1.683551876800   0.018143211600   2.075434138500 AA   -3.181451963650   0.034285700944   3.922002111338 Bohr   0.0
+[INPUT] 28 H      0.634843414000   0.805939469100   1.988959035200 AA    1.199680184444   1.523004869576   3.758587849507 Bohr   0.0
+[INPUT] 29 H     -3.658300025100  -0.698253537800   1.047191132500 AA   -6.913185128928  -1.319507951951   1.978904440498 Bohr   0.0
+[INPUT] 30 H     -2.838936645300  -2.759839693700  -0.047631514600 AA   -5.364812744609  -5.215341168797  -0.090010517492 Bohr   0.0
+[INPUT] 31 H     -3.239589232200  -2.096862863200  -1.639423073000 AA   -6.121936404948  -3.962496532219  -3.098060610263 Bohr   0.0
+[INPUT] 32 H     -4.523930600700  -2.402979308200  -0.470007160900 AA   -8.548989841862  -4.540972775495  -0.888184810685 Bohr   0.0
+[INPUT] 33 H     -5.297942593700   1.848475668600  -0.466337346000 AA  -10.011660525761   3.493112761576  -0.881249865597 Bohr   0.0
+
+nuclear repulsion = 963.711204559211
+number of shells = 435
+number of NR pGTOs = 1749
+number of NR cGTOs = 1395
+basis = def2-qzvp
+ecp = {}
+CPU time:         4.63
+
+
+******** <class 'gpu4pyscf.df.df_jk.DFRKS'> ********
+method = DFRKS
+initial guess = minao
+damping factor = None
+level_shift factor = None
+DIIS = <class 'gpu4pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 100
+direct_scf = False
+chkfile to save SCF result = /tmp/tmpl68kwizs
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x7aecfb3e56c0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x7aecfb3e5800>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x7aecfb3e56c0>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x7aecfb3e5800>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 388352
+tot grids = 122368
+Create RSH-DF object <gpu4pyscf.df.df.DF object at 0x7aecf97f7250> for omega=0.3
+init E= -659.547605468018
+  HOMO = -0.251694177942564  LUMO = -0.0384515446419982  gap/eV = 5.80263
+cycle= 1 E= -656.509463179367  delta_E= 3.04  |g|= 1.01  |ddm|=  3.6
+  HOMO = -0.252078105483351  LUMO = 0.0452327856374244  gap/eV = 8.09024
+cycle= 2 E= -656.431003660964  delta_E= 0.0785  |g|= 1.31  |ddm|= 1.42
+  HOMO = -0.323917535893166  LUMO = 0.0515378740814055  gap/eV = 10.21666
+cycle= 3 E= -656.713158098027  delta_E= -0.282  |g|= 0.148  |ddm|= 0.858
+  HOMO = -0.331041308127416  LUMO = 0.0479255085876667  gap/eV = 10.31221
+cycle= 4 E= -656.716132896824  delta_E= -0.00297  |g|= 0.09  |ddm|= 0.126
+  HOMO = -0.330187237731537  LUMO = 0.0494368828828448  gap/eV = 10.33010
+cycle= 5 E= -656.717506582652  delta_E= -0.00137  |g|= 0.014  |ddm|= 0.0609
+  HOMO = -0.328763846636396  LUMO = 0.0506725624474284  gap/eV = 10.32499
+cycle= 6 E= -656.717553877422  delta_E= -4.73e-05  |g|= 0.00424  |ddm|= 0.0141
+  HOMO = -0.329185314323153  LUMO = 0.0504046322390332  gap/eV = 10.32917
+cycle= 7 E= -656.717559813052  delta_E= -5.94e-06  |g|= 0.00156  |ddm|= 0.00597
+  HOMO = -0.329140795312312  LUMO = 0.050443441765003  gap/eV = 10.32901
+cycle= 8 E= -656.717560756913  delta_E= -9.44e-07  |g|= 0.000717  |ddm|= 0.00247
+  HOMO = -0.329119771252617  LUMO = 0.0504692497392976  gap/eV = 10.32914
+cycle= 9 E= -656.717560933391  delta_E= -1.76e-07  |g|= 0.000253  |ddm|= 0.00094
+  HOMO = -0.329126549125399  LUMO = 0.0504702176096096  gap/eV = 10.32935
+cycle= 10 E= -656.71756096102  delta_E= -2.76e-08  |g|= 7.74e-05  |ddm|= 0.000505
+  HOMO = -0.329126638999624  LUMO = 0.0504684267670619  gap/eV = 10.32931
+cycle= 11 E= -656.717560963084  delta_E= -2.06e-09  |g|= 2.79e-05  |ddm|= 0.000153
+  HOMO = -0.329125900220132  LUMO = 0.0504693722951241  gap/eV = 10.32931
+cycle= 12 E= -656.717560963362  delta_E= -2.78e-10  |g|= 1.01e-05  |ddm|= 4.71e-05
+converged SCF energy = -656.717560963362
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = drug_ibuprofen_df_dft_wb97m_v_def2_qzvp
+xyz = drug_ibuprofen.xyz
+method = df-dft
+xc = wb97m-v
+basis = def2-qzvp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 33
+basis_functions = 1395
+status = converged
+exchange = density-fitted
+scf_cycles = 12
+energy_hartree = -656.7175609633615
+time_s = 172.264019
+scf_time_s = 172.264019
+kernels_compiled = 0
+gpu_memory_gb = 11.4863
+average_power_w = 53.79
+peak_power_w = 64.39
+gpu_energy_j = 9269.91

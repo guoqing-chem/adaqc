@@ -1,0 +1,145 @@
+System: uname_result(system='Linux', release='6.8.0-138-generic', version='#138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC ', machine='x86_64')  Threads 255
+Python 3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]
+numpy 2.1.0  scipy 1.18.0  h5py 3.16.0
+Date: Fri Dec 11 07:24:11 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.12/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.0.1
+    CUDA Path /usr/local/cuda
+    CUDA Build Version 13000
+    CUDA Driver Version 13010
+    CUDA Runtime Version 13000
+CUDA toolkit
+    cuSolver (12, 3, 2)
+    cuBLAS 130700
+    cuTENSOR 20900
+Device info
+    Device name b'NVIDIA GeForce RTX 4090'
+    Device global memory 23.52 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.12/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 2
+[INPUT] num. electrons = 16
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 2
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 O      0.000000000000   0.000000000000   0.000000000000 AA    0.000000000000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT]  2 O      0.000000000000   0.000000000000   1.210000000000 AA    0.000000000000   0.000000000000   2.286568610724 Bohr   0.0
+
+nuclear repulsion = 27.9895384288264
+number of shells = 22
+number of NR pGTOs = 92
+number of NR cGTOs = 62
+basis = def2-tzvpp
+ecp = {}
+CPU time:        10.51
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x72c7ae98c9a0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x72c7ae9d8860>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x72c7ae98c9a0>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x72c7ae9d8860>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 28416
+tot grids = 10496
+Create RSH-DF object <gpu4pyscf.df.df.DF object at 0x72c7973a36e0> for omega=0.3
+init E= -150.528619001708
+alpha HOMO = -0.285815814365  LUMO = 0.165527036724
+beta HOMO = -0.519965953867  LUMO = -0.185272465402
+  HOMO = -0.28581581436515  LUMO = -0.185272465401535  gap/eV = 2.73592
+cycle= 1 E= -150.333779379055  delta_E= 0.195  |g|= 0.262  |ddm|= 0.925
+alpha HOMO = -0.437679744662  LUMO = 0.23876509766
+beta HOMO = -0.603057478777  LUMO = -0.0419137818741
+  HOMO = -0.437679744661524  LUMO = -0.0419137818740875  gap/eV = 10.76934
+cycle= 2 E= -150.348492312815  delta_E= -0.0147  |g|= 0.085  |ddm|= 0.164
+alpha HOMO = -0.409292846198  LUMO = 0.263645892307
+beta HOMO = -0.56544762752  LUMO = -0.0115763502896
+  HOMO = -0.40929284619791  LUMO = -0.0115763502896167  gap/eV = 10.82242
+cycle= 3 E= -150.350300881625  delta_E= -0.00181  |g|= 0.0177  |ddm|= 0.0461
+alpha HOMO = -0.419035788  LUMO = 0.257439136164
+beta HOMO = -0.573438160798  LUMO = -0.0192060554494
+  HOMO = -0.419035788000025  LUMO = -0.0192060554493777  gap/eV = 10.87992
+cycle= 4 E= -150.350408434782  delta_E= -0.000108  |g|= 0.00497  |ddm|= 0.0127
+alpha HOMO = -0.417300014171  LUMO = 0.258621458521
+beta HOMO = -0.571559585771  LUMO = -0.0170994210921
+  HOMO = -0.417300014170789  LUMO = -0.0170994210920911  gap/eV = 10.89001
+cycle= 5 E= -150.350417272759  delta_E= -8.84e-06  |g|= 0.000742  |ddm|= 0.00337
+alpha HOMO = -0.417532249904  LUMO = 0.258484013892
+beta HOMO = -0.57152454719  LUMO = -0.0170878820133
+  HOMO = -0.417532249904307  LUMO = -0.0170878820133375  gap/eV = 10.89665
+cycle= 6 E= -150.350417712278  delta_E= -4.4e-07  |g|= 7.56e-05  |ddm|= 0.00102
+alpha HOMO = -0.417534040319  LUMO = 0.258481909054
+beta HOMO = -0.571507102076  LUMO = -0.0170721270215
+  HOMO = -0.417534040319214  LUMO = -0.0170721270215267  gap/eV = 10.89712
+cycle= 7 E= -150.350417717215  delta_E= -4.94e-09  |g|= 5.68e-06  |ddm|= 0.000125
+alpha HOMO = -0.417534311403  LUMO = 0.258481535634
+beta HOMO = -0.571506148445  LUMO = -0.0170712384511
+  HOMO = -0.41753431140258  LUMO = -0.0170712384510714  gap/eV = 10.89716
+cycle= 8 E= -150.350417717242  delta_E= -2.69e-11  |g|= 4.39e-07  |ddm|= 1.07e-05
+converged SCF energy = -150.350417717242  <S^2> = 2.0079585  2S+1 = 3.005301
+Overwritten attributes  jk_energy_per_atom  of <class 'gpu4pyscf.df.grad.uks.Gradients'>
+
+
+******** <class 'gpu4pyscf.df.grad.uks.Gradients'> for <class 'gpu4pyscf.df.df_jk.DFUKS'> ********
+unit = Eh/Bohr
+max_memory 4000 MB (current use 1598 MB)
+--------------- DFUKS gradients ---------------
+         x                y                z
+0 O    -0.0000000000    -0.0000000000    -0.0201172766
+1 O     0.0000000000     0.0000000000     0.0201172766
+----------------------------------------------
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = rad_o2_triplet_df_dft_wb97m_v_def2_tzvpp_grad
+xyz = rad_o2_triplet.xyz
+method = df-dft
+xc = wb97m-v
+basis = def2-tzvpp
+charge = 0
+spin = 2
+solvent = none
+grad = true
+hessian = false
+atoms = 2
+basis_functions = 62
+status = converged
+exchange = density-fitted
+scf_cycles = 8
+energy_hartree = -150.3504177172422
+spin_squared = 2.007959
+time_s = 8.0469
+scf_time_s = 3.5852
+gradient_time_s = 4.4617
+compile_time_s = 5.986499
+kernels_compiled = 28
+gpu_memory_gb = 0.113
+peak_power_w = 72.76
+gpu_energy_j = 218.065
+gradient_rms = 0.011614715056868624
+gradient_max = 0.020117276593939692

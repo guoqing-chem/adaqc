@@ -1,0 +1,20 @@
+The PySCF output of this calculation was not saved, because the calculation ended early.
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = scale_water_128_df_dft_b3lyp_def2_svp
+xyz = scale_water_128.xyz
+method = df-dft
+xc = b3lyp
+basis = def2-svp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 384
+basis_functions = 3072
+status = time_limit
+failure = stopped at the time limit of 2700 s
+exchange = density-fitted
+time_s = 2780.443

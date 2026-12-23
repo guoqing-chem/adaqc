@@ -1,0 +1,20 @@
+The PySCF output of this calculation was not saved, because the calculation ended early.
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = drug_lopinavir_radcat_df_dft_b3lyp_def2_tzvpp
+xyz = drug_lopinavir.xyz
+method = df-dft
+xc = b3lyp
+basis = def2-tzvpp
+charge = 1
+spin = 1
+solvent = none
+grad = false
+hessian = false
+atoms = 94
+basis_functions = 2098
+status = time_limit
+failure = stopped at the time limit of 2100 s
+exchange = density-fitted
+time_s = 2105.156

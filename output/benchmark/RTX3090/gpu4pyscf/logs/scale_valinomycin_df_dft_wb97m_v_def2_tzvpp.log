@@ -1,0 +1,20 @@
+The PySCF output of this calculation was not saved, because the calculation ended early.
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = scale_valinomycin_df_dft_wb97m_v_def2_tzvpp
+xyz = scale_valinomycin.xyz
+method = df-dft
+xc = wb97m-v
+basis = def2-tzvpp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 168
+basis_functions = 3678
+status = out_of_memory
+failure = process killed by the operating system, out of host memory
+exchange = density-fitted
+time_s = 178.901

@@ -1,0 +1,19 @@
+{
+ "task_id": "rxn_sn2_cl_ch3cl_ts_df_dft_b3lyp_def2_tzvp_hess",
+ "imaginary_frequencies": 2,
+ "zero_point_energy_hartree": 0.03655867116509428,
+ "frequencies_cm1": [
+  -365.3459,
+  -84.2557,
+  162.3864,
+  162.7668,
+  947.3812,
+  948.4068,
+  1051.2956,
+  1406.8731,
+  1407.1022,
+  3192.1001,
+  3383.59,
+  3385.4995
+ ]
+}
