@@ -6,6 +6,30 @@ AdaQC runs Kohn-Sham DFT, DF-MP2, and double-hybrid calculations on a single NVI
 
 You list your molecules and methods in one file, run one script, and read the results in one folder.
 
+## Benchmark results
+
+We compared AdaQC with unmodified GPU4PySCF on 164 tasks and five GPUs.
+
+- **It completes every task.** AdaQC finishes all 164 tasks on each GPU, and GPU4PySCF finishes 120 to 147.
+- **It is faster.** On the tasks that both programs complete, AdaQC is 1.3 to 1.7 times faster on average and up to 18.9 times faster. The gain grows with molecular size, and some small tasks run slower.
+- **It handles larger molecules.** An energy of human insulin (788 atoms) takes 42 minutes on an RTX 4090, and one of ubiquitin (1,231 atoms) takes 27 minutes on an A100. GPU4PySCF runs out of memory on both.
+
+| GPU | Completed, GPU4PySCF | Completed, AdaQC | Mean speedup | Largest speedup |
+|---|---|---|---|---|
+| L4 | 120 / 164 | 164 / 164 | 1.29 | 11.1 |
+| RTX 3090 | 131 / 164 | 164 / 164 | 1.43 | 11.3 |
+| RTX 4090 | 138 / 164 | 164 / 164 | 1.44 | 11.2 |
+| RTX 5090 | 139 / 164 | 164 / 164 | 1.28 | 12.2 |
+| A100 | 147 / 164 | 164 / 164 | 1.68 | 18.9 |
+
+On the A100, only AdaQC used the cuTENSOR library, so part of the speedup there comes from that library. More results and notes are under [Benchmark details](#benchmark-details).
+
+![Time and energy of the Taxol calculation](figures/taxol.png)
+
+*Energy and gradient of Taxol with ωB97M-V/def2-TZVP, where "This work" is AdaQC. (a) Structure, (b) total time, (c) SCF time per cycle, and (d) energy use. Numbers in parentheses are speedups over PySCF on the CPU. The CPU energy is estimated from the thermal design power.*
+
+## How it works
+
 ![Workflow of AdaQC](figures/workflow.png)
 
 *How AdaQC works. The router reads the task and the measured speed and memory of the GPU, then chooses the arithmetic and how the three-index tensor is handled.*
@@ -184,19 +208,11 @@ Each GPU architecture has its own folder. These are the ones we tested:
 
 The folder for any other GPU is created automatically.
 
-## Benchmark results
+## Benchmark details
 
 `output/benchmark/` contains 164 tasks on five GPUs, calculated with unmodified GPU4PySCF (`gpu4pyscf/`) and with AdaQC (`this_work/`). Failed tasks are included. In the whole folder, 62 failed calculations ended before their PySCF output was saved, and their logs contain only the result. The tasks have 24 to 5,504 basis functions.
 
-| GPU | Completed, GPU4PySCF | Completed, AdaQC | Mean speedup | Largest speedup |
-|---|---|---|---|---|
-| L4 | 120 / 164 | 164 / 164 | 1.29 | 11.1 |
-| RTX 3090 | 131 / 164 | 164 / 164 | 1.43 | 11.3 |
-| RTX 4090 | 138 / 164 | 164 / 164 | 1.44 | 11.2 |
-| RTX 5090 | 139 / 164 | 164 / 164 | 1.28 | 12.2 |
-| A100 | 147 / 164 | 164 / 164 | 1.68 | 18.9 |
-
-Speedups are geometric means over the tasks completed by both programs on the same GPU. The gain grows with molecular size, and some small tasks run slower than with GPU4PySCF. When both programs use the same exchange algorithm, their energies agree within 3.5 × 10⁻⁸ hartree.
+The table under [Benchmark results](#benchmark-results) summarizes them. Mean speedups are geometric means over the tasks completed by both programs on the same GPU. The gain grows with molecular size, and some small tasks run slower than with GPU4PySCF. When both programs use the same exchange algorithm, their energies agree within 3.5 × 10⁻⁸ hartree.
 
 ![Runtime of GPU4PySCF and AdaQC on five GPUs](figures/runtime.png)
 
@@ -213,10 +229,6 @@ Speedups are geometric means over the tasks completed by both programs on the sa
 | Ubiquitin | 1,231 | 11,577 | out of memory | out of memory | out of memory | 1,634 |
 
 Taxol uses ωB97M-V/def2-TZVP, and its GPU4PySCF time is with density fitting. The other four are single-point energies with M06-2X/def2-SVP. The Taxol folder also contains two calculations without density fitting, one with GPU4PySCF on the RTX 4090 and one with PySCF on 30 vCPUs as a reference.
-
-![Time and energy of the Taxol calculation](figures/taxol.png)
-
-*Energy and gradient of Taxol with ωB97M-V/def2-TZVP, where "This work" is AdaQC. (a) Structure, (b) total time, (c) SCF time per cycle, and (d) energy use. Numbers in parentheses are speedups over PySCF on the CPU. The CPU energy is estimated from the thermal design power.*
 
 Two points matter when you compare these results:
 
