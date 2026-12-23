@@ -22,11 +22,40 @@ We compared AdaQC with unmodified GPU4PySCF on 164 tasks and five GPUs.
 | RTX 5090 | 139 / 164 | 164 / 164 | 1.28 | 12.2 |
 | A100 | 147 / 164 | 164 / 164 | 1.68 | 18.9 |
 
-On the A100, only AdaQC used the cuTENSOR library, so part of the speedup there comes from that library. More results and notes are under [Benchmark details](#benchmark-details).
+On the A100, only AdaQC used the cuTENSOR library, so part of the speedup there comes from that library.
 
 ![Time and energy of the Taxol calculation](figures/taxol.png)
 
 *Energy and gradient of Taxol with ωB97M-V/def2-TZVP, where "This work" is AdaQC. (a) Structure, (b) total time, (c) SCF time per cycle, and (d) energy use. Numbers in parentheses are speedups over PySCF on the CPU. The CPU energy is estimated from the thermal design power.*
+
+### Benchmark details
+
+`output/benchmark/` contains 164 tasks on five GPUs, calculated with unmodified GPU4PySCF (`gpu4pyscf/`) and with AdaQC (`this_work/`). Failed tasks are included. In the whole folder, 62 failed calculations ended before their PySCF output was saved, and their logs contain only the result. The tasks have 24 to 5,504 basis functions.
+
+The table above summarizes them. Mean speedups are geometric means over the tasks completed by both programs on the same GPU. When both programs use the same exchange algorithm, their energies agree within 3.5 × 10⁻⁸ hartree.
+
+![Runtime of GPU4PySCF and AdaQC on five GPUs](figures/runtime.png)
+
+*Runtime on five GPUs, where "This work" is AdaQC. (a) Total time of the 164 tasks, (b) time by number of basis functions, and (c) speedup of each task completed by both programs. Numbers inside the bars are task counts. Dark blue and solid gray are the tasks completed by both programs. Light blue is the time AdaQC needs for the tasks that GPU4PySCF does not complete, and hatched gray is the time GPU4PySCF spends on them before it fails. The AdaQC total is therefore higher on the L4 and RTX 3090, although AdaQC is faster on the tasks that both complete.*
+
+`output/benchmark/large_molecules/` contains five larger calculations. Times are in seconds.
+
+| Molecule | Atoms | Basis functions | RTX 4090, GPU4PySCF | RTX 4090, AdaQC | A100, GPU4PySCF | A100, AdaQC |
+|---|---|---|---|---|---|---|
+| Taxol, energy and gradient | 113 | 2,228 | 1,071 | 626 | not run | 132 |
+| Maitotoxin | 492 | 4,574 | out of memory | 943 | out of memory | 214 |
+| Semaglutide | 582 | 5,529 | out of memory | 1,269 | out of memory | 294 |
+| Human insulin | 788 | 7,609 | out of memory | 2,502 | out of memory | 677 |
+| Ubiquitin | 1,231 | 11,577 | out of memory | out of memory | out of memory | 1,634 |
+
+Taxol uses ωB97M-V/def2-TZVP, and its GPU4PySCF time is with density fitting. The other four are single-point energies with M06-2X/def2-SVP. The Taxol folder also contains two calculations without density fitting, one with GPU4PySCF on the RTX 4090 and one with PySCF on 30 vCPUs as a reference.
+
+Two points matter when you compare these results:
+
+- Times and energies exclude kernel compilation, except for 22 to 28 of the completed GPU4PySCF tasks on each of the L4, RTX 3090, and RTX 4090. Leaving these tasks out changes the mean speedups by at most 4%. For AdaQC on the same three GPUs, the energy used by compilation was estimated and subtracted. The remaining energy is too high for about ten RTX 4090 tasks that spent most of their time on compilation.
+- On the A100, only AdaQC used the cuTENSOR library, so part of the speedup there comes from that library.
+
+These are the results reported in the article. Your own times will vary with the hardware and driver.
 
 ## How it works
 
@@ -207,35 +236,6 @@ Each GPU architecture has its own folder. These are the ones we tested:
 | `kernels/sm_120/` | RTX 5090 |
 
 The folder for any other GPU is created automatically.
-
-## Benchmark details
-
-`output/benchmark/` contains 164 tasks on five GPUs, calculated with unmodified GPU4PySCF (`gpu4pyscf/`) and with AdaQC (`this_work/`). Failed tasks are included. In the whole folder, 62 failed calculations ended before their PySCF output was saved, and their logs contain only the result. The tasks have 24 to 5,504 basis functions.
-
-The table under [Benchmark results](#benchmark-results) summarizes them. Mean speedups are geometric means over the tasks completed by both programs on the same GPU. The gain grows with molecular size, and some small tasks run slower than with GPU4PySCF. When both programs use the same exchange algorithm, their energies agree within 3.5 × 10⁻⁸ hartree.
-
-![Runtime of GPU4PySCF and AdaQC on five GPUs](figures/runtime.png)
-
-*Runtime on five GPUs, where "This work" is AdaQC. (a) Total time of the 164 tasks, (b) time by number of basis functions, and (c) speedup of each task completed by both programs. Numbers inside the bars are task counts. Dark blue and solid gray are the tasks completed by both programs. Light blue is the time AdaQC needs for the tasks that GPU4PySCF does not complete, and hatched gray is the time GPU4PySCF spends on them before it fails. The AdaQC total is therefore higher on the L4 and RTX 3090, although AdaQC is faster on the tasks that both complete.*
-
-`output/benchmark/large_molecules/` contains five larger calculations. Times are in seconds.
-
-| Molecule | Atoms | Basis functions | RTX 4090, GPU4PySCF | RTX 4090, AdaQC | A100, GPU4PySCF | A100, AdaQC |
-|---|---|---|---|---|---|---|
-| Taxol, energy and gradient | 113 | 2,228 | 1,071 | 626 | not run | 132 |
-| Maitotoxin | 492 | 4,574 | out of memory | 943 | out of memory | 214 |
-| Semaglutide | 582 | 5,529 | out of memory | 1,269 | out of memory | 294 |
-| Human insulin | 788 | 7,609 | out of memory | 2,502 | out of memory | 677 |
-| Ubiquitin | 1,231 | 11,577 | out of memory | out of memory | out of memory | 1,634 |
-
-Taxol uses ωB97M-V/def2-TZVP, and its GPU4PySCF time is with density fitting. The other four are single-point energies with M06-2X/def2-SVP. The Taxol folder also contains two calculations without density fitting, one with GPU4PySCF on the RTX 4090 and one with PySCF on 30 vCPUs as a reference.
-
-Two points matter when you compare these results:
-
-- Times and energies exclude kernel compilation, except for 22 to 28 of the completed GPU4PySCF tasks on each of the L4, RTX 3090, and RTX 4090. Leaving these tasks out changes the mean speedups by at most 4%. For AdaQC on the same three GPUs, the energy used by compilation was estimated and subtracted. The remaining energy is too high for about ten RTX 4090 tasks that spent most of their time on compilation.
-- On the A100, only AdaQC used the cuTENSOR library, so part of the speedup there comes from that library.
-
-These are the results reported in the article. Your own times will vary with the hardware and driver.
 
 ## Citation
 
