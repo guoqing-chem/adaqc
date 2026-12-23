@@ -26,7 +26,7 @@ Speedups are over the tasks that both programs complete. On the A100, part of th
 
 *Energy and gradient of Taxol with ωB97M-V/def2-TZVP. Speedups in parentheses are over PySCF on the CPU, whose energy use is estimated.*
 
-### Large molecules
+### Extreme tasks
 
 We also calculated four molecules with 492 to 1,231 atoms (M06-2X/def2-SVP energies). GPU4PySCF runs out of memory on all of them. AdaQC completes all four on an A100, and all except ubiquitin on an RTX 4090.
 
