@@ -26,14 +26,13 @@ Speedups are over the tasks that both programs complete. On the A100, part of th
 
 *Energy and gradient of Taxol with ωB97M-V/def2-TZVP. Speedups in parentheses are over PySCF on the CPU, whose energy use is estimated.*
 
-Larger molecules with M06-2X/def2-SVP, time in seconds. GPU4PySCF runs out of memory on all four, on both GPUs.
+### Large molecules
 
-| Molecule | Atoms | RTX 4090 | A100 |
-|---|---|---|---|
-| Maitotoxin | 492 | 943 | 214 |
-| Semaglutide | 582 | 1,269 | 294 |
-| Human insulin | 788 | 2,502 | 677 |
-| Ubiquitin | 1,231 | out of memory | 1,634 |
+We also calculated four molecules with 492 to 1,231 atoms (M06-2X/def2-SVP energies). GPU4PySCF runs out of memory on all of them. AdaQC completes all four on an A100, and all except ubiquitin on an RTX 4090.
+
+![Time, memory, and energy for four large molecules](figures/large_molecules.png)
+
+*(a) Time, (b) peak GPU memory, and (c) GPU energy. "This work" is AdaQC. Hatched bars are runs that ran out of memory, and those without a number were not measured.*
 
 All results are in `output/benchmark/`. See the [notes on the benchmark](GUIDE.md#benchmark-notes) before you compare numbers.
 
