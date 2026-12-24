@@ -2,15 +2,117 @@
 
 The [README](README.md) gives a short introduction. This guide holds the details.
 
+- [Python package](#python-package)
 - [Running](#running)
 - [Requirements](#requirements)
 - [Folders](#folders)
-- [Running your own calculations](#running-your-own-calculations)
+- [Running your own calculations](#running-your-own-calculations), with all [task settings](#task-settings)
 - [Output](#output)
 - [Kernels](#kernels)
 - [Benchmark notes](#benchmark-notes)
 
+## Python package
+
+This section is about `pip install adaqc`. The [README](README.md#option-1-python-package) shows the first steps. The later sections on running, folders, and output are about `run.sh`, but the [task settings](#task-settings), [tested combinations](#tested-combinations), and [notes on comparing energies](#comparing-energies) apply to both.
+
+### Installation
+
+Install AdaQC in a new Python environment, because it needs exact versions of PySCF, GPU4PySCF, and CuPy.
+
+| CUDA version shown by `nvidia-smi` | Install | In Python |
+|---|---|---|
+| 13 | `pip install adaqc` | `import adaqc` |
+| 12 | `pip install adaqc-cuda12` | `import adaqc` |
+
+Install only one of the two. They contain the same code.
+
+To use the environment in a Jupyter notebook, run these lines once with the environment active. Then refresh the page and choose the kernel **AdaQC**:
+
+```bash
+pip install ipykernel
+python -m ipykernel install --user --name adaqc --display-name "AdaQC"
+```
+
+If Python says `No module named 'adaqc'`, it is using another environment.
+
+### One calculation
+
+`adaqc.run` takes the [task settings](#task-settings) as arguments, except `run`, `group`, and `timeout_s`. In Python, write `True` and `False` with a capital letter. The structure is one of these:
+
+```python
+adaqc.run("my_molecule.xyz", basis="def2-svp")                          # a file
+adaqc.run(atom="O 0 0 0; H 0 0 0.96; H 0.93 0 -0.24", basis="def2-svp")  # text, in angstrom
+adaqc.run(atom=[("O", (0, 0, 0)), ("H", (0, 0, 0.96)), ("H", (0.93, 0, -0.24))], basis="def2-svp")
+```
+
+To keep the settings outside the script, write them into a file such as `settings.json`:
+
+```json
+{"xyz": "my_molecule.xyz", "xc": "pbe0", "basis": "def2-svp"}
+```
+
+```python
+import json
+
+result = adaqc.run(**json.load(open("settings.json")))
+```
+
+### The result
+
+| Value | Meaning |
+|---|---|
+| `result.converged` | `True` or `False` |
+| `result.failure` | the reason when the calculation failed |
+| `result.energy` | total energy in hartree |
+| `result.gradient` | NumPy array in hartree/bohr, with `grad=True` |
+| `result.frequencies` | list in cm⁻¹, with `hessian=True`; imaginary frequencies are negative |
+| `result.exchange` | `density-fitted`, `exact`, or `none` |
+| `result.time` | seconds, without kernel compilation |
+| `result.log` | path of the PySCF output |
+| `result.data` | all values of the row in `results.csv` |
+
+Values that were not calculated are `None`. Wrong input raises `adaqc.InputError`, and a problem with the computer or the installation raises `adaqc.AdaQCError`.
+
+### Many calculations
+
+`adaqc.run_many` takes a list of tasks and returns the results in the same order. Use it instead of a loop with `adaqc.run`: each call needs about 20 seconds to start, and `run_many` starts only once.
+
+By default, all tasks of one call use the same exchange algorithm, so that you can subtract their energies. Tasks with a `group` are only matched within that group. Use `same_exchange=False` for molecules you do not compare.
+
+### Options
+
+These work with `run` and `run_many`.
+
+| Option | Effect |
+|---|---|
+| `output="folder"` | save the results in another folder than `adaqc_results` |
+| `force=True` | calculate converged tasks again |
+| `engine="stock"` | use unmodified GPU4PySCF |
+| `verbose=False` | show no progress |
+| `force_input_gate=True` | calculate structures that fail the input check |
+| `force_slow_host=True` | run on a computer below the minimum requirements |
+| `gate_override="disk"` | ignore one requirement: `vram`, `ram`, `vcpu`, `disk`, `cpu`, or `pcie` |
+
+### Terminal
+
+```bash
+adaqc run my_molecule.xyz --xc pbe0 --basis def2-svp --grad
+adaqc run task.json
+```
+
+The second line runs the tasks that are switched on in a [`task.json`](#running-your-own-calculations) file. It looks for the structures in the folder of that file. `adaqc run --help` lists all options.
+
+### Files
+
+- Results are saved in `adaqc_results/<GPU>/<engine>/` in the current folder, with the same [files](#output) as those of `run.sh`. A calculation that has already converged is not repeated.
+- Two different structures with the same file name and settings replace each other in this folder. Give them different names with `task_id`.
+- Compiled kernels are kept in `~/.cache/adaqc`. Set the environment variable `ADAQC_CACHE` to use another folder.
+- Temporary files go to the temporary folder of the system. Set `TMPDIR` if it has less than 40 GB of free space.
+- When one user starts two runs, the second waits for the first, also on a computer with several GPUs.
+
 ## Running
+
+This section is about `run.sh`, which you use after downloading this repository.
 
 ```bash
 bash run.sh
@@ -54,7 +156,7 @@ Stop such a run with `kill` and the process number that the shell printed. The f
 | CPU | 8 cores | 12 cores or more |
 | Free disk space | 40 GB | 70 GB or more |
 
-AdaQC has been tested on the L4, RTX 3090, RTX 4090, RTX 5090, and A100 (80 GB). Other GPUs have not been tested. The script installs PySCF 2.15.1, GPU4PySCF 1.9.3, CuPy 14.0.1, and the CUDA libraries, so you do not need to install CUDA yourself. It uses one GPU, the first one listed by `nvidia-smi`.
+AdaQC has been tested on the L4, RTX 3090, RTX 4090, RTX 5090, and A100 (80 GB). Other GPUs have not been tested. Both the Python package and `run.sh` install PySCF 2.15.1, GPU4PySCF 1.9.3, CuPy 14.0.1, and the CUDA libraries, so you do not need to install CUDA yourself. It uses one GPU, the first one listed by `nvidia-smi`.
 
 ## Folders
 
