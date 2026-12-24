@@ -13,44 +13,6 @@ result = adaqc.run(atom="O 0 0 0; H 0 0 0.96; H 0.93 0 -0.24", xc="b3lyp", basis
 print(result.energy)
 ```
 
-See [Get started](#get-started) for the full steps.
-
-## Benchmark results
-
-AdaQC completes all 164 benchmark tasks on every GPU we tested. The gain grows with molecular size, and some small tasks run slower than with GPU4PySCF.
-
-| GPU | Completed, GPU4PySCF | Completed, AdaQC | Mean speedup | Largest speedup |
-|---|---|---|---|---|
-| L4 | 120 / 164 | 164 / 164 | 1.29 | 11.1 |
-| RTX 3090 | 131 / 164 | 164 / 164 | 1.43 | 11.3 |
-| RTX 4090 | 138 / 164 | 164 / 164 | 1.44 | 11.2 |
-| RTX 5090 | 139 / 164 | 164 / 164 | 1.28 | 12.2 |
-| A100 | 147 / 164 | 164 / 164 | 1.68 | 18.9 |
-
-Speedups are over the tasks that both programs complete. On the A100, part of the speedup comes from the cuTENSOR library, which only AdaQC used.
-
-![Runtime of GPU4PySCF and AdaQC on five GPUs](figures/runtime.png)
-
-*Runtime on five GPUs ("This work" is AdaQC). Light blue is the time for tasks that GPU4PySCF does not complete, so the AdaQC total is higher on the L4 and RTX 3090.*
-
-![Time and energy of the Taxol calculation](figures/taxol.png)
-
-*Energy and gradient of Taxol with ωB97M-V/def2-TZVP. Speedups in parentheses are over PySCF on the CPU, whose energy use is estimated.*
-
-### Extreme tasks
-
-We also calculated four molecules with 492 to 1,231 atoms (M06-2X/def2-SVP energies). GPU4PySCF runs out of memory on all of them. AdaQC completes all four on an A100, and all except ubiquitin on an RTX 4090.
-
-![Time, memory, and energy for four large molecules](figures/large_molecules.png)
-
-*(a) Time, (b) peak GPU memory, and (c) GPU energy. "This work" is AdaQC. Hatched bars are runs that ran out of memory, and those without a number were not measured.*
-
-All results are in `output/benchmark/`. See the [notes on the benchmark](GUIDE.md#benchmark-notes) before you compare numbers.
-
-## How it works
-
-![Workflow of AdaQC](figures/workflow.png)
-
 ## Get started
 
 You need Linux, Python 3.10 to 3.14, and an NVIDIA GPU (Ampere or newer) with at least 12 GB of memory. See the [full requirements](GUIDE.md#requirements).
@@ -101,6 +63,42 @@ adaqc run my_molecule.xyz --xc b3lyp --basis def2-tzvp
 
 The [guide](GUIDE.md) explains notebooks, settings, results, and errors.
 
+## Benchmark results
+
+AdaQC completes all 164 benchmark tasks on every GPU we tested. The gain grows with molecular size, and some small tasks run slower than with GPU4PySCF.
+
+| GPU | Completed, GPU4PySCF | Completed, AdaQC | Mean speedup | Largest speedup |
+|---|---|---|---|---|
+| L4 | 120 / 164 | 164 / 164 | 1.29 | 11.1 |
+| RTX 3090 | 131 / 164 | 164 / 164 | 1.43 | 11.3 |
+| RTX 4090 | 138 / 164 | 164 / 164 | 1.44 | 11.2 |
+| RTX 5090 | 139 / 164 | 164 / 164 | 1.28 | 12.2 |
+| A100 | 147 / 164 | 164 / 164 | 1.68 | 18.9 |
+
+Speedups are over the tasks that both programs complete. On the A100, part of the speedup comes from the cuTENSOR library, which only AdaQC used.
+
+![Runtime of GPU4PySCF and AdaQC on five GPUs](figures/runtime.png)
+
+*Runtime on five GPUs ("This work" is AdaQC). Light blue is the time for tasks that GPU4PySCF does not complete, so the AdaQC total is higher on the L4 and RTX 3090.*
+
+![Time and energy of the Taxol calculation](figures/taxol.png)
+
+*Energy and gradient of Taxol with ωB97M-V/def2-TZVP. Speedups in parentheses are over PySCF on the CPU, whose energy use is estimated.*
+
+### Extreme tasks
+
+We also calculated four molecules with 492 to 1,231 atoms (M06-2X/def2-SVP energies). GPU4PySCF runs out of memory on all of them. AdaQC completes all four on an A100, and all except ubiquitin on an RTX 4090.
+
+![Time, memory, and energy for four large molecules](figures/large_molecules.png)
+
+*(a) Time, (b) peak GPU memory, and (c) GPU energy. "This work" is AdaQC. Hatched bars are runs that ran out of memory, and those without a number were not measured.*
+
+All results are in `output/benchmark/`. See the [notes on the benchmark](GUIDE.md#benchmark-notes) before you compare numbers.
+
+## How it works
+
+![Workflow of AdaQC](figures/workflow.png)
+
 ## Run our benchmark tasks
 
 `tasks/` contains the 104 structures and the task list of our benchmark. Download this repository, open a terminal in its folder, and run the five small examples that are switched on:
@@ -110,10 +108,6 @@ adaqc run tasks/task.json
 ```
 
 To run other tasks, set `run` to `true` in `tasks/task.json`. Our own results are in `output/benchmark/`.
-
-## What has been tested
-
-The package was tested on an RTX 4090 with CUDA 13, where the five example tasks agree with our published results. The CUDA 12 package has not been tested on a GPU yet.
 
 ## Citation
 
