@@ -53,7 +53,7 @@ All molecules in one `run_many` call use the same exchange algorithm, so you can
 adaqc run my_molecule.xyz --xc b3lyp --basis def2-tzvp
 ```
 
-The [guide](GUIDE.md) explains notebooks, settings, results, and errors.
+The [user guide](GUIDE.md) explains every step, with examples for all kinds of calculations.
 
 ## Benchmark results
 
@@ -66,7 +66,7 @@ We compared AdaQC with unmodified GPU4PySCF on 164 tasks and five GPUs, and then
 - **Accuracy:** with the same exchange algorithm, total energies agree within 3.5 × 10⁻⁸ hartree.
 - **Large molecules:** AdaQC calculates ubiquitin, with 1,231 atoms, on one A100.
 
-In the figures, "This work" is AdaQC, and "shared tasks" are the tasks that both programs complete. All results are in `output/benchmark/`. See the [notes on the benchmark](GUIDE.md#benchmark-notes) before you compare numbers.
+In the figures, "This work" is AdaQC, and "shared tasks" are the tasks that both programs complete. All results are in `output/benchmark/`. See the [notes on the benchmark](output/benchmark/README.md) before you compare numbers.
 
 ### Speedup
 

@@ -1,52 +1,132 @@
-# AdaQC guide
+# AdaQC user guide
 
-The [README](README.md) gives a short introduction. This guide holds the details.
+This guide shows how to install AdaQC and use it in Python. For a short introduction and our benchmark results, see the [README](README.md).
 
-- [Installation](#installation)
-- [One calculation](#one-calculation)
-- [The result](#the-result)
-- [Many calculations](#many-calculations)
-- [Task settings](#task-settings)
+**Getting started**
+
+1. [Install AdaQC](#1-install-adaqc)
+2. [Run your first calculation](#2-run-your-first-calculation)
+3. [Use your own molecule](#3-use-your-own-molecule)
+4. [Choose what to calculate](#4-choose-what-to-calculate)
+5. [Read the results](#5-read-the-results)
+6. [Calculate many molecules](#6-calculate-many-molecules)
+7. [Use the terminal instead of Python](#7-use-the-terminal-instead-of-python)
+
+**Reference**
+
+- [All settings](#all-settings)
 - [Comparing energies](#comparing-energies)
 - [Options](#options)
-- [Terminal](#terminal)
+- [Result files](#result-files)
 - [Requirements](#requirements)
-- [Output](#output)
-- [Kernels and temporary files](#kernels-and-temporary-files)
-- [This repository](#this-repository)
-- [Benchmark notes](#benchmark-notes)
+- [Problems and solutions](#problems-and-solutions)
 
-## Installation
+## 1. Install AdaQC
 
-Install AdaQC in a new Python environment, because it needs exact versions of PySCF, GPU4PySCF, and CuPy.
+You need a Linux computer with an NVIDIA GPU. See the [requirements](#requirements).
 
-| CUDA version shown by `nvidia-smi` | Install | In Python |
+Open a terminal and create a new Python environment. AdaQC needs exact versions of PySCF, GPU4PySCF, and CuPy, and a new environment keeps them apart from your other programs.
+
+```bash
+python3 -m venv adaqc_env
+source adaqc_env/bin/activate
+```
+
+Run `nvidia-smi` and look for the CUDA version at the top. Then install **one** of these packages. The download is about 2 GB.
+
+| CUDA version | Install with | Use in Python with |
 |---|---|---|
 | 13 | `pip install adaqc` | `import adaqc` |
 | 12 | `pip install adaqc-cuda12` | `import adaqc` |
 
-Install only one of the two. They contain the same code.
+Check that everything works:
 
-To use the environment in a Jupyter notebook, run these lines once with the environment active. Then refresh the page and choose the kernel **AdaQC**:
+```bash
+adaqc check
+```
+
+The last line should be `AdaQC is ready.`
+
+You install AdaQC only once. When you open a new terminal later, run `source adaqc_env/bin/activate` again before you use it.
+
+## 2. Run your first calculation
+
+### In a Python script
+
+Create a file named `water.py` with this content:
+
+```python
+import adaqc
+
+result = adaqc.run(atom="O 0 0 0; H 0 0 0.96; H 0.93 0 -0.24", xc="b3lyp", basis="def2-svp")
+
+print("Converged:", result.converged)
+print("Energy (hartree):", result.energy)
+```
+
+Run it in the terminal:
+
+```bash
+python water.py
+```
+
+AdaQC shows its progress and then prints the energy, about -76 hartree. The first calculation takes longer because AdaQC compiles programs for your GPU, called kernels. It keeps them for later calculations.
+
+### In a Jupyter notebook
+
+Run these lines once in the terminal, with the environment active:
 
 ```bash
 pip install ipykernel
 python -m ipykernel install --user --name adaqc --display-name "AdaQC"
 ```
 
-If Python says `No module named 'adaqc'`, it is using another environment.
+Refresh the notebook page and choose the kernel **AdaQC**. Then use the same Python code in a cell.
 
-## One calculation
+## 3. Use your own molecule
 
-`adaqc.run` takes the [task settings](#task-settings) as arguments, except `run`, `group`, and `timeout_s`, which are for lists of tasks. In Python, write `True` and `False` with a capital letter. The structure is one of these:
+There are three ways to give AdaQC a molecule. Coordinates are always in angstrom.
+
+**A structure file.** Put the `.xyz` file in the same folder as your script:
 
 ```python
-adaqc.run("my_molecule.xyz", basis="def2-svp")                          # a file
-adaqc.run(atom="O 0 0 0; H 0 0 0.96; H 0.93 0 -0.24", basis="def2-svp")  # text, in angstrom
-adaqc.run(atom=[("O", (0, 0, 0)), ("H", (0, 0, 0.96)), ("H", (0.93, 0, -0.24))], basis="def2-svp")
+result = adaqc.run("my_molecule.xyz", xc="b3lyp", basis="def2-tzvp")
 ```
 
-To keep the settings outside the script, write them into a file such as `settings.json`:
+**Text in the script.** Separate the atoms with semicolons:
+
+```python
+result = adaqc.run(atom="O 0 0 0; H 0 0 0.96; H 0.93 0 -0.24", xc="b3lyp", basis="def2-tzvp")
+```
+
+**A Python list**, for example from another program:
+
+```python
+atoms = [("O", (0, 0, 0)), ("H", (0, 0, 0.96)), ("H", (0.93, 0, -0.24))]
+result = adaqc.run(atom=atoms, xc="b3lyp", basis="def2-tzvp")
+```
+
+For an ion or a radical, also give the charge and the number of unpaired electrons:
+
+```python
+cation = adaqc.run("my_molecule.xyz", charge=1, spin=1)
+```
+
+## 4. Choose what to calculate
+
+| You want | Write |
+|---|---|
+| DFT energy | `adaqc.run("my_molecule.xyz", xc="pbe0", basis="def2-tzvp")` |
+| Energy and gradient | `adaqc.run("my_molecule.xyz", xc="pbe0", basis="def2-tzvp", grad=True)` |
+| Vibrational frequencies | `adaqc.run("my_molecule.xyz", xc="pbe0", basis="def2-tzvp", hessian=True)` |
+| Energy in water | `adaqc.run("my_molecule.xyz", xc="pbe0", basis="def2-tzvp", solvent="smd")` |
+| MP2 energy | `adaqc.run("my_molecule.xyz", method="df-mp2", basis="def2-tzvp")` |
+| Double-hybrid energy | `adaqc.run("my_molecule.xyz", method="dh-dft", xc="b2plyp", basis="def2-tzvp")` |
+| DFT without density fitting | `adaqc.run("my_molecule.xyz", method="direct-dft", xc="pbe0", basis="def2-tzvp")` |
+
+Without any settings, AdaQC uses `df-dft`, `b3lyp`, and `def2-tzvp`. Calculate the gradient and the frequencies in separate runs. Geometry optimization is not included. [All settings](#all-settings) lists every method, functional, and basis set.
+
+You can also keep the settings in a separate file, `settings.json`, and leave the script unchanged:
 
 ```json
 {"xyz": "my_molecule.xyz", "xc": "pbe0", "basis": "def2-svp"}
@@ -58,7 +138,19 @@ import json
 result = adaqc.run(**json.load(open("settings.json")))
 ```
 
-## The result
+## 5. Read the results
+
+`adaqc.run` returns one object with all results:
+
+```python
+result = adaqc.run("my_molecule.xyz", xc="b3lyp", basis="def2-svp", grad=True)
+
+if result.converged:
+    print(result.energy)
+    print(result.gradient)
+else:
+    print("Failed:", result.failure)
+```
 
 | Value | Meaning |
 |---|---|
@@ -74,13 +166,71 @@ result = adaqc.run(**json.load(open("settings.json")))
 
 Values that were not calculated are `None`. Wrong input raises `adaqc.InputError`, and a problem with the computer or the installation raises `adaqc.AdaQCError`.
 
-## Many calculations
+The results are also saved as files in the folder `adaqc_results`. See [Result files](#result-files). When you run the same calculation again, AdaQC returns the saved result. Add `force=True` to calculate it again.
 
-`adaqc.run_many` takes a list of tasks and returns the results in the same order. Use it instead of a loop with `adaqc.run`: each call needs about 20 seconds to start, and `run_many` starts only once.
+## 6. Calculate many molecules
 
-By default, all tasks of one call use the same exchange algorithm, so that you can subtract their energies. Tasks with a `group` are only matched within that group. Use `same_exchange=False` for molecules you do not compare.
+Put all calculations in one list and use `adaqc.run_many`. Each one has its own settings:
 
-## Task settings
+```python
+results = adaqc.run_many([
+    {"xyz": "my_molecule.xyz", "xc": "b3lyp", "basis": "def2-tzvp"},
+    {"xyz": "hcn.xyz", "xc": "pbe0", "basis": "def2-svp", "grad": True},
+], same_exchange=False)
+
+for r in results:
+    print(r.task_id, r.converged, r.energy)
+```
+
+The calculations run one after another, and the results come back in the same order. If one fails, the others still run. Do not use a loop with `adaqc.run`: every call needs about 20 seconds to start, but `run_many` starts only once.
+
+**For a reaction or an energy difference**, leave out `same_exchange=False`. All molecules then use the same exchange algorithm, so that you can subtract their energies:
+
+```python
+hcn, hnc = adaqc.run_many([
+    {"xyz": "hcn.xyz", "xc": "wb97m-v", "basis": "def2-tzvpp"},
+    {"xyz": "hnc.xyz", "xc": "wb97m-v", "basis": "def2-tzvpp"},
+])
+print((hnc.energy - hcn.energy) * 627.5095, "kcal/mol")
+```
+
+Use the same functional and basis set for all of them. [Comparing energies](#comparing-energies) explains why this matters.
+
+## 7. Use the terminal instead of Python
+
+One molecule:
+
+```bash
+adaqc run my_molecule.xyz --xc pbe0 --basis def2-svp --grad
+```
+
+Many molecules, listed in a file named `task.json`:
+
+```json
+{
+  "tasks": [
+    {"run": true,  "xyz": "hcn.xyz", "xc": "b3lyp", "basis": "def2-tzvp", "group": "isomers"},
+    {"run": true,  "xyz": "hnc.xyz", "xc": "b3lyp", "basis": "def2-tzvp", "group": "isomers"},
+    {"run": false, "xyz": "my_molecule.xyz", "xc": "wb97m-v", "basis": "def2-tzvp", "grad": true}
+  ]
+}
+```
+
+```bash
+adaqc run task.json
+```
+
+AdaQC looks for the structures in the folder of `task.json`. Tasks with the same `group` use the same exchange algorithm. `adaqc run --help` lists all options.
+
+To keep a long calculation running on a remote computer after you log out:
+
+```bash
+nohup adaqc run task.json > run.log 2>&1 &
+```
+
+## All settings
+
+These work in `adaqc.run`, `adaqc.run_many`, and `task.json`. In Python, write `True` and `False` with a capital letter. `run`, `group`, and `timeout_s` are only for lists of tasks.
 
 Only the structure is required.
 
@@ -113,9 +263,7 @@ The def2 effective core potentials are added automatically for heavy elements. T
 | `direct-dft` | closed shell | closed shell | not available |
 | `df-mp2`, `dh-dft` | closed shell | not available | not available |
 
-Geometry optimization is not included.
-
-### Comparing energies
+## Comparing energies
 
 To save memory, AdaQC can replace density-fitted exchange with exact exchange. The total energy then differs from a density-fitted calculation, by up to 0.0025 hartree in our benchmark. This is a difference between two models and not a numerical error. The choice depends on the GPU and its free memory, so a task close to the limit can use a different exchange algorithm in your run than in our benchmark. For the largest molecules, the Coulomb fitting basis also depends on the free GPU memory, so total energies can differ between GPUs (by about 0.01 hartree for semaglutide and insulin).
 
@@ -135,50 +283,9 @@ These work with `run` and `run_many`.
 | `force_slow_host=True` | run on a computer below the minimum requirements |
 | `gate_override="disk"` | ignore one requirement: `vram`, `ram`, `vcpu`, `disk`, `cpu`, or `pcie` |
 
-## Terminal
+## Result files
 
-```bash
-adaqc run my_molecule.xyz --xc pbe0 --basis def2-svp --grad
-adaqc run task.json
-```
-
-The first line calculates one structure. The second runs a list of tasks from a file, which looks like this:
-
-```json
-{
-  "tasks": [
-    {"run": true,  "xyz": "hcn.xyz", "xc": "b3lyp", "basis": "def2-tzvp", "group": "isomers"},
-    {"run": true,  "xyz": "hnc.xyz", "xc": "b3lyp", "basis": "def2-tzvp", "group": "isomers"},
-    {"run": false, "xyz": "my_molecule.xyz", "xc": "wb97m-v", "basis": "def2-tzvp", "grad": true}
-  ]
-}
-```
-
-The structures are looked up in the folder of that file. `adaqc run --help` lists all options, for example `--force_rerun` to calculate converged tasks again and `--engine stock` to use unmodified GPU4PySCF.
-
-For long calculations on a remote computer, keep the run alive after you log out:
-
-```bash
-nohup adaqc run task.json > run.log 2>&1 &
-```
-
-## Requirements
-
-| Item | Minimum | Recommended |
-|---|---|---|
-| Operating system | Linux, x86-64 | |
-| Python | 3.10 to 3.14 | |
-| GPU | NVIDIA Ampere or newer, 12 GB | 24 GB or more |
-| NVIDIA driver | CUDA 12 | CUDA 13 |
-| Host memory | 24 GiB | 48 GiB or more |
-| CPU | 8 cores | 12 cores or more |
-| Free disk space | 40 GB | 70 GB or more |
-
-AdaQC has been tested on the L4, RTX 3090, RTX 4090, RTX 5090, and A100 (80 GB). Other GPUs have not been tested. `pip` installs PySCF 2.15.1, GPU4PySCF 1.9.3, CuPy 14.0.1, and the CUDA libraries, so you do not need to install CUDA yourself. It uses one GPU, the first one listed by `nvidia-smi`.
-
-## Output
-
-Your results are written to `adaqc_results/<GPU>/<engine>/` in the current folder, in the same layout as `output/benchmark/`. Each result is saved as soon as its task has finished, so you can stop a list of tasks and start it again later. Converged tasks are not repeated unless you change their settings or structure. Two different structures with the same file name and settings replace each other, so give them different names with `task_id`.
+Your results are written to `adaqc_results/<GPU>/<engine>/` in the current folder. Each result is saved as soon as its task has finished, so you can stop a list of tasks and start it again later. Converged tasks are not repeated unless you change their settings or structure. Two different structures with the same file name and settings replace each other, so give them different names with `task_id`.
 
 When one user starts two runs, the second waits for the first, also on a computer with several GPUs.
 
@@ -210,54 +317,31 @@ In `results.csv`, a blank cell means that the value does not apply or was not re
 | `imaginary_frequencies`, `lowest_frequency_cm1` | imaginary frequencies are written as negative numbers and counted below -10 cm⁻¹ |
 | `zero_point_energy_hartree` | zero-point energy |
 
-## Kernels and temporary files
+## Requirements
 
-GPU kernels are small programs that are compiled for your GPU. AdaQC compiles the ones your tasks need, so the first run takes much longer than later runs. They are kept in `~/.cache/adaqc` and used again. Set the environment variable `ADAQC_CACHE` to use another folder.
+| Item | Minimum | Recommended |
+|---|---|---|
+| Operating system | Linux, x86-64 | |
+| Python | 3.10 to 3.14 | |
+| GPU | NVIDIA Ampere or newer, 12 GB | 24 GB or more |
+| NVIDIA driver | CUDA 12 | CUDA 13 |
+| Host memory | 24 GiB | 48 GiB or more |
+| CPU | 8 cores | 12 cores or more |
+| Free disk space | 40 GB | 70 GB or more |
 
-Temporary files go to the temporary folder of the system. Set `TMPDIR` if it has less than 40 GB of free space.
+AdaQC has been tested on the L4, RTX 3090, RTX 4090, RTX 5090, and A100 (80 GB). Other GPUs have not been tested. `pip` installs PySCF 2.15.1, GPU4PySCF 1.9.3, CuPy 14.0.1, and the CUDA libraries, so you do not need to install CUDA yourself. It uses one GPU, the first one listed by `nvidia-smi`.
 
-## This repository
+Compiled kernels are kept in `~/.cache/adaqc`. Set the environment variable `ADAQC_CACHE` to use another folder.
 
-You do not need to download this repository to use AdaQC, because `pip` installs the program from [PyPI](https://pypi.org/project/adaqc/). It contains:
+## Problems and solutions
 
-```text
-tasks/                      structures (.xyz) and task list of our benchmark
-output/benchmark/           our published results
-output/figures/             images used in the README and this guide
-GUIDE.md                    this guide
-LICENSE, NOTICE             terms of use, and the parts written by others
-CITATION.cff                how to cite AdaQC
-```
-
-`tasks/task.json` contains the 169 tasks we ran, on 104 structures. The first five are small examples and are switched on. Set `run` to `true` for the others you want to repeat. The `help` block at the top of the file describes every setting.
-
-The second line of each `.xyz` file names the molecule and the source of its coordinates. Most of these structures are force-field conformers or model geometries that were not optimized with DFT, so use them to test the program and not as reference geometries.
-
-## Benchmark notes
-
-`output/benchmark/` contains 164 tasks on five GPUs, calculated with unmodified GPU4PySCF (`gpu4pyscf/`) and with AdaQC (`this_work/`). Failed tasks are included. In the whole folder, 62 failed calculations ended before their PySCF output was saved, and their logs contain only the result. The tasks have 24 to 5,504 basis functions.
-
-The [README](README.md#benchmark-results) summarizes them. Mean speedups are geometric means over the tasks completed by both programs on the same GPU. When both programs use the same exchange algorithm, their energies agree within 3.5 × 10⁻⁸ hartree.
-
-![Runtime of GPU4PySCF and AdaQC on five GPUs](output/figures/runtime.png)
-
-*Runtime on five GPUs, where "This work" is AdaQC. (a) Total time of the 164 tasks, (b) time by number of basis functions, and (c) speedup of each task completed by both programs. Numbers inside the bars are task counts. Dark blue and solid gray are the tasks completed by both programs. Light blue is the time AdaQC needs for the tasks that GPU4PySCF does not complete, and hatched gray is the time GPU4PySCF spends on them before it fails. The AdaQC total is therefore higher on the L4 and RTX 3090, although AdaQC is faster on the tasks that both complete.*
-
-`output/benchmark/large_molecules/` contains five larger calculations. Times are in seconds.
-
-| Molecule | Atoms | Basis functions | RTX 4090, GPU4PySCF | RTX 4090, AdaQC | A100, GPU4PySCF | A100, AdaQC |
-|---|---|---|---|---|---|---|
-| Taxol, energy and gradient | 113 | 2,228 | 1,071 | 626 | not run | 132 |
-| Maitotoxin | 492 | 4,574 | out of memory | 943 | out of memory | 214 |
-| Semaglutide | 582 | 5,529 | out of memory | 1,269 | out of memory | 294 |
-| Human insulin | 788 | 7,609 | out of memory | 2,502 | out of memory | 677 |
-| Ubiquitin | 1,231 | 11,577 | out of memory | out of memory | out of memory | 1,634 |
-
-Taxol uses ωB97M-V/def2-TZVP, and its GPU4PySCF time is with density fitting. The other four are single-point energies with M06-2X/def2-SVP. The Taxol folder also contains two calculations without density fitting, one with GPU4PySCF on the RTX 4090 and one with PySCF on 30 vCPUs as a reference.
-
-Two points matter when you compare these results:
-
-- Times and energies exclude kernel compilation, except for 22 to 28 of the completed GPU4PySCF tasks on each of the L4, RTX 3090, and RTX 4090. Leaving these tasks out changes the mean speedups by at most 4%. For AdaQC on the same three GPUs, the energy used by compilation was estimated and subtracted. The remaining energy is too high for about ten RTX 4090 tasks that spent most of their time on compilation.
-- On the A100, only AdaQC used the cuTENSOR library, so part of the speedup there comes from that library.
-
-These are the results reported in the article. Your own times will vary with the hardware and driver.
+| Problem | Solution |
+|---|---|
+| `No module named 'adaqc'` | Python is using another environment. Run `source adaqc_env/bin/activate`, or choose the kernel **AdaQC** in the notebook. |
+| `adaqc check` reports a problem | Read its message. If `nvidia-smi` shows CUDA 12, install `adaqc-cuda12` in a new environment. |
+| `adaqc.InputError` | A setting or the structure is wrong. The message says which one. |
+| `adaqc.AdaQCError` | There is a problem with the computer or the installation, for example too little disk space. |
+| `result.converged` is `False` | Read `result.failure`, and `result.log` for the full PySCF output. |
+| Too little space for temporary files | Set the environment variable `TMPDIR` to a folder with at least 40 GB of free space. |
+| The first calculation is slow | This is normal, because the GPU kernels are being compiled. |
+| A second run does not start | Runs of one user wait for each other, also on a computer with several GPUs. |
