@@ -1,17 +1,6 @@
 # AdaQC: Hardware-adaptive quantum chemistry on GPUs
 
-AdaQC runs DFT, DF-MP2, and double-hybrid calculations on NVIDIA GPU. It is built on [PySCF](https://github.com/pyscf/pyscf) and [GPU4PySCF](https://github.com/pyscf/gpu4pyscf). It measures the speed and free memory of your GPU, then chooses the precision, exchange algorithm, and memory use for each task. Your functional and basis set are never changed.
-
-```bash
-pip install adaqc
-```
-
-```python
-import adaqc
-
-result = adaqc.run(atom="O 0 0 0; H 0 0 0.96; H 0.93 0 -0.24", xc="b3lyp", basis="def2-svp")
-print(result.energy)
-```
+AdaQC runs DFT, DF-MP2, and double-hybrid calculations on NVIDIA GPUs. It is built on [PySCF](https://github.com/pyscf/pyscf) and [GPU4PySCF](https://github.com/pyscf/gpu4pyscf). It measures the speed and free memory of your GPU, then chooses the precision, exchange algorithm, and memory use for each task. Your functional and basis set are never changed.
 
 ## Get started
 
@@ -33,14 +22,17 @@ The download is about 2 GB. `adaqc check` tests your GPU and should end with `Ad
 ```python
 import adaqc
 
-result = adaqc.run("my_molecule.xyz", method="df-dft", xc="b3lyp", basis="def2-tzvp", grad=True)
-
-print(result.converged)
+result = adaqc.run(atom="O 0 0 0; H 0 0 0.96; H 0.93 0 -0.24", xc="b3lyp", basis="def2-svp")
 print(result.energy)      # hartree
-print(result.gradient)    # hartree/bohr
 ```
 
-You can also write the coordinates in the script, in angstrom: `adaqc.run(atom="O 0 0 0; H 0 0 0.96; H 0.93 0 -0.24")`.
+You can also use a structure file, and calculate the gradient as well:
+
+```python
+result = adaqc.run("my_molecule.xyz", method="df-dft", xc="b3lyp", basis="def2-tzvp", grad=True)
+print(result.converged)
+print(result.gradient)    # hartree/bohr
+```
 
 **3. Calculate many molecules**, each with its own settings:
 
