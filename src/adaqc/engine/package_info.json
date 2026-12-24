@@ -1,9 +1,0 @@
-{
-  "package_type": "adaqc_algorithm_package",
-  "name": "AdaQC",
-  "solver_version": "1.0",
-  "module_count": 18,
-  "total_packaged_files": 125,
-  "joltqc_bundled": true,
-  "parallel_nvrtc_precompiler": true
-}

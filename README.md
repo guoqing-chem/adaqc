@@ -99,7 +99,7 @@ All molecules in one `run_many` call use the same exchange algorithm, so you can
 adaqc run my_molecule.xyz --xc b3lyp --basis def2-tzvp
 ```
 
-The [guide](GUIDE.md) explains notebooks, settings, results, and errors. The source code is in `src/adaqc/`.
+The [guide](GUIDE.md) explains notebooks, settings, results, and errors.
 
 ## Run our benchmark tasks
 

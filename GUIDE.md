@@ -218,11 +218,9 @@ Temporary files go to the temporary folder of the system. Set `TMPDIR` if it has
 
 ## This repository
 
-You do not need to download this repository to use AdaQC. It contains:
+You do not need to download this repository to use AdaQC, because `pip` installs the program from [PyPI](https://pypi.org/project/adaqc/). It contains:
 
 ```text
-src/adaqc/                  source code of the package
-pyproject.toml              package settings and required libraries
 tasks/                      structures (.xyz) and task list of our benchmark
 output/benchmark/           our published results
 figures/                    images used in the README

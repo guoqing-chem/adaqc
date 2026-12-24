@@ -1,12 +1,3 @@
-# Results and kernels on your computer
 adaqc_results/
-/kernels/
-
-# Python
-__pycache__/
-*.egg-info/
-/build/
-/dist/
 adaqc_env/
-
 .DS_Store
