@@ -1,8 +1,6 @@
 # AdaQC: Hardware-adaptive quantum chemistry on GPUs
 
-AdaQC runs DFT, DF-MP2, and double-hybrid calculations on NVIDIA GPUs. It is built on [PySCF](https://github.com/pyscf/pyscf) and [GPU4PySCF](https://github.com/pyscf/gpu4pyscf). It measures the speed and free memory of your GPU, then chooses the precision, exchange algorithm, and memory use for each task. Your functional and basis set are never changed.
-
-**AdaQC is made for large and complex molecules.** In our tests, it calculated human insulin (788 atoms) on one RTX 4090 and the protein ubiquitin (1,231 atoms) on one A100. It also completed all 164 benchmark tasks on five different GPUs, including drug molecules, peptides, supramolecular complexes, and transition-metal complexes.
+AdaQC runs DFT, DF-MP2, and double-hybrid calculations on NVIDIA GPUs. It is built on [PySCF](https://github.com/pyscf/pyscf) and [GPU4PySCF](https://github.com/pyscf/gpu4pyscf). It measures the speed and free memory of your GPU, then chooses the precision, exchange algorithm, and memory use for each task. Your functional and basis set are never changed. **AdaQC works for small and simple molecules as well as large and complex ones, and its advantage is greatest for the large and complex ones.** It completed all 164 tasks of our benchmark on five different GPUs, from single water molecules to drug molecules, peptides, supramolecular complexes, and transition-metal complexes. It also calculated human insulin (788 atoms) on one RTX 4090 and the protein ubiquitin (1,231 atoms) on one A100.
 
 ## Get started
 
