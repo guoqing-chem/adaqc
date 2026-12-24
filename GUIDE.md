@@ -223,7 +223,7 @@ You do not need to download this repository to use AdaQC, because `pip` installs
 ```text
 tasks/                      structures (.xyz) and task list of our benchmark
 output/benchmark/           our published results
-figures/                    images used in the README
+output/figures/             images used in the README and this guide
 GUIDE.md                    this guide
 LICENSE, NOTICE             terms of use, and the parts written by others
 CITATION.cff                how to cite AdaQC
@@ -239,7 +239,7 @@ The second line of each `.xyz` file names the molecule and the source of its coo
 
 The [README](README.md#benchmark-results) summarizes them. Mean speedups are geometric means over the tasks completed by both programs on the same GPU. When both programs use the same exchange algorithm, their energies agree within 3.5 × 10⁻⁸ hartree.
 
-![Runtime of GPU4PySCF and AdaQC on five GPUs](figures/runtime.png)
+![Runtime of GPU4PySCF and AdaQC on five GPUs](output/figures/runtime.png)
 
 *Runtime on five GPUs, where "This work" is AdaQC. (a) Total time of the 164 tasks, (b) time by number of basis functions, and (c) speedup of each task completed by both programs. Numbers inside the bars are task counts. Dark blue and solid gray are the tasks completed by both programs. Light blue is the time AdaQC needs for the tasks that GPU4PySCF does not complete, and hatched gray is the time GPU4PySCF spends on them before it fails. The AdaQC total is therefore higher on the L4 and RTX 3090, although AdaQC is faster on the tasks that both complete.*
 
