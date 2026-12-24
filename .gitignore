@@ -1,10 +1,12 @@
-# Software installed by run.sh
-.adaqc/
+# Results and kernels on your computer
+adaqc_results/
+/kernels/
 
-# Your own results and the kernels compiled on your computer
-output/results/*
-!output/results/.gitkeep
-kernels/*/*
-!kernels/*/.gitkeep
+# Python
+__pycache__/
+*.egg-info/
+/build/
+/dist/
+adaqc_env/
 
 .DS_Store

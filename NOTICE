@@ -4,12 +4,12 @@ AdaQC is free for academic and other noncommercial use under the PolyForm
 Noncommercial License 1.0.0 (see LICENSE). Commercial use needs a separate paid
 license from the author, z.guoqing@outlook.com.
 
-The license covers everything in this folder, including the contents of
-algorithm/adaqc-1.0.tar.gz, except for the parts by others listed below.
+The license covers everything in this folder, except for the
+parts by others listed below.
 
 
 JoltQC
-  Location:   third_party/JoltQC inside algorithm/adaqc-1.0.tar.gz
+  Location:   src/adaqc/engine/third_party/JoltQC
   Source:     https://github.com/ByteDance-Seed/JoltQC
               commit fd55a75e12887b60dc3a22645a589716c415e9a3
   Copyright:  2025 ByteDance Inc., with parts adapted from GPU4PySCF,
@@ -29,4 +29,4 @@ Other structures
 
 
 PySCF, GPU4PySCF, CuPy, and the NVIDIA CUDA libraries are not part of this
-folder. run.sh installs them from PyPI under their own licenses.
+folder. pip installs them from PyPI under their own licenses.

@@ -1,0 +1,1735 @@
+{
+  "num_molecules": 100,
+  "molecules": {
+    "aspirin": {
+      "mol_id": "aspirin",
+      "xyz": "benchmarks/molecules/aspirin.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C9H8O4",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 21,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.873,
+      "max_span_angstrom": 8.06
+    },
+    "conf_aladp_alpha_r": {
+      "mol_id": "conf_aladp_alpha_r",
+      "xyz": "benchmarks/molecules/conf_aladp_alpha_r.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C6H12N2O2",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 22,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.8678,
+      "max_span_angstrom": 8.864
+    },
+    "conf_aladp_c7eq": {
+      "mol_id": "conf_aladp_c7eq",
+      "xyz": "benchmarks/molecules/conf_aladp_c7eq.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C6H12N2O2",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 22,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.8967,
+      "max_span_angstrom": 8.331
+    },
+    "drug_atorvastatin": {
+      "mol_id": "drug_atorvastatin",
+      "xyz": "benchmarks/molecules/drug_atorvastatin.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C33H35FN2O5",
+      "elements": [
+        "C",
+        "F",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 76,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4616,
+      "max_span_angstrom": 16.208
+    },
+    "drug_caffeine": {
+      "mol_id": "drug_caffeine",
+      "xyz": "benchmarks/molecules/drug_caffeine.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C8H10N4O2",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 24,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.8542,
+      "max_span_angstrom": 7.57
+    },
+    "drug_ciprofloxacin": {
+      "mol_id": "drug_ciprofloxacin",
+      "xyz": "benchmarks/molecules/drug_ciprofloxacin.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C17H18FN3O3",
+      "elements": [
+        "C",
+        "F",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 42,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5998,
+      "max_span_angstrom": 13.232
+    },
+    "drug_diclofenac": {
+      "mol_id": "drug_diclofenac",
+      "xyz": "benchmarks/molecules/drug_diclofenac.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C14H11Cl2NO2",
+      "elements": [
+        "C",
+        "Cl",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 30,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.7444,
+      "max_span_angstrom": 9.654
+    },
+    "drug_fluconazole": {
+      "mol_id": "drug_fluconazole",
+      "xyz": "benchmarks/molecules/drug_fluconazole.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C13H12F2N6O",
+      "elements": [
+        "C",
+        "F",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 34,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.7889,
+      "max_span_angstrom": 10.789
+    },
+    "drug_ibuprofen": {
+      "mol_id": "drug_ibuprofen",
+      "xyz": "benchmarks/molecules/drug_ibuprofen.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C13H18O2",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 33,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.7117,
+      "max_span_angstrom": 10.785
+    },
+    "drug_imatinib": {
+      "mol_id": "drug_imatinib",
+      "xyz": "benchmarks/molecules/drug_imatinib.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C29H31N7O",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 68,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.3646,
+      "max_span_angstrom": 23.782
+    },
+    "drug_lopinavir": {
+      "mol_id": "drug_lopinavir",
+      "xyz": "benchmarks/molecules/drug_lopinavir.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C37H48N4O5",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 94,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4158,
+      "max_span_angstrom": 16.169
+    },
+    "drug_methotrexate": {
+      "mol_id": "drug_methotrexate",
+      "xyz": "benchmarks/molecules/drug_methotrexate.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C20H22N8O5",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 55,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4407,
+      "max_span_angstrom": 20.98
+    },
+    "drug_naproxen": {
+      "mol_id": "drug_naproxen",
+      "xyz": "benchmarks/molecules/drug_naproxen.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C14H14O3",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 31,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.692,
+      "max_span_angstrom": 11.484
+    },
+    "drug_omeprazole": {
+      "mol_id": "drug_omeprazole",
+      "xyz": "benchmarks/molecules/drug_omeprazole.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C17H19N3O3S",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "natoms": 43,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5295,
+      "max_span_angstrom": 16.393
+    },
+    "drug_paracetamol": {
+      "mol_id": "drug_paracetamol",
+      "xyz": "benchmarks/molecules/drug_paracetamol.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C8H9NO2",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 20,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.83,
+      "max_span_angstrom": 9.158
+    },
+    "drug_penicillin_g": {
+      "mol_id": "drug_penicillin_g",
+      "xyz": "benchmarks/molecules/drug_penicillin_g.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C16H18N2O4S",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "natoms": 41,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.6181,
+      "max_span_angstrom": 12.49
+    },
+    "drug_protac_arv110": {
+      "mol_id": "drug_protac_arv110",
+      "xyz": "benchmarks/molecules/drug_protac_arv110.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C38H36ClFN6O6",
+      "elements": [
+        "C",
+        "Cl",
+        "F",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 88,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.3246,
+      "max_span_angstrom": 27.962
+    },
+    "drug_protac_mz1": {
+      "mol_id": "drug_protac_mz1",
+      "xyz": "benchmarks/molecules/drug_protac_mz1.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C49H60ClN9O8S2",
+      "elements": [
+        "C",
+        "Cl",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "natoms": 129,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.2619,
+      "max_span_angstrom": 24.939
+    },
+    "drug_remdesivir": {
+      "mol_id": "drug_remdesivir",
+      "xyz": "benchmarks/molecules/drug_remdesivir.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C27H35N6O8P",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "P"
+      ],
+      "natoms": 77,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4033,
+      "max_span_angstrom": 19.803
+    },
+    "drug_ritonavir": {
+      "mol_id": "drug_ritonavir",
+      "xyz": "benchmarks/molecules/drug_ritonavir.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C37H48N6O5S2",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "natoms": 98,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.3707,
+      "max_span_angstrom": 19.623
+    },
+    "drug_sitagliptin": {
+      "mol_id": "drug_sitagliptin",
+      "xyz": "benchmarks/molecules/drug_sitagliptin.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C16H15F6N5O",
+      "elements": [
+        "C",
+        "F",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 43,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5846,
+      "max_span_angstrom": 16.438
+    },
+    "drug_valsartan": {
+      "mol_id": "drug_valsartan",
+      "xyz": "benchmarks/molecules/drug_valsartan.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C24H29N5O3",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 61,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5464,
+      "max_span_angstrom": 14.315
+    },
+    "h2o": {
+      "mol_id": "h2o",
+      "xyz": "benchmarks/molecules/h2o.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "H2O",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "natoms": 3,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 1.527
+    },
+    "ion_aspirin_anion": {
+      "mol_id": "ion_aspirin_anion",
+      "xyz": "benchmarks/molecules/ion_aspirin_anion.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C9H7O4",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 20,
+      "default_charge": -1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.88,
+      "max_span_angstrom": 7.979
+    },
+    "ion_benzoate_anion": {
+      "mol_id": "ion_benzoate_anion",
+      "xyz": "benchmarks/molecules/ion_benzoate_anion.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C7H5O2",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 14,
+      "default_charge": -1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.9796,
+      "max_span_angstrom": 6.106
+    },
+    "ion_benzoic_acid": {
+      "mol_id": "ion_benzoic_acid",
+      "xyz": "benchmarks/molecules/ion_benzoic_acid.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C7H6O2",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 15,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.9644,
+      "max_span_angstrom": 6.962
+    },
+    "ion_k_plus": {
+      "mol_id": "ion_k_plus",
+      "xyz": "benchmarks/molecules/ion_k_plus.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "K",
+      "elements": [
+        "K"
+      ],
+      "natoms": 1,
+      "default_charge": 1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 0.0
+    },
+    "rad_allyl": {
+      "mol_id": "rad_allyl",
+      "xyz": "benchmarks/molecules/rad_allyl.xyz",
+      "domain": "M3_open_shell_radicals",
+      "formula": "C3H5",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 8,
+      "default_charge": 0,
+      "default_spin": 1,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 4.092
+    },
+    "rad_benzyl": {
+      "mol_id": "rad_benzyl",
+      "xyz": "benchmarks/molecules/rad_benzyl.xyz",
+      "domain": "M3_open_shell_radicals",
+      "formula": "C7H7",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 14,
+      "default_charge": 0,
+      "default_spin": 1,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.855
+    },
+    "rad_dpph_frag": {
+      "mol_id": "rad_dpph_frag",
+      "xyz": "benchmarks/molecules/rad_dpph_frag.xyz",
+      "domain": "M3_open_shell_radicals",
+      "formula": "C12H10N3",
+      "elements": [
+        "C",
+        "H",
+        "N"
+      ],
+      "natoms": 25,
+      "default_charge": 0,
+      "default_spin": 1,
+      "ecp": "",
+      "pair_frac_lt6a": 0.7536,
+      "max_span_angstrom": 10.263
+    },
+    "rad_o2_triplet": {
+      "mol_id": "rad_o2_triplet",
+      "xyz": "benchmarks/molecules/rad_o2_triplet.xyz",
+      "domain": "M3_open_shell_radicals",
+      "formula": "O2",
+      "elements": [
+        "O"
+      ],
+      "natoms": 2,
+      "default_charge": 0,
+      "default_spin": 2,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 1.21
+    },
+    "rad_phenoxyl": {
+      "mol_id": "rad_phenoxyl",
+      "xyz": "benchmarks/molecules/rad_phenoxyl.xyz",
+      "domain": "M3_open_shell_radicals",
+      "formula": "C6H5O",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 12,
+      "default_charge": 0,
+      "default_spin": 1,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.271
+    },
+    "rad_tempo": {
+      "mol_id": "rad_tempo",
+      "xyz": "benchmarks/molecules/rad_tempo.xyz",
+      "domain": "M3_open_shell_radicals",
+      "formula": "C9H18NO",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 29,
+      "default_charge": 0,
+      "default_spin": 1,
+      "ecp": "",
+      "pair_frac_lt6a": 0.9738,
+      "max_span_angstrom": 6.836
+    },
+    "rxn_butadiene": {
+      "mol_id": "rxn_butadiene",
+      "xyz": "benchmarks/molecules/rxn_butadiene.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C4H6",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 10,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.504
+    },
+    "rxn_ch3cl": {
+      "mol_id": "rxn_ch3cl",
+      "xyz": "benchmarks/molecules/rxn_ch3cl.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "CH3Cl",
+      "elements": [
+        "C",
+        "Cl",
+        "H"
+      ],
+      "natoms": 5,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 2.362
+    },
+    "rxn_ch3cn": {
+      "mol_id": "rxn_ch3cn",
+      "xyz": "benchmarks/molecules/rxn_ch3cn.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C2H3N",
+      "elements": [
+        "C",
+        "H",
+        "N"
+      ],
+      "natoms": 6,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 3.18
+    },
+    "rxn_ch3nc": {
+      "mol_id": "rxn_ch3nc",
+      "xyz": "benchmarks/molecules/rxn_ch3nc.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C2H3N",
+      "elements": [
+        "C",
+        "H",
+        "N"
+      ],
+      "natoms": 6,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 3.141
+    },
+    "rxn_ch3nc_ts": {
+      "mol_id": "rxn_ch3nc_ts",
+      "xyz": "benchmarks/molecules/rxn_ch3nc_ts.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C2H3N",
+      "elements": [
+        "C",
+        "H",
+        "N"
+      ],
+      "natoms": 6,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 2.665
+    },
+    "rxn_cn_anion": {
+      "mol_id": "rxn_cn_anion",
+      "xyz": "benchmarks/molecules/rxn_cn_anion.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "CN",
+      "elements": [
+        "C",
+        "N"
+      ],
+      "natoms": 2,
+      "default_charge": -1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 1.18
+    },
+    "rxn_cyclohexene": {
+      "mol_id": "rxn_cyclohexene",
+      "xyz": "benchmarks/molecules/rxn_cyclohexene.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C6H10",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 16,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 4.991
+    },
+    "rxn_da_butadiene_ethylene_ts": {
+      "mol_id": "rxn_da_butadiene_ethylene_ts",
+      "xyz": "benchmarks/molecules/rxn_da_butadiene_ethylene_ts.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C6H10",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 16,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 4.94
+    },
+    "rxn_ethylene": {
+      "mol_id": "rxn_ethylene",
+      "xyz": "benchmarks/molecules/rxn_ethylene.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C2H4",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 6,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 3.08
+    },
+    "rxn_h2o2_eq": {
+      "mol_id": "rxn_h2o2_eq",
+      "xyz": "benchmarks/molecules/rxn_h2o2_eq.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "H2O2",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "natoms": 4,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 2.456
+    },
+    "rxn_h2o2_trans_ts": {
+      "mol_id": "rxn_h2o2_trans_ts",
+      "xyz": "benchmarks/molecules/rxn_h2o2_trans_ts.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "H2O2",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "natoms": 4,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 2.673
+    },
+    "rxn_hcn": {
+      "mol_id": "rxn_hcn",
+      "xyz": "benchmarks/molecules/rxn_hcn.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "CHN",
+      "elements": [
+        "C",
+        "H",
+        "N"
+      ],
+      "natoms": 3,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 2.221
+    },
+    "rxn_hcn_hnc_ts": {
+      "mol_id": "rxn_hcn_hnc_ts",
+      "xyz": "benchmarks/molecules/rxn_hcn_hnc_ts.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "CHN",
+      "elements": [
+        "C",
+        "H",
+        "N"
+      ],
+      "natoms": 3,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 1.342
+    },
+    "rxn_hnc": {
+      "mol_id": "rxn_hnc",
+      "xyz": "benchmarks/molecules/rxn_hnc.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "CHN",
+      "elements": [
+        "C",
+        "H",
+        "N"
+      ],
+      "natoms": 3,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 2.15
+    },
+    "rxn_malonaldehyde_eq": {
+      "mol_id": "rxn_malonaldehyde_eq",
+      "xyz": "benchmarks/molecules/rxn_malonaldehyde_eq.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C3H4O2",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 9,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 4.639
+    },
+    "rxn_malonaldehyde_pt_ts": {
+      "mol_id": "rxn_malonaldehyde_pt_ts",
+      "xyz": "benchmarks/molecules/rxn_malonaldehyde_pt_ts.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C3H4O2",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 9,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 4.36
+    },
+    "rxn_sn2_cl_ch3cl_ts": {
+      "mol_id": "rxn_sn2_cl_ch3cl_ts",
+      "xyz": "benchmarks/molecules/rxn_sn2_cl_ch3cl_ts.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "CH3Cl2",
+      "elements": [
+        "C",
+        "Cl",
+        "H"
+      ],
+      "natoms": 6,
+      "default_charge": -1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 4.6
+    },
+    "rxn_sn2_cn_ch3cl_ts": {
+      "mol_id": "rxn_sn2_cn_ch3cl_ts",
+      "xyz": "benchmarks/molecules/rxn_sn2_cn_ch3cl_ts.xyz",
+      "domain": "M1_small_rxn_conformer",
+      "formula": "C2H3ClN",
+      "elements": [
+        "C",
+        "Cl",
+        "H",
+        "N"
+      ],
+      "natoms": 7,
+      "default_charge": -1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.63
+    },
+    "s22_adenine_thymine_watson_crick_complex_complex": {
+      "mol_id": "s22_adenine_thymine_watson_crick_complex_complex",
+      "xyz": "benchmarks/molecules/s22_adenine_thymine_watson_crick_complex_complex.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C10H11N7O2",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 30,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.6578,
+      "max_span_angstrom": 12.007
+    },
+    "s22_adenine_thymine_watson_crick_complex_mona": {
+      "mol_id": "s22_adenine_thymine_watson_crick_complex_mona",
+      "xyz": "benchmarks/molecules/s22_adenine_thymine_watson_crick_complex_mona.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C5H5N5",
+      "elements": [
+        "C",
+        "H",
+        "N"
+      ],
+      "natoms": 15,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.9733,
+      "max_span_angstrom": 6.457
+    },
+    "s22_adenine_thymine_watson_crick_complex_monb": {
+      "mol_id": "s22_adenine_thymine_watson_crick_complex_monb",
+      "xyz": "benchmarks/molecules/s22_adenine_thymine_watson_crick_complex_monb.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C5H6N2O2",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 15,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.9733,
+      "max_span_angstrom": 6.06
+    },
+    "scale_polyala_08": {
+      "mol_id": "scale_polyala_08",
+      "xyz": "benchmarks/molecules/scale_polyala_08.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "C24H42N8O9",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 83,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4609,
+      "max_span_angstrom": 15.257
+    },
+    "scale_polyala_16": {
+      "mol_id": "scale_polyala_16",
+      "xyz": "benchmarks/molecules/scale_polyala_16.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "C48H82N16O17",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 163,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.2831,
+      "max_span_angstrom": 19.924
+    },
+    "scale_polyala_24": {
+      "mol_id": "scale_polyala_24",
+      "xyz": "benchmarks/molecules/scale_polyala_24.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "C72H122N24O25",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 243,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.2152,
+      "max_span_angstrom": 22.607
+    },
+    "scale_valinomycin": {
+      "mol_id": "scale_valinomycin",
+      "xyz": "benchmarks/molecules/scale_valinomycin.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "C54H90N6O18",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 168,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.2934,
+      "max_span_angstrom": 18.671
+    },
+    "scale_water_016": {
+      "mol_id": "scale_water_016",
+      "xyz": "benchmarks/molecules/scale_water_016.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "H32O16",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "natoms": 48,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.691,
+      "max_span_angstrom": 9.342
+    },
+    "scale_water_032": {
+      "mol_id": "scale_water_032",
+      "xyz": "benchmarks/molecules/scale_water_032.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "H64O32",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "natoms": 96,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4829,
+      "max_span_angstrom": 13.478
+    },
+    "scale_water_064": {
+      "mol_id": "scale_water_064",
+      "xyz": "benchmarks/molecules/scale_water_064.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "H128O64",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "natoms": 192,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.2905,
+      "max_span_angstrom": 15.167
+    },
+    "scale_water_100": {
+      "mol_id": "scale_water_100",
+      "xyz": "benchmarks/molecules/scale_water_100.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "H200O100",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "natoms": 300,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.2092,
+      "max_span_angstrom": 18.197
+    },
+    "scale_water_128": {
+      "mol_id": "scale_water_128",
+      "xyz": "benchmarks/molecules/scale_water_128.xyz",
+      "domain": "M7_biomolecular_water_clusters",
+      "formula": "H256O128",
+      "elements": [
+        "H",
+        "O"
+      ],
+      "natoms": 384,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.1678,
+      "max_span_angstrom": 19.774
+    },
+    "sildenafil": {
+      "mol_id": "sildenafil",
+      "xyz": "benchmarks/molecules/sildenafil.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C22H30N6O4S",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "natoms": 63,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4225,
+      "max_span_angstrom": 14.817
+    },
+    "sp1d_alkane_c20": {
+      "mol_id": "sp1d_alkane_c20",
+      "xyz": "benchmarks/molecules/sp1d_alkane_c20.xyz",
+      "domain": "M6_low_dim_materials",
+      "formula": "C20H42",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 62,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5094,
+      "max_span_angstrom": 13.975
+    },
+    "sp1d_alkane_c40": {
+      "mol_id": "sp1d_alkane_c40",
+      "xyz": "benchmarks/molecules/sp1d_alkane_c40.xyz",
+      "domain": "M6_low_dim_materials",
+      "formula": "C40H82",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 122,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.2849,
+      "max_span_angstrom": 29.155
+    },
+    "sp1d_alkane_c60": {
+      "mol_id": "sp1d_alkane_c60",
+      "xyz": "benchmarks/molecules/sp1d_alkane_c60.xyz",
+      "domain": "M6_low_dim_materials",
+      "formula": "C60H122",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 182,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.1768,
+      "max_span_angstrom": 38.096
+    },
+    "sp1d_polyene_c20": {
+      "mol_id": "sp1d_polyene_c20",
+      "xyz": "benchmarks/molecules/sp1d_polyene_c20.xyz",
+      "domain": "M6_low_dim_materials",
+      "formula": "C20H22",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 42,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.424,
+      "max_span_angstrom": 20.343
+    },
+    "sp2d_ovalene": {
+      "mol_id": "sp2d_ovalene",
+      "xyz": "benchmarks/molecules/sp2d_ovalene.xyz",
+      "domain": "M6_low_dim_materials",
+      "formula": "C40H16",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 56,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.493,
+      "max_span_angstrom": 13.191
+    },
+    "sp2d_pentacene": {
+      "mol_id": "sp2d_pentacene",
+      "xyz": "benchmarks/molecules/sp2d_pentacene.xyz",
+      "domain": "M6_low_dim_materials",
+      "formula": "C22H14",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 36,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5895,
+      "max_span_angstrom": 14.321
+    },
+    "sp2d_pyrene": {
+      "mol_id": "sp2d_pyrene",
+      "xyz": "benchmarks/molecules/sp2d_pyrene.xyz",
+      "domain": "M6_low_dim_materials",
+      "formula": "C16H10",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 26,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.8166,
+      "max_span_angstrom": 9.202
+    },
+    "sp3d_c60_ih": {
+      "mol_id": "sp3d_c60_ih",
+      "xyz": "benchmarks/molecules/sp3d_c60_ih.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C60",
+      "elements": [
+        "C"
+      ],
+      "natoms": 60,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.7,
+      "max_span_angstrom": 7.038
+    },
+    "supra_18c6_k_complex": {
+      "mol_id": "supra_18c6_k_complex",
+      "xyz": "benchmarks/molecules/supra_18c6_k_complex.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C12H24KO6",
+      "elements": [
+        "C",
+        "H",
+        "K",
+        "O"
+      ],
+      "natoms": 43,
+      "default_charge": 1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5587,
+      "max_span_angstrom": 9.422
+    },
+    "supra_coronene_c60": {
+      "mol_id": "supra_coronene_c60",
+      "xyz": "benchmarks/molecules/supra_coronene_c60.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C84H12",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 96,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4477,
+      "max_span_angstrom": 12.289
+    },
+    "supra_coronene_dimer": {
+      "mol_id": "supra_coronene_dimer",
+      "xyz": "benchmarks/molecules/supra_coronene_dimer.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C48H24",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 72,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5818,
+      "max_span_angstrom": 11.306
+    },
+    "supra_coronene_mon": {
+      "mol_id": "supra_coronene_mon",
+      "xyz": "benchmarks/molecules/supra_coronene_mon.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C24H12",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 36,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.6667,
+      "max_span_angstrom": 9.531
+    },
+    "supra_cpp10_c60": {
+      "mol_id": "supra_cpp10_c60",
+      "xyz": "benchmarks/molecules/supra_cpp10_c60.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C120H40",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 160,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.3128,
+      "max_span_angstrom": 16.005
+    },
+    "supra_cpp10_ring": {
+      "mol_id": "supra_cpp10_ring",
+      "xyz": "benchmarks/molecules/supra_cpp10_ring.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C60H40",
+      "elements": [
+        "C",
+        "H"
+      ],
+      "natoms": 100,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.264,
+      "max_span_angstrom": 16.005
+    },
+    "supra_crown_6": {
+      "mol_id": "supra_crown_6",
+      "xyz": "benchmarks/molecules/supra_crown_6.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "C12H24O6",
+      "elements": [
+        "C",
+        "H",
+        "O"
+      ],
+      "natoms": 42,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5374,
+      "max_span_angstrom": 9.422
+    },
+    "supra_k_h2o_4": {
+      "mol_id": "supra_k_h2o_4",
+      "xyz": "benchmarks/molecules/supra_k_h2o_4.xyz",
+      "domain": "M5_supramolecular",
+      "formula": "H8KO4",
+      "elements": [
+        "H",
+        "K",
+        "O"
+      ],
+      "natoms": 13,
+      "default_charge": 1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.9172,
+      "max_span_angstrom": 6.554
+    },
+    "taxol": {
+      "mol_id": "taxol",
+      "xyz": "benchmarks/molecules/taxol.xyz",
+      "domain": "M2_clinical_drugs_protac",
+      "formula": "C47H51NO14",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "O"
+      ],
+      "natoms": 113,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.4003,
+      "max_span_angstrom": 17.624
+    },
+    "tm_cisplatin": {
+      "mol_id": "tm_cisplatin",
+      "xyz": "benchmarks/molecules/tm_cisplatin.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "H6Cl2N2Pt",
+      "elements": [
+        "Cl",
+        "H",
+        "N",
+        "Pt"
+      ],
+      "natoms": 11,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "def2-ecp",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 4.842
+    },
+    "tm_co_h2o_6_hs": {
+      "mol_id": "tm_co_h2o_6_hs",
+      "xyz": "benchmarks/molecules/tm_co_h2o_6_hs.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "H12CoO6",
+      "elements": [
+        "Co",
+        "H",
+        "O"
+      ],
+      "natoms": 19,
+      "default_charge": 2,
+      "default_spin": 3,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.566
+    },
+    "tm_cobaltocene_p1": {
+      "mol_id": "tm_cobaltocene_p1",
+      "xyz": "benchmarks/molecules/tm_cobaltocene_p1.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C10H10Co",
+      "elements": [
+        "C",
+        "Co",
+        "H"
+      ],
+      "natoms": 21,
+      "default_charge": 1,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.617
+    },
+    "tm_cr_h2o_6_hs": {
+      "mol_id": "tm_cr_h2o_6_hs",
+      "xyz": "benchmarks/molecules/tm_cr_h2o_6_hs.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "H12CrO6",
+      "elements": [
+        "Cr",
+        "H",
+        "O"
+      ],
+      "natoms": 19,
+      "default_charge": 3,
+      "default_spin": 3,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.355
+    },
+    "tm_cu_h2o_6_os": {
+      "mol_id": "tm_cu_h2o_6_os",
+      "xyz": "benchmarks/molecules/tm_cu_h2o_6_os.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "H12CuO6",
+      "elements": [
+        "Cu",
+        "H",
+        "O"
+      ],
+      "natoms": 19,
+      "default_charge": 2,
+      "default_spin": 1,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.47
+    },
+    "tm_fe4s4_sch3_4": {
+      "mol_id": "tm_fe4s4_sch3_4",
+      "xyz": "benchmarks/molecules/tm_fe4s4_sch3_4.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C4H12Fe4S8",
+      "elements": [
+        "C",
+        "Fe",
+        "H",
+        "S"
+      ],
+      "natoms": 28,
+      "default_charge": -2,
+      "default_spin": 18,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5536,
+      "max_span_angstrom": 10.811
+    },
+    "tm_fe_h2o_6_hs": {
+      "mol_id": "tm_fe_h2o_6_hs",
+      "xyz": "benchmarks/molecules/tm_fe_h2o_6_hs.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "H12FeO6",
+      "elements": [
+        "Fe",
+        "H",
+        "O"
+      ],
+      "natoms": 19,
+      "default_charge": 2,
+      "default_spin": 4,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.624
+    },
+    "tm_ferrocene": {
+      "mol_id": "tm_ferrocene",
+      "xyz": "benchmarks/molecules/tm_ferrocene.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C10H10Fe",
+      "elements": [
+        "C",
+        "Fe",
+        "H"
+      ],
+      "natoms": 21,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.641
+    },
+    "tm_grubbs_model": {
+      "mol_id": "tm_grubbs_model",
+      "xyz": "benchmarks/molecules/tm_grubbs_model.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C9H19Cl2N2PRu",
+      "elements": [
+        "C",
+        "Cl",
+        "H",
+        "N",
+        "P",
+        "Ru"
+      ],
+      "natoms": 34,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "def2-ecp",
+      "pair_frac_lt6a": 0.7457,
+      "max_span_angstrom": 9.446
+    },
+    "tm_mn_h2o_6_hs": {
+      "mol_id": "tm_mn_h2o_6_hs",
+      "xyz": "benchmarks/molecules/tm_mn_h2o_6_hs.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "H12MnO6",
+      "elements": [
+        "H",
+        "Mn",
+        "O"
+      ],
+      "natoms": 19,
+      "default_charge": 2,
+      "default_spin": 5,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.74
+    },
+    "tm_ni_dppe_cl2": {
+      "mol_id": "tm_ni_dppe_cl2",
+      "xyz": "benchmarks/molecules/tm_ni_dppe_cl2.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C26H24Cl2NiP2",
+      "elements": [
+        "C",
+        "Cl",
+        "H",
+        "Ni",
+        "P"
+      ],
+      "natoms": 55,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "",
+      "pair_frac_lt6a": 0.5339,
+      "max_span_angstrom": 13.218
+    },
+    "tm_nickelocene": {
+      "mol_id": "tm_nickelocene",
+      "xyz": "benchmarks/molecules/tm_nickelocene.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C10H10Ni",
+      "elements": [
+        "C",
+        "H",
+        "Ni"
+      ],
+      "natoms": 21,
+      "default_charge": 0,
+      "default_spin": 2,
+      "ecp": "",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.835
+    },
+    "tm_p450_compound_i": {
+      "mol_id": "tm_p450_compound_i",
+      "xyz": "benchmarks/molecules/tm_p450_compound_i.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C21H15FeN4OS",
+      "elements": [
+        "C",
+        "Fe",
+        "H",
+        "N",
+        "O",
+        "S"
+      ],
+      "natoms": 43,
+      "default_charge": 0,
+      "default_spin": 1,
+      "ecp": "",
+      "pair_frac_lt6a": 0.6485,
+      "max_span_angstrom": 10.593
+    },
+    "tm_pd_pph3_2_cl2": {
+      "mol_id": "tm_pd_pph3_2_cl2",
+      "xyz": "benchmarks/molecules/tm_pd_pph3_2_cl2.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C36H30Cl2P2Pd",
+      "elements": [
+        "C",
+        "Cl",
+        "H",
+        "P",
+        "Pd"
+      ],
+      "natoms": 71,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "def2-ecp",
+      "pair_frac_lt6a": 0.4069,
+      "max_span_angstrom": 14.325
+    },
+    "tm_ru_bpy3_p2": {
+      "mol_id": "tm_ru_bpy3_p2",
+      "xyz": "benchmarks/molecules/tm_ru_bpy3_p2.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C30H24N6Ru",
+      "elements": [
+        "C",
+        "H",
+        "N",
+        "Ru"
+      ],
+      "natoms": 61,
+      "default_charge": 2,
+      "default_spin": 0,
+      "ecp": "def2-ecp",
+      "pair_frac_lt6a": 0.4179,
+      "max_span_angstrom": 12.688
+    },
+    "tm_ruthenocene": {
+      "mol_id": "tm_ruthenocene",
+      "xyz": "benchmarks/molecules/tm_ruthenocene.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C10H10Ru",
+      "elements": [
+        "C",
+        "H",
+        "Ru"
+      ],
+      "natoms": 21,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "def2-ecp",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.662
+    },
+    "tm_transplatin": {
+      "mol_id": "tm_transplatin",
+      "xyz": "benchmarks/molecules/tm_transplatin.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "H6Cl2N2Pt",
+      "elements": [
+        "Cl",
+        "H",
+        "N",
+        "Pt"
+      ],
+      "natoms": 11,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "def2-ecp",
+      "pair_frac_lt6a": 1.0,
+      "max_span_angstrom": 5.211
+    },
+    "tm_vaska_model": {
+      "mol_id": "tm_vaska_model",
+      "xyz": "benchmarks/molecules/tm_vaska_model.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C7H18ClIrOP2",
+      "elements": [
+        "C",
+        "Cl",
+        "H",
+        "Ir",
+        "O",
+        "P"
+      ],
+      "natoms": 30,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "def2-ecp",
+      "pair_frac_lt6a": 0.6778,
+      "max_span_angstrom": 8.713
+    },
+    "tm_wilkinson_model": {
+      "mol_id": "tm_wilkinson_model",
+      "xyz": "benchmarks/molecules/tm_wilkinson_model.xyz",
+      "domain": "M4_tm_bioinorganic",
+      "formula": "C9H27ClP3Rh",
+      "elements": [
+        "C",
+        "Cl",
+        "H",
+        "P",
+        "Rh"
+      ],
+      "natoms": 41,
+      "default_charge": 0,
+      "default_spin": 0,
+      "ecp": "def2-ecp",
+      "pair_frac_lt6a": 0.7073,
+      "max_span_angstrom": 8.657
+    }
+  }
+}

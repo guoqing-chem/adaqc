@@ -55,20 +55,6 @@ All results are in `output/benchmark/`. See the [notes on the benchmark](GUIDE.m
 
 You need Linux, Python 3.10 to 3.14, and an NVIDIA GPU (Ampere or newer) with at least 12 GB of memory. See the [full requirements](GUIDE.md#requirements).
 
-There are two ways to use AdaQC. Both use the same algorithm, and you need only one of them.
-
-| | Option 1: Python package | Option 2: this folder |
-|---|---|---|
-| Best for | your own Python scripts and notebooks | running a list of tasks without writing Python, or repeating our benchmark |
-| Install | `pip install adaqc` | download this repository |
-| Start | `import adaqc` | `bash run.sh` |
-| Choose molecules and settings | in your script | in `tasks/task.json` |
-| Results | returned to your script, and saved in `adaqc_results/` | saved in `output/results/` |
-
-Either way, the first use downloads about 2 GB of software and compiles the GPU kernels, so it takes longer than later runs.
-
-### Option 1: Python package
-
 **1. Install it once**, in a new Python environment:
 
 ```bash
@@ -78,9 +64,9 @@ pip install adaqc
 adaqc check
 ```
 
-`adaqc check` tests your GPU and should end with `AdaQC is ready.` If `nvidia-smi` shows CUDA 12, install `adaqc-cuda12` instead of `adaqc`. In a new terminal, run the `source` line again before you use AdaQC.
+The download is about 2 GB. `adaqc check` tests your GPU and should end with `AdaQC is ready.` If `nvidia-smi` shows CUDA 12, install `adaqc-cuda12` instead of `adaqc`. In a new terminal, run the `source` line again before you use AdaQC.
 
-**2. Calculate one molecule** in a Python script or notebook:
+**2. Calculate one molecule** in a Python script or notebook. The first calculation also compiles GPU kernels, so it takes longer than later ones:
 
 ```python
 import adaqc
@@ -113,33 +99,21 @@ All molecules in one `run_many` call use the same exchange algorithm, so you can
 adaqc run my_molecule.xyz --xc b3lyp --basis def2-tzvp
 ```
 
-The [Python guide](GUIDE.md#python-package) explains notebooks, settings, results, and errors.
+The [guide](GUIDE.md) explains notebooks, settings, results, and errors. The source code is in `src/adaqc/`.
 
-### Option 2: this folder
+## Run our benchmark tasks
 
-**1. Download this repository** and open a terminal in its folder.
-
-**2. Run the examples:**
+`tasks/` contains the 104 structures and the task list of our benchmark. Download this repository, open a terminal in its folder, and run the five small examples that are switched on:
 
 ```bash
-bash run.sh
+adaqc run tasks/task.json
 ```
 
-The script installs everything into this folder and calculates five small examples.
+To run other tasks, set `run` to `true` in `tasks/task.json`. Our own results are in `output/benchmark/`.
 
-**3. Add your own molecule.** Put an `.xyz` file in `tasks/` and add a line to the `tasks` list in `tasks/task.json`:
+## What has been tested
 
-```json
-{"run": true, "xyz": "my_molecule.xyz", "method": "df-dft", "xc": "b3lyp", "basis": "def2-tzvp"}
-```
-
-**4. Run `bash run.sh` again.** Finished tasks are skipped. For reaction energies, give all species the same `group` name, so that they use the same exchange algorithm.
-
-The [guide](GUIDE.md#running) explains all options, settings, and output files.
-
-### What has been tested
-
-Both options were tested on an RTX 4090 with CUDA 13, where the five example tasks agree with our published results. The CUDA 12 package has not been tested on a GPU yet.
+The package was tested on an RTX 4090 with CUDA 13, where the five example tasks agree with our published results. The CUDA 12 package has not been tested on a GPU yet.
 
 ## Citation
 
@@ -149,4 +123,4 @@ The article is in preparation. The reference will be added here when it is avail
 
 AdaQC is free for academic and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Companies need a paid license for commercial use. To get one, contact the author, Guoqing Zhang, at [z.guoqing@outlook.com](mailto:z.guoqing@outlook.com).
 
-Parts by others keep their own licenses, which are listed in [NOTICE](NOTICE). The algorithm package includes a modified copy of [JoltQC](https://github.com/ByteDance-Seed/joltqc), which is distributed under the Apache License 2.0. The coordinates of ubiquitin are from Williams-Young et al., *Front. Chem.* 2020, 8, 581058 (CC BY 4.0).
+Parts by others keep their own licenses, which are listed in [NOTICE](NOTICE). AdaQC includes a modified copy of [JoltQC](https://github.com/ByteDance-Seed/joltqc), which is distributed under the Apache License 2.0. The coordinates of ubiquitin are from Williams-Young et al., *Front. Chem.* 2020, 8, 581058 (CC BY 4.0).
