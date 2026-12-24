@@ -2,6 +2,8 @@
 
 AdaQC runs DFT, DF-MP2, and double-hybrid calculations on NVIDIA GPUs. It is built on [PySCF](https://github.com/pyscf/pyscf) and [GPU4PySCF](https://github.com/pyscf/gpu4pyscf). It measures the speed and free memory of your GPU, then chooses the precision, exchange algorithm, and memory use for each task. Your functional and basis set are never changed.
 
+**AdaQC is made for large and complex molecules.** In our tests, it calculated human insulin (788 atoms) on one RTX 4090 and the protein ubiquitin (1,231 atoms) on one A100. It also completed all 164 benchmark tasks on five different GPUs, including drug molecules, peptides, supramolecular complexes, and transition-metal complexes.
+
 ## Get started
 
 You need Linux, Python 3.10 to 3.14, and an NVIDIA GPU (Ampere or newer) with at least 12 GB of memory. See the [full requirements](GUIDE.md#requirements).
