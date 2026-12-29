@@ -1,0 +1,592 @@
+diff --git a/src/adaqc/__init__.py b/src/adaqc/__init__.py
+--- a/src/adaqc/__init__.py
++++ b/src/adaqc/__init__.py
+@@ -33,10 +33,17 @@
+     time: Optional[float]              # seconds, without the compilation of kernels
+     log: Path                          # output of PySCF
+     data: Dict[str, Any] = field(repr=False)  # all values of the row in results.csv
++    wavefunctions: tuple[Path, ...] = ()  # SCF orbitals, including the reference for MP2
++
++    @property
++    def wavefunction(self) -> Optional[Path]:
++        """The first requested orbital file, if available."""
++        return self.wavefunctions[0] if self.wavefunctions else None
+
+
+-def _result(saved, target):
++def _result(saved, target, task):
+     row = _launcher.table_row(saved)
++    row["wavefunction_files"] = ", ".join(_launcher.wavefunction_files(task)) if saved["record"]["status"] == "CONVERGED" else ""
+     name, converged = row["task_id"], row["status"] == "converged"
+     data = {k: None if v == "" else v for k, v in row.items()}
+     gradient, frequencies = None, None
+@@ -49,6 +56,7 @@
+     return Result(
+         task_id=name, converged=converged, failure=row["failure"], energy=data.get("energy_hartree"), gradient=gradient,
+         frequencies=frequencies, exchange=row["exchange"], time=data["time_s"], log=target / "logs" / f"{name}.log", data=data,
++        wavefunctions=tuple(target / rel for rel in _launcher.wavefunction_files(task)) if converged else (),
+     )
+
+
+@@ -68,6 +76,7 @@
+     grad        also calculate the nuclear gradient
+     hessian     also calculate the frequencies, with df-dft only and not together with grad
+     task_id     name of the result files; by default it is made from the settings
++    wavefunction  mwfn (default), bmwfn, chk (PySCF), all or off
+     options     the options of run_many, except same_exchange
+
+     A calculation that fails, for example because the GPU memory is full, returns a Result with
+@@ -84,7 +93,7 @@
+
+
+ def run_many(tasks, *, same_exchange=True, engine="adaqc", output="adaqc_results", force=False, force_input_gate=False,
+-             force_slow_host=False, gate_override="", verbose=True) -> List[Result]:
++             force_slow_host=False, gate_override="", verbose=True, wavefunction="mwfn") -> List[Result]:
+     """Calculate several molecules and return their Results in the same order.
+
+     tasks             list of dictionaries with the settings of run, for example
+@@ -94,6 +103,7 @@
+                       Set it to False for molecules that are not compared with each other.
+     engine            adaqc, or stock for unmodified GPU4PySCF
+     output            folder of the results; converged results in it are used again
++    wavefunction      mwfn (default), bmwfn, chk, all or off. A task may override this setting.
+     force             calculate converged tasks again
+     force_input_gate  calculate structures that fail the input check
+     force_slow_host   run on a computer below the minimum requirements
+@@ -107,6 +117,6 @@
+                 t.setdefault("group", "run_many")
+     checked, target, saved = _launcher.run_tasks(
+         listed, engine=engine, output=output, force=force, force_input_gate=force_input_gate,
+-        force_slow_host=force_slow_host, gate_override=gate_override, verbose=verbose,
++        force_slow_host=force_slow_host, gate_override=gate_override, verbose=verbose, wavefunction=wavefunction,
+     )
+-    return [_result(saved[t["task_id"]], target) for t in checked]
++    return [_result(saved[t["task_id"]], target, t) for t in checked]
+diff --git a/src/adaqc/_launcher.py b/src/adaqc/_launcher.py
+--- a/src/adaqc/_launcher.py
++++ b/src/adaqc/_launcher.py
+@@ -39,7 +39,9 @@
+     "method": "df-dft", "xc": "b3lyp", "basis": "def2-tzvp", "charge": 0, "spin": 0, "solvent": "none",
+     "grad": False, "hessian": False, "grids_level": 3, "conv_tol": 1e-9, "max_cycle": 100,
+ }
+-OTHER_SETTINGS = ("xyz", "atom", "task_id", "group", "timeout_s")
++OTHER_SETTINGS = ("xyz", "atom", "task_id", "group", "timeout_s", "wavefunction")
++SUFFIXES = {"mwfn": ".mwfn", "bmwfn": ".bmwfn", "chk": ".pyscf.chk"}
++WAVEFUNCTIONS = (*SUFFIXES, "all", "off")
+ METHODS = ("df-dft", "direct-dft", "df-mp2", "dh-dft")
+ SOLVENTS = ("none", "smd", "ief-pcm")
+ DOUBLE_HYBRIDS = ("b2plyp", "pbe0-dh", "b2gp-plyp")
+@@ -56,7 +58,7 @@
+     "status", "failure", "exchange", "scf_cycles", "energy_hartree", "scf_energy_hartree", "correlation_energy_hartree",
+     "spin_squared", "time_s", "scf_time_s", "mp2_time_s", "gradient_time_s", "hessian_time_s", "compile_time_s",
+     "kernels_compiled", "gpu_memory_gb", "average_power_w", "peak_power_w", "gpu_energy_j", "gradient_rms", "gradient_max",
+-    "imaginary_frequencies", "lowest_frequency_cm1", "zero_point_energy_hartree",
++    "imaginary_frequencies", "lowest_frequency_cm1", "zero_point_energy_hartree", "wavefunction_files",
+ ]
+ STATUS = {"CONVERGED": "converged", "OOM": "out_of_memory", "TIMEOUT": "time_limit", "SCF_NOT_CONVERGED": "scf_not_converged"}
+
+@@ -172,6 +174,8 @@
+     if unknown:
+         raise ValueError(f"unknown setting {unknown[0]!r}")
+     t = {**DEFAULTS, **raw}
++    if "wavefunction" in t and t["wavefunction"] not in WAVEFUNCTIONS:
++        raise ValueError("wavefunction must be one of " + ", ".join(WAVEFUNCTIONS))
+     for key in ("method", "xc", "basis", "solvent"):
+         if not isinstance(t[key], str) or not t[key].strip():
+             raise ValueError(f'{key} must be a text in quotes, for example "{DEFAULTS[key]}"')
+@@ -425,6 +429,7 @@
+         "peak_power_w": r.get("peak_power_w") or None, "gpu_energy_j": r.get("energy_joules") or None,
+     })
+     if ok:
++        row["wavefunction_files"] = ", ".join(r.get("wavefunction_files", []))
+         row.update({
+             "energy_hartree": r.get("e_tot_eh"), "spin_squared": r.get("s_squared"),
+             "scf_energy_hartree": r.get("e_scf_eh") if mp2 else None, "correlation_energy_hartree": r.get("e_corr_eh") if mp2 else None,
+@@ -458,6 +463,36 @@
+     return "\n".join([text, "", "", "******** Result (added after the calculation, same values as in results.csv) ********", *lines, ""])
+
+
++def wavefunction_files(task):
++    fmt = task["wavefunction"]
++    if fmt == "off":
++        return []
++    return [f"wavefunctions/{task['task_id']}{SUFFIXES[k]}" for k in (SUFFIXES if fmt == "all" else (fmt,))]
++
++
++def copy_wavefunctions(source, target, task, record):
++    """Never publish a partially copied wavefunction from a worker."""
++    if record["status"] != "CONVERGED":
++        return
++    paths = wavefunction_files(task)
++    if record.get("wavefunction_files", []) != paths:
++        raise AdaQCError(f"Missing or unexpected wavefunction output for {task['task_id']}")
++    staged = []
++    try:
++        for rel in paths:
++            dest = target / rel
++            dest.parent.mkdir(exist_ok=True)
++            with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as handle:
++                tmp = Path(handle.name)
++                staged.append((tmp, dest))
++            shutil.copyfile(source / rel, tmp)
++        for tmp, dest in staged:
++            tmp.replace(dest)
++    finally:
++        for tmp, _ in staged:
++            tmp.unlink(missing_ok=True)
++
++
+ def collect(plan):
+     """Copy every new result from the temporary folder into the result folder. Safe to call at any time."""
+     source, target = plan["source"], plan["target"]
+@@ -466,6 +501,7 @@
+         name = r.get("task_id")
+         if name not in plan["tasks"] or (name in saved and saved[name]["record"] == r):
+             continue
++        copy_wavefunctions(source, target, plan["tasks"][name]["task"], r)
+         changed = True
+         plan["done"].add(name)
+         for folder in ("gradients", "hessians", "logs"):
+@@ -502,7 +538,7 @@
+ # Run
+ # ---------------------------------------------------------------------------------------------
+
+-def select(tasks, saved, engine, force):
++def select(tasks, saved, engine, force, target):
+     """Return the tasks to calculate, and the converged tasks that are passed on with them.
+
+     The species of a group must use the same exchange algorithm. It is chosen for the whole group, so
+@@ -513,7 +549,11 @@
+
+     def converged(t):
+         s = saved.get(t["task_id"])
+-        return bool(s) and s["record"]["status"] == "CONVERGED" and s["key"] == t["key"] and set(t["with"]) <= set(s["with"])
++        if not (s and s["record"]["status"] == "CONVERGED" and s["key"] == t["key"] and set(t["with"]) <= set(s["with"])):
++            return False
++        present = s["record"].get("wavefunction_files", [])
++        return all(rel in present and (target / rel).is_file() and (target / rel).stat().st_size > 0
++                   for rel in wavefunction_files(t))
+
+     todo = [t for t in tasks if force or not converged(t)]
+     waiting = {t["group"] for t in todo if t.get("group")} if engine == "adaqc" else set()
+@@ -529,7 +569,7 @@
+         name = t["task_id"] + ".xyz"
+         lines = [str(len(t["atoms"])), Path(t["xyz"]).stem] + ["  ".join(a) for a in t["atoms"]]
+         (pack / name).write_text("\n".join(lines) + "\n", encoding="utf-8")
+-        listed.append({**{k: t[k] for k in ("task_id", *DEFAULTS, "timeout_s") if k in t}, "xyz": name})
++        listed.append({**{k: t[k] for k in ("task_id", *DEFAULTS, "timeout_s", "wavefunction") if k in t}, "xyz": name})
+         if t.get("group"):
+             groups.setdefault(t["group"], []).append([t["task_id"], 1.0])
+     reactions = [{"rxn_id": g, "category": "user", "stoichiometry": m} for g, m in groups.items() if len(m) > 1]
+@@ -647,7 +687,7 @@
+
+
+ def run_tasks(listed, engine="adaqc", output="adaqc_results", force=False, force_input_gate=False,
+-              force_slow_host=False, gate_override="", verbose=True):
++              force_slow_host=False, gate_override="", verbose=True, wavefunction="mwfn"):
+     """Calculate a list of tasks. Returns the checked tasks, the result folder and the saved results."""
+     def say(text=""):
+         if verbose:
+@@ -657,13 +697,17 @@
+         raise InputError(f"engine {engine!r} is not available; use one of " + ", ".join(ENGINES))
+     mode, engine_folder = ENGINES[engine]
+     tasks = check_tasks(listed)
++    if wavefunction not in WAVEFUNCTIONS:
++        raise InputError("wavefunction must be one of " + ", ".join(WAVEFUNCTIONS))
++    for task in tasks:
++        task.setdefault("wavefunction", wavefunction)
+     gpu = detect_gpu()
+     for note in gpu["notes"]:
+         say(note)
+     target = Path(output).expanduser().resolve() / gpu["folder"] / engine_folder
+     lock = lock_cache(say)
+     try:
+-        todo, ready = select(tasks, load_saved(target), engine, force)
++        todo, ready = select(tasks, load_saved(target), engine, force, target)
+         if not todo:
+             say(f"Already calculated, taken from {target}")
+             return tasks, target, load_saved(target)
+@@ -723,7 +767,7 @@
+         "source": source, "target": target, "engine": engine, "done": set(),
+         "tasks": {
+             t["task_id"]: {
+-                "task": {k: t[k] for k in ("task_id", "xyz", *DEFAULTS)}, "key": t["key"], "with": t["with"],
++                "task": {k: t[k] for k in ("task_id", "xyz", *DEFAULTS, "wavefunction")}, "key": t["key"], "with": t["with"],
+                 "hybrid": checked["hybrid"][t["task_id"]],
+             } for t in todo + ready
+         },
+diff --git a/src/adaqc/cli.py b/src/adaqc/cli.py
+--- a/src/adaqc/cli.py
++++ b/src/adaqc/cli.py
+@@ -94,6 +94,8 @@
+     s.add_argument("--max_cycle", type=int, help="maximum number of SCF cycles (default: 100)")
+     s.add_argument("--task_id", help="name of the result files")
+     r.add_argument("--output", default="adaqc_results", help="folder of the results (default: adaqc_results)")
++    r.add_argument("--wavefunction", choices=_launcher.WAVEFUNCTIONS, default="mwfn",
++                   help="SCF orbitals as Multiwfn text (default), binary, PySCF checkpoint, all formats or off")
+     r.add_argument("--engine", choices=list(_launcher.ENGINES), default="adaqc", help="adaqc (default), or stock for unmodified GPU4PySCF")
+     r.add_argument("--force_rerun", action="store_true", help="calculate converged tasks again")
+     r.add_argument("--force_input_gate", action="store_true", help="calculate structures that fail the input check")
+@@ -108,6 +110,7 @@
+             return check()
+         results = run_many(
+             choose_tasks(args), same_exchange=False, engine=args.engine, output=args.output, force=args.force_rerun,
++            wavefunction=args.wavefunction,
+             force_input_gate=args.force_input_gate, force_slow_host=args.force_slow_host, gate_override=args.gate_override,
+         )
+     except InputError as error:
+@@ -125,5 +128,7 @@
+         print(f"  {x.task_id}: {x.failure}")
+     if len(results) == 1 and not failed:
+         print(f"Energy: {results[0].energy:.8f} hartree")
++        for path in results[0].wavefunctions:
++            print(f"SCF orbitals: {path}")
+     print(f"Results: {results[0].log.parent.parent / 'results.csv'}")
+     return 1 if failed else 0
+diff --git a/src/adaqc/engine/checksums.json b/src/adaqc/engine/checksums.json
+--- a/src/adaqc/engine/checksums.json
++++ b/src/adaqc/engine/checksums.json
+@@ -1,18 +1,19 @@
+ {
+   "name": "AdaQC",
+   "solver_version": "1.0",
+-  "module_count": 18,
++  "module_count": 19,
+   "module_sha256": {
+     "src/baseline/__init__.py": "e9f54f0385856d5aa4482b43758a72d18f81901d586db23dc7953fc9c23a3e22",
+-    "src/baseline/run_traditional_task.py": "8aa59559a7bdf22515c0f912666c4f4a3d4fcb7426e848c1223ab98ad4baa080",
+-    "src/baseline/task_records.py": "1c400b578591a6fd37e370a98807d56d4058db5e3c2270e02569f335511f6901",
++    "src/baseline/run_traditional_task.py": "a621a180fb0a2b0af13adaf236a9b1d6d10dca619173d76a2b2a53d66c12bb72",
++    "src/baseline/task_records.py": "267d24458bc9f3f9977160c7427e2266d9315a874ca105bcf849ab252e904df8",
++    "src/baseline/wavefunction.py": "0856192869913ed7e7a381b66665aff8db0cce8af7ca79d7afff89cbe4323373",
+     "src/harness/__init__.py": "a081738067751ee420d983831d8075dc584ae36faf13e3525a56511b3e3b249e",
+     "src/harness/warmup_jit_cache.py": "e0779f2b54e59a14d2d72e39b8386e6795e8318c059738267ff4ab2566972906",
+     "src/solver/__init__.py": "27479d591597c091b32f3e6b2df83dd767849bbba205e97e46c83758a3478f54",
+     "src/solver/extreme_basis_guard.py": "669ff02b59540e36f888a332a2370c968f1f66b97a0aa160ccf7ddd47d80caab",
+     "src/solver/hardware_probe.py": "f15c96141df2f33f7e2305d0f3ae816b08bf17580d3520395bd2f3a7d31addbf",
+     "src/solver/input_physics_gate.py": "c9a125a6a2c83196a756171da4ead983450dde1ef8a60253d57cb759e5bdbf03",
+-    "src/solver/mixed_grad_engine.py": "42a48c49688d6b74ba41c76289b04f24806ee9b7cc45bf68bed9f45ffc88e5a1",
++    "src/solver/mixed_grad_engine.py": "fa00e7340283fee0a3cc1c1e618b2de9cda77e40cdbc7e80addf43fa20f6901a",
+     "src/solver/mp2_qzvp_accel.py": "7627e7c24b8331cd34fe4e8ff9c10aceb725ce80d17bb121bc947d98d44ab230",
+     "src/solver/progress_logger.py": "d5433b0fbf7cfbff88a317822789ee4a7b4e680210b421d3351e3f3aa91b464f",
+     "src/solver/reaction_consistency.py": "cdbc20230de5a8750d5498afc384bbd6471587bc2b64327cc850ea57e031b956",
+@@ -20,6 +21,6 @@
+     "src/solver/router.py": "182168d42f35e3bdc2427008a282772bc2068a102b59742494fa9a1e43338c8c",
+     "src/solver/scf_convergence_controller.py": "10b6ac5995e1c1a11860ea68d4446e32356b71e08f6a6fb45bd793a07e2e6975",
+     "src/solver/uks_rij_mixedk.py": "6a7e8fbf019c0b58211652943b65ca08876eefcc39f9a0d5f01272c026c8dfb7",
+-    "src/solver/unified_runner.py": "3e4c130c7eb169816c50fd97fc141127d7c2217e233c0a4aa11b316ca86e4e25"
++    "src/solver/unified_runner.py": "36e58605efd51ea4e8b6c733d4ca68062c41251877d2ea23524dd13446cd7c73"
+   }
+ }
+diff --git a/src/adaqc/engine/package_info.json b/src/adaqc/engine/package_info.json
+--- a/src/adaqc/engine/package_info.json
++++ b/src/adaqc/engine/package_info.json
+@@ -2,8 +2,8 @@
+   "package_type": "adaqc_algorithm_package",
+   "name": "AdaQC",
+   "solver_version": "1.0",
+-  "module_count": 18,
+-  "total_packaged_files": 125,
++  "module_count": 19,
++  "total_packaged_files": 126,
+   "joltqc_bundled": true,
+   "parallel_nvrtc_precompiler": true
+ }
+diff --git a/src/adaqc/engine/src/baseline/run_traditional_task.py b/src/adaqc/engine/src/baseline/run_traditional_task.py
+--- a/src/adaqc/engine/src/baseline/run_traditional_task.py
++++ b/src/adaqc/engine/src/baseline/run_traditional_task.py
+@@ -43,6 +43,7 @@
+     sys.path.insert(0, str(_SRC_DIR))
+
+ from baseline.task_records import (
++    save_wavefunction,
+     is_record_artifacts_complete,
+     parse_pyscf_log_text,
+     write_summary_csv,
+@@ -901,6 +902,9 @@
+         )
+         tmp_hess.replace(hess_dest)
+         record["hess_file"] = f"hessians/{tid}.hess.json"
++
++    if record["status"] == "CONVERGED":
++        save_wavefunction(mf, task, record, out_dir)
+
+     try:
+         if getattr(mol, "stdout", None) not in (sys.stdout, sys.stderr, None):
+diff --git a/src/adaqc/engine/src/baseline/task_records.py b/src/adaqc/engine/src/baseline/task_records.py
+--- a/src/adaqc/engine/src/baseline/task_records.py
++++ b/src/adaqc/engine/src/baseline/task_records.py
+@@ -115,6 +115,20 @@
+     return int(m.group(1)), int(m.group(2))
+
+
++def save_wavefunction(mf, task, record, out_dir):
++    """Save the last converged SCF reference outside the solver timing window."""
++    fmt = task.get("wavefunction", "off")
++    if fmt == "off" or record["status"] != "CONVERGED":
++        return
++
++    from baseline.wavefunction import output_paths, write_wavefunctions
++    folder = out_dir / "wavefunctions"
++    folder.mkdir(parents=True, exist_ok=True)
++    paths = output_paths(folder / task["task_id"], fmt)
++    write_wavefunctions(mf, paths, record["e_tot_eh"], record["e_scf_eh"])
++    record["wavefunction_files"] = [str(p.relative_to(out_dir)) for p in paths]
++
++
+ def is_record_artifacts_complete(rec: Dict[str, Any], task: Dict[str, Any], out_dir: Path) -> bool:
+     """Return True if a recorded converged task also has its persisted derivative tensors on disk."""
+     if rec.get("status") != "CONVERGED":
+diff --git a/src/adaqc/engine/src/baseline/wavefunction.py b/src/adaqc/engine/src/baseline/wavefunction.py
+new file mode 100644
+--- /dev/null
++++ b/src/adaqc/engine/src/baseline/wavefunction.py
+@@ -0,0 +1,169 @@
++"""Export molecular SCF orbitals to Multiwfn text, BMWFN001 or PySCF HDF5."""
++from pathlib import Path
++from struct import pack
++from tempfile import NamedTemporaryFile
++
++import numpy as np
++
++SUFFIXES = {"mwfn": ".mwfn", "bmwfn": ".bmwfn", "chk": ".pyscf.chk"}
++FORMATS = (*SUFFIXES, "all", "off")
++
++
++def output_paths(base, fmt):
++    if fmt == "off":
++        return []
++    # Append the extension. Task IDs can contain dots.
++    return [Path(str(base) + SUFFIXES[k]) for k in (SUFFIXES if fmt == "all" else (fmt,))]
++
++
++def _host(value):
++    if isinstance(value, (list, tuple)):
++        return np.stack([_host(x) for x in value])
++    return np.asarray(value.get() if hasattr(value, "get") else value)
++
++
++class _Multiwfn:
++    """Real spherical AOs, one record per contracted shell, all SCF orbitals."""
++
++    def __init__(self, mol, energy, coeff, ene, occ):
++        from pyscf import gto
++
++        if mol.cart:
++            raise ValueError("Cartesian basis requires --wavefunction chk")
++        self.energy, self.charge = energy, mol.charge
++        self.na, self.nb = mol.nelec
++        self.names = [mol.atom_pure_symbol(i) for i in range(mol.natm)]
++        self.numbers = [gto.charge(s) for s in self.names]
++        self.charges = mol.atom_charges()  # effective charge when an ECP is present
++        self.coords = mol.atom_coords() * 0.529177210903  # Multiwfn b2a, angstrom
++        self.nao, self.nind = coeff.shape[-2:]
++        self.kind = 1 if coeff.ndim == 3 else (2 if mol.spin else 0)
++        self.shells, self.centers, self.degrees = [], [], []
++        self.exps, self.weights, order = [], [], []
++        self.nprim = 0
++        for i in range(mol.nbas):
++            l = mol.bas_angular(i)
++            if l > 5:
++                raise ValueError("Multiwfn supports shells through h. Use --wavefunction chk.")
++            exps = mol.bas_exp(i)
++            for col in mol.bas_ctr_coeff(i).T:
++                self.shells.append(-l if l >= 2 else l)
++                self.centers.append(mol.bas_atom(i) + 1)
++                self.degrees.append(len(exps))
++                self.exps.extend(exps)
++                self.weights.extend(col)
++                # Multiwfn expands spherical shells to Cartesian primitives on input.
++                self.nprim += len(exps) * ((l+1)*(l+2)//2)
++                start = len(order)
++                if l < 2:
++                    order.extend(range(start, start+2*l+1))
++                else:
++                    # PySCF -l,...,+l to Multiwfn 0,+1,-1,...,+l,-l.
++                    order.append(start+l)
++                    for m in range(1, l+1):
++                        order.extend((start+l+m, start+l-m))
++        if len(order) != self.nao:
++            raise ValueError("AO count does not match the molecular basis")
++        self.types = np.repeat([1, 2] if self.kind == 1 else [0], self.nind)
++        self.ene, self.occ = ene.ravel(), occ.ravel()
++        # One contiguous AO vector per MO, all alpha orbitals before beta.
++        self.mo = coeff.reshape(-1, self.nao, self.nind).transpose(0, 2, 1).reshape(-1, self.nao)
++        self.order = np.asarray(order)
++
++    def binary(self, out):
++        def block(name, size):
++            out.write(pack("<16sq", name.ljust(16), size))
++
++        def array(values, dtype="<f8"):
++            out.write(np.ascontiguousarray(values, dtype=dtype))
++
++        out.write(pack("<8s4i", b"BMWFN001", 0x01020304, 1, 0, 0))
++        block(b"SYSTEM", 128)
++        out.write(pack("<80sii5d", b"AdaQC SCF orbitals".ljust(80), self.kind, 0,
++                       self.charge, self.na, self.nb, self.energy, 0.))
++        n = len(self.names)
++        block(b"ATOMS", 8+40*n)
++        out.write(pack("<ii", n, 0))
++        out.write(b"".join(s.encode("ascii").ljust(4) for s in self.names))
++        array(self.numbers, "<i4")
++        array(self.charges)
++        array(self.coords)
++        ns, np_ = len(self.shells), len(self.exps)
++        block(b"BASIS", 24+12*ns+16*np_)
++        out.write(pack("<6i", self.nao, self.nind, self.nprim, ns, np_, 0))
++        for values in (self.shells, self.centers, self.degrees):
++            array(values, "<i4")
++        array(self.exps)
++        array(self.weights)
++        nmo = len(self.types)
++        block(b"ORBITALS", 8+nmo*(24+8*self.nao))
++        out.write(pack("<ii", nmo, 0))
++        array(self.types, "<i4")
++        out.write(b"?   "*nmo)
++        array(self.ene)
++        array(self.occ)
++        for start in range(0, nmo, 128):
++            array(np.take(self.mo[start:start+128], self.order, axis=1))
++        block(b"END", 0)
++
++    def text(self, out):
++        def section(label, values, spec=".16E", count=5):
++            out.write("$" + label + "\n")
++            for i in range(0, len(values), count):
++                out.write(" ".join(format(x, spec) for x in values[i:i+count]) + "\n")
++
++        out.write(f"# AdaQC SCF orbitals\nWfntype= {self.kind}\nCharge= {self.charge}\n"
++                  f"Naelec= {self.na}\nNbelec= {self.nb}\nE_tot= {self.energy:.16E}\nVT_ratio= 0.0\n"
++                  f"\nNcenter= {len(self.names)}\n$Centers\n")
++        for i, name in enumerate(self.names):
++            coords = " ".join(f"{x:.16E}" for x in self.coords[i])
++            out.write(f"{i+1} {name} {self.numbers[i]} {self.charges[i]:.8f} {coords}\n")
++        out.write(f"\nNbasis= {self.nao}\nNindbasis= {self.nind}\nNprims= {self.nprim}\n"
++                  f"Nshell= {len(self.shells)}\nNprimshell= {len(self.exps)}\n")
++        section("Shell types", self.shells, "d", 20)
++        section("Shell centers", self.centers, "d", 10)
++        section("Shell contraction degrees", self.degrees, "d", 20)
++        section("Primitive exponents", self.exps)
++        section("Contraction coefficients", self.weights)
++        # Multiwfn searches for the literal first Index record with Fortran I10.
++        for i, kind in enumerate(self.types):
++            out.write(f"\nIndex={i+1:10d}\nType= {kind}\nEnergy= {self.ene[i]:.16E}\n"
++                      f"Occ= {self.occ[i]:.16E}\nSym= ?\n")
++            section("Coeff", self.mo[i, self.order])
++
++
++def write_wavefunctions(mf, paths, energy, scf_energy):
++    """Transfer orbitals once, stage all formats, then atomically replace each file."""
++    if not paths:
++        return
++    coeff, ene, occ = map(_host, (mf.mo_coeff, mf.mo_energy, mf.mo_occ))
++    if (coeff.ndim not in (2, 3) or coeff.shape[-2] != mf.mol.nao or
++            (coeff.ndim == 3 and coeff.shape[0] != 2) or
++            ene.shape != occ.shape or occ.shape != coeff.shape[:-2] + coeff.shape[-1:] or
++            not all(np.isrealobj(x) and np.isfinite(x).all() for x in (coeff, ene, occ, energy, scf_energy))):
++        raise ValueError("Invalid SCF orbitals or energy for export")
++    staged, data = [], None
++    try:
++        for dest in paths:
++            with NamedTemporaryFile(dir=dest.parent, prefix=".adaqc-", delete=False) as f:
++                tmp = Path(f.name)
++                staged.append((tmp, dest))
++            if dest.suffix == ".chk":
++                from pyscf.scf import chkfile
++                chkfile.dump_scf(mf.mol, str(tmp), scf_energy, ene, coeff, occ)
++            else:
++                if data is None:
++                    data = _Multiwfn(mf.mol, energy, coeff, ene, occ)
++                if dest.suffix == ".bmwfn":
++                    with tmp.open("wb") as out:
++                        data.binary(out)
++                elif dest.suffix == ".mwfn":
++                    with tmp.open("w", encoding="ascii") as out:
++                        data.text(out)
++                else:
++                    raise ValueError(f"Unsupported wavefunction format {dest.suffix}")
++        for tmp, dest in staged:
++            tmp.replace(dest)
++    finally:
++        for tmp, _ in staged:
++            tmp.unlink(missing_ok=True)
+diff --git a/src/adaqc/engine/src/solver/mixed_grad_engine.py b/src/adaqc/engine/src/solver/mixed_grad_engine.py
+--- a/src/adaqc/engine/src/solver/mixed_grad_engine.py
++++ b/src/adaqc/engine/src/solver/mixed_grad_engine.py
+@@ -1370,6 +1370,7 @@
+     force_route: Optional[str] = None,
+     use_gpu: bool = True,
+     allow_oom_fallback: bool = True,
++    on_converged=None,
+ ) -> MixedGradSolveResult:
+     """End-to-end adaptive SCF + variational analytic nuclear gradient execution.
+
+@@ -1803,6 +1804,7 @@
+                 force_route="DIRECT_SCF_GRAD",
+                 use_gpu=use_gpu,
+                 allow_oom_fallback=False,
++                on_converged=on_converged,
+             )
+             fb_res.used_convergence_guard = True
+             fb_res.guard_strategy = _merge_guard(fb_res.guard_strategy, fb_tag)
+@@ -1820,6 +1822,7 @@
+             force_route=fb_route,
+             use_gpu=use_gpu,
+             allow_oom_fallback=(fb_route == "RIJ_MIXEDK_GRAD"),
++            on_converged=on_converged,
+         )
+         fb_res.oom_fallback_triggered = True
+         fb_res.initial_grad_route = initial_grad_route
+@@ -1845,6 +1848,8 @@
+     gc.collect()
+
+     final_guard = _merge_guard(guard_strategy, j_guard_tag)
++    if on_converged is not None:
++        on_converged(mf)
+     return MixedGradSolveResult(
+         converged=True,
+         grad_route=plan.grad_route,
+diff --git a/src/adaqc/engine/src/solver/unified_runner.py b/src/adaqc/engine/src/solver/unified_runner.py
+--- a/src/adaqc/engine/src/solver/unified_runner.py
++++ b/src/adaqc/engine/src/solver/unified_runner.py
+@@ -70,6 +70,7 @@
+             importlib.reload(_mge_loaded)
+
+ from baseline.task_records import (
++    save_wavefunction,
+     _major_minor,
+     is_record_artifacts_complete,
+     parse_pyscf_log_text,
+@@ -1333,6 +1334,14 @@
+         "avg_power_total_wall_w": None,
+     }
+
++    # Gradient routes own their mean-field object. Keep only their successful
++    # solution until the same post-compute writer used by all other routes runs.
++    mf = None
++
++    def keep_solution(solution):
++        nonlocal mf
++        mf = solution
++
+     # --- Active GPU Compute & Power Integration Window ---
+     pm = PowerMonitor(device_index=dev_id, interval_s=0.10)
+     with _NvrtcCompileTimer(
+@@ -1358,6 +1367,7 @@
+                     force_route=route_mode,
+                     use_gpu=has_gpu,
+                     allow_oom_fallback=True,
++                    on_converged=keep_solution if task.get("wavefunction", "off") != "off" else None,
+                 )
+                 # Cooperative-nesting _NvrtcCompileTimer guarantees grad_res already deducted its exact
+                 # per-stage JIT; reconcile any residual gap as a belt-and-suspenders guard against leakage.
+@@ -2120,6 +2130,8 @@
+         tmp_hess.replace(hess_dest)
+         record["hess_file"] = f"hessians/{tid}.hess.json"
+
++    save_wavefunction(mf, task, record, out_dir)
++
+     try:
+         if getattr(mol, "stdout", None) not in (sys.stdout, sys.stderr, None):
+             mol.stdout.flush()
