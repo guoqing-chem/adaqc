@@ -152,6 +152,4 @@ When you use AdaQC, please also give sincere respect to the contributors of [PyS
 
 ## License
 
-AdaQC is free for academic and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Companies need a paid license for commercial use. To get one, contact the author, Guoqing Zhang, at [z.guoqing@outlook.com](mailto:z.guoqing@outlook.com).
-
-Parts by others keep their own licenses, which are listed in [NOTICE](NOTICE). AdaQC includes a modified copy of [JoltQC](https://github.com/ByteDance-Seed/joltqc), which is distributed under the Apache License 2.0. The coordinates of ubiquitin are from Williams-Young et al., *Front. Chem.* 2020, 8, 581058 (CC BY 4.0).
+AdaQC is source-available and free for academic and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](https://github.com/guoqing-chem/adaqc/blob/main/LICENSE). Any commercial use requires a separate paid license. To obtain one, contact Guoqing Zhang at z.guoqing@outlook.com. 
