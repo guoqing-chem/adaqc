@@ -146,7 +146,7 @@ To run other tasks, set `run` to `true` in `tasks/task.json`. Our own results ar
 
 ## Citation
 
-The article is in preparation. The reference will be added here when it is available.
+Please cite AdaQC as: *AdaQC*, version 1.0; 2026. https://github.com/guoqing-chem/adaqc, and/or Guoqing, Zhang. Adaptively Breaking the FP64 and Memory Walls for Quantum Chemistry on GPUs. *ChemRxiv* **2026**. https://doi.org/10.26434/chemrxiv.15014946/v1
 
 ## License
 
