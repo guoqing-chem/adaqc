@@ -1,0 +1,23 @@
+diff --git a/src/adaqc/engine/src/harness/task_pack_runner.py b/src/adaqc/engine/src/harness/task_pack_runner.py
+index 0e52241..c685b16 100644
+--- a/src/adaqc/engine/src/harness/task_pack_runner.py
++++ b/src/adaqc/engine/src/harness/task_pack_runner.py
+@@ -480,6 +480,7 @@ def _autocomplete_task_metadata(task: Dict[str, Any], project_root: Path) -> Dic
+     )
+     if need_mol_parse:
+         from pyscf import gto
++        from baseline.run_traditional_task import _resolve_ecp_arg
+
+         elems, coords = _parse_xyz_elements_and_coords(xyz_abs)
+         basis_str = str(out["basis"])
+@@ -491,7 +492,9 @@ def _autocomplete_task_metadata(task: Dict[str, Any], project_root: Path) -> Dic
+         mol = gto.M(
+             atom=str(xyz_abs),
+             basis=basis_str,
+-            ecp=ecp_val or {},
++            # The internal "def2-ecp" flag must resolve to the same element-specific
++            # basis names used by both solvers before calling PySCF.
++            ecp=_resolve_ecp_arg(ecp_val, basis_str, xyz_abs) or {},
+             charge=out["charge"],
+             spin=out["spin"],
+             verbose=0,
