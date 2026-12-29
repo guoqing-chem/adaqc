@@ -1,0 +1,20 @@
+The PySCF output of this calculation was not saved, because the calculation ended early.
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = scale_polyala_24_radcat_df_dft_b3lyp_def2_tzvp
+xyz = scale_polyala_24.xyz
+method = df-dft
+xc = b3lyp
+basis = def2-tzvp
+charge = 1
+spin = 1
+solvent = none
+grad = false
+hessian = false
+atoms = 243
+basis_functions = 4483
+status = out_of_memory
+failure = process killed by the operating system, out of host memory
+exchange = density-fitted
+time_s = 269.251

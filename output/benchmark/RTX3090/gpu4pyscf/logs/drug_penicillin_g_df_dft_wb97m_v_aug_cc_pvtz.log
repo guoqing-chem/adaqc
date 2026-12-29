@@ -1,0 +1,147 @@
+System: uname_result(system='Linux', release='6.8.0-151-generic', version='#151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026', machine='x86_64')  Threads 96
+Python 3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]
+numpy 2.1.0  scipy 1.18.0  h5py 3.16.0
+Date: Wed Dec  9 06:43:25 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.12/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.2.0
+    CUDA Path /usr/local/cuda-13.4/targets/x86_64-linux
+    CUDA Build Version 13020
+    CUDA Driver Version 13040
+    CUDA Runtime Version 13020
+CUDA toolkit
+    cuSolver (12, 3, 2)
+    cuBLAS 130700
+    cuTENSOR None
+Device info
+    Device name b'NVIDIA GeForce RTX 3090'
+    Device global memory 23.56 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.12/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 41
+[INPUT] num. electrons = 176
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 C      3.749474248900   1.313030581800   1.507480747400 AA    7.085479441530   2.481268192780   2.848725750641 Bohr   0.0
+[INPUT]  2 C      3.727144999300   0.709006229100   0.092722411500 AA    7.043283275219   1.339827593610   0.175219963344 Bohr   0.0
+[INPUT]  3 C      3.185959537900  -0.738576155000   0.119897695500 AA    6.020590970577  -1.395706655084   0.226573807461 Bohr   0.0
+[INPUT]  4 N      1.745975775600  -0.679174608500  -0.093111238100 AA    3.299416036009  -1.283454000824  -0.175954739128 Bohr   0.0
+[INPUT]  5 C      1.239232224600   0.404042807800  -0.952030133400 AA    2.341809509229   0.763530249342  -1.799076214459 Bohr   0.0
+[INPUT]  6 S      2.535066348000   1.707108596400  -0.917961005500 AA    4.790581105321   3.225967712087  -1.734694893425 Bohr   0.0
+[INPUT]  7 C      0.083500795000   0.603177018100   0.066987666500 AA    0.157793633733   1.139839368841   0.126588343409 Bohr   0.0
+[INPUT]  8 C      0.883940381500  -0.408365923400   0.928820262200 AA    1.670405231479  -0.771699753831   1.755215914505 Bohr   0.0
+[INPUT]  9 O      0.867284737200  -0.801038703200   2.071790830800 AA    1.638930625323  -1.513743764225   3.915117257597 Bohr   0.0
+[INPUT] 10 N     -1.265468546400   0.125557165200  -0.348335561900 AA   -2.391388971947   0.237268655205  -0.658258811437 Bohr   0.0
+[INPUT] 11 C     -1.932039766200   0.691484657900  -1.411091235600 AA   -3.651026019887   1.306716622770  -2.666575972058 Bohr   0.0
+[INPUT] 12 O     -1.410263075500   1.545769360900  -2.124146149800 AA   -2.665010976282   2.921080743845  -4.014054471671 Bohr   0.0
+[INPUT] 13 C     -3.315325271000   0.133728062400  -1.702742537200 AA   -6.265056776039   0.252709413105  -3.217717055955 Bohr   0.0
+[INPUT] 14 C     -4.164737389100  -0.106990584600  -0.477141349600 AA   -7.870213046135  -0.202182902801  -0.901666473449 Bohr   0.0
+[INPUT] 15 C     -4.498020934300  -1.410823190800  -0.084475407100 AA   -8.500027668387  -2.666069440797  -0.159635383680 Bohr   0.0
+[INPUT] 16 C     -5.262592135200  -1.628007734300   1.062548627100 AA   -9.944857840818  -3.076488746501   2.007925899252 Bohr   0.0
+[INPUT] 17 C     -5.702048185500  -0.547101130800   1.824535372700 AA  -10.775309419668  -1.033871299652   3.447872158984 Bohr   0.0
+[INPUT] 18 C     -5.380767523700   0.752998930400   1.439556175200 AA  -10.168176959747   1.422961750546   2.720366912054 Bohr   0.0
+[INPUT] 19 C     -4.616624542000   0.973900591800   0.293372997300 AA   -8.724156004326   1.840405391054   0.554394617240 Bohr   0.0
+[INPUT] 20 C      3.773775402300  -1.644419801200  -0.959444721900 AA    7.131401965967  -3.107503058080  -1.813087756050 Bohr   0.0
+[INPUT] 21 O      3.358974136800  -1.818111319800  -2.094390641300 AA    6.347541178049  -3.435732458394  -3.957824709909 Bohr   0.0
+[INPUT] 22 O      4.893115932300  -2.279659993700  -0.548574439900 AA    9.246649007793  -4.307933045221  -1.036655450348 Bohr   0.0
+[INPUT] 23 C      5.123207127100   0.863131506600  -0.523331957800 AA    9.681458349639   1.631082156957  -0.988954072474 Bohr   0.0
+[INPUT] 24 H      4.428164424900   0.745347726400   2.154996193100 AA    8.368017997603   1.408503070463   4.072352604439 Bohr   0.0
+[INPUT] 25 H      4.104477581100   2.350669148100   1.499104048800 AA    7.756338512696   4.442120899374   2.832896084459 Bohr   0.0
+[INPUT] 26 H      2.764806316600   1.306590198800   1.985594504900 AA    5.224726725842   2.469097632773   3.752229808702 Bohr   0.0
+[INPUT] 27 H      3.366744959100  -1.218544651900   1.090103304200 AA    6.362225903959  -2.302715662644   2.059996692421 Bohr   0.0
+[INPUT] 28 H      0.963596602400   0.051600673900  -1.950050374200 AA    1.820933673097   0.097511141514  -3.685061136344 Bohr   0.0
+[INPUT] 29 H      0.017731479900   1.594683092400   0.529192655900 AA    0.033507640794   3.013514300110   1.000029186782 Bohr   0.0
+[INPUT] 30 H     -1.781708561800  -0.495176511400   0.268629521400 AA   -3.366941215595  -0.935747989864   0.507636224419 Bohr   0.0
+[INPUT] 31 H     -3.184622128900  -0.792989929100  -2.273991764000 AA   -6.018063633850  -1.498533785537  -4.297221643477 Bohr   0.0
+[INPUT] 32 H     -3.842482203200   0.839406477600  -2.356467893300 AA   -7.261239002563   1.586248349850  -4.453078939668 Bohr   0.0
+[INPUT] 33 H     -4.167911736200  -2.267938548700  -0.667916552200 AA   -7.876211692778  -4.285782724387  -1.262179357722 Bohr   0.0
+[INPUT] 34 H     -5.518803165400  -2.641426677300   1.361666684600 AA  -10.429026517989  -4.991572998217   2.573177106839 Bohr   0.0
+[INPUT] 35 H     -6.298760746200  -0.717669488100   2.717047117900 AA  -11.902932734479  -1.356198780466   5.134474920370 Bohr   0.0
+[INPUT] 36 H     -5.727268063100   1.596091940600   2.032136676800 AA  -10.822968081227   3.016176637360   3.840181766836 Bohr   0.0
+[INPUT] 37 H     -4.375479346000   1.995945692800   0.005904441600 AA   -8.268457627631   3.771790718897   0.011157777542 Bohr   0.0
+[INPUT] 38 H      5.153089684600  -2.825439877800  -1.321973196800 AA    9.737928199215  -5.339307550467  -2.498167285968 Bohr   0.0
+[INPUT] 39 H      5.463471136800   1.905515352200  -0.493960441900 AA   10.324464138018   3.600902141812  -0.933449951560 Bohr   0.0
+[INPUT] 40 H      5.859450036800   0.271337956000   0.032573718800 AA   11.072755810125   0.512754424039   0.061555407391 Bohr   0.0
+[INPUT] 41 H      5.156739451000   0.541331062300  -1.570263406300 AA    9.744825258130   1.022967450467  -2.967367781334 Bohr   0.0
+
+nuclear repulsion = 2080.6751200444
+number of shells = 461
+number of NR pGTOs = 1801
+number of NR cGTOs = 1476
+basis = aug-cc-pvtz
+ecp = {}
+CPU time:         5.35
+
+
+******** <class 'gpu4pyscf.df.df_jk.DFRKS'> ********
+method = DFRKS
+initial guess = minao
+damping factor = None
+level_shift factor = None
+DIIS = <class 'gpu4pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 100
+direct_scf = False
+chkfile to save SCF result = /tmp/tmpy9urw6ht
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70164cb29f80>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70164cb2a020>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x70164cb29f80>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x70164cb2a020>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 505600
+tot grids = 164864
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = drug_penicillin_g_df_dft_wb97m_v_aug_cc_pvtz
+xyz = drug_penicillin_g.xyz
+method = df-dft
+xc = wb97m-v
+basis = aug-cc-pvtz
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 41
+basis_functions = 1476
+status = error
+failure = assertion failed in the integral code
+exchange = density-fitted
+time_s = 13.174646
+kernels_compiled = 0
+average_power_w = 182.87
+peak_power_w = 199.65
+gpu_energy_j = 2409.835

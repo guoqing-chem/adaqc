@@ -1,0 +1,159 @@
+System: uname_result(system='Linux', release='6.8.0-138-generic', version='#138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC ', machine='x86_64')  Threads 30
+Python 3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]
+numpy 2.1.0  scipy 1.18.0  h5py 3.16.0
+Date: Tue Dec 15 02:00:08 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.12/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.0.1
+    CUDA Path /usr/local/cuda/targets/x86_64-linux
+    CUDA Build Version 13000
+    CUDA Driver Version 13040
+    CUDA Runtime Version 13000
+CUDA toolkit
+    cuSolver (12, 3, 2)
+    cuBLAS 130700
+    cuTENSOR None
+Device info
+    Device name b'NVIDIA A100-SXM4-80GB'
+    Device global memory 79.44 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.12/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 14
+[INPUT] num. electrons = 49
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 1
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 C      2.388002689400  -0.232887957500  -0.054873087000 AA    4.512671067691  -0.440094457384  -0.103695106039 Bohr   0.0
+[INPUT]  2 C      0.898904582100  -0.128320902500  -0.027341105800 AA    1.698683472286  -0.242491361782  -0.051667201905 Bohr   0.0
+[INPUT]  3 C      0.116407784300  -1.276327760200  -0.210682484200 AA    0.219978831094  -2.411909911958  -0.398132194381 Bohr   0.0
+[INPUT]  4 C     -1.279266174000  -1.184694095200  -0.185925630700 AA   -2.417462709280  -2.238747381317  -0.351348521560 Bohr   0.0
+[INPUT]  5 C     -1.896531230600   0.052751954600   0.021839673700 AA   -3.583924612518   0.099686746729   0.041271001943 Bohr   0.0
+[INPUT]  6 C     -1.118887478700   1.200353428400   0.205149172900 AA   -2.114390898948   2.268339232359   0.387675751462 Bohr   0.0
+[INPUT]  7 C      0.276870026500   1.111912369700   0.180917145800 AA    0.523208522186   2.101209853249   0.341883856800 Bohr   0.0
+[INPUT]  8 H      2.800349842100   0.388960940300  -0.877071500100 AA    5.291894254538   0.735029650320  -1.657424926850 Bohr   0.0
+[INPUT]  9 H      2.812808228000   0.093863755800   0.917500445800 AA    5.315437191843   0.177376791485   1.733824561728 Bohr   0.0
+[INPUT] 10 H      0.585732931400  -2.239034079300  -0.372244187500 AA    1.106874822485  -4.231161193445  -0.703439565836 Bohr   0.0
+[INPUT] 11 H     -1.882047336200  -2.072408755100  -0.327714492700 AA   -3.556554018885  -3.916284965290  -0.619290638254 Bohr   0.0
+[INPUT] 12 H     -2.976469633700   0.122281165300   0.040768317900 AA   -5.624712425777   0.231077912610   0.077040955390 Bohr   0.0
+[INPUT] 13 H     -1.597435676400   2.157760127800   0.365902979300 AA   -3.018715930005   4.077575684049   0.691456419039 Bohr   0.0
+[INPUT] 14 H      0.871561445700   2.005789807900   0.323774752700 AA    1.647012433103   3.790393400375   0.611845608652 Bohr   0.0
+
+nuclear repulsion = 259.043256477888
+number of shells = 154
+number of NR pGTOs = 581
+number of NR cGTOs = 483
+basis = aug-cc-pvtz
+ecp = {}
+CPU time:         6.86
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = b3lyp
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x78d1b93914e0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x78d1b9391580>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 167680
+init E= -271.849324745258
+
+WARN: 2 small eigenvectors of overlap matrix removed because of linear dependency between AOs.
+The support for low-rank overlap matrix is not fully tested. Please report any bug you encountered to the developers.
+
+alpha HOMO = -0.224267521907  LUMO = -0.0983453561875
+beta HOMO = -0.285035130963  LUMO = -0.217558287371
+  HOMO = -0.224267521907209  LUMO = -0.217558287371039  gap/eV = 0.18257
+cycle= 1 E= -270.933966009143  delta_E= 0.915  |g|= 0.283  |ddm|= 3.34
+alpha HOMO = -0.191627602533  LUMO = -0.00465412720668
+beta HOMO = -0.19066698322  LUMO = -0.0790024160817
+  HOMO = -0.190666983220187  LUMO = -0.0790024160816959  gap/eV = 3.03855
+cycle= 2 E= -270.921096218678  delta_E= 0.0129  |g|= 0.328  |ddm|= 1.08
+alpha HOMO = -0.249653487937  LUMO = -0.0256487900888
+beta HOMO = -0.252598273949  LUMO = -0.0946784982567
+  HOMO = -0.249653487936967  LUMO = -0.0946784982566943  gap/eV = 4.21708
+cycle= 3 E= -270.979066097398  delta_E= -0.058  |g|= 0.0392  |ddm|= 0.397
+alpha HOMO = -0.252281120437  LUMO = -0.0245513030447
+beta HOMO = -0.251496297187  LUMO = -0.102175858158
+  HOMO = -0.251496297187425  LUMO = -0.102175858158454  gap/eV = 4.06322
+cycle= 4 E= -270.97944766072  delta_E= -0.000382  |g|= 0.0287  |ddm|= 0.0807
+alpha HOMO = -0.250680897049  LUMO = -0.0232504215387
+beta HOMO = -0.249971809778  LUMO = -0.0951454724222
+  HOMO = -0.249971809777623  LUMO = -0.0951454724222286  gap/eV = 4.21304
+cycle= 5 E= -270.979862366941  delta_E= -0.000415  |g|= 0.0106  |ddm|= 0.0327
+alpha HOMO = -0.250819416213  LUMO = -0.023240583585
+beta HOMO = -0.250173034351  LUMO = -0.0947088716292
+  HOMO = -0.250173034351003  LUMO = -0.0947088716291776  gap/eV = 4.23040
+cycle= 6 E= -270.979923081463  delta_E= -6.07e-05  |g|= 0.00275  |ddm|= 0.0104
+alpha HOMO = -0.250679089222  LUMO = -0.0231044496047
+beta HOMO = -0.250076305452  LUMO = -0.0948763718683
+  HOMO = -0.250076305451648  LUMO = -0.0948763718682662  gap/eV = 4.22321
+cycle= 7 E= -270.979927536852  delta_E= -4.46e-06  |g|= 0.000825  |ddm|= 0.00635
+alpha HOMO = -0.250643908217  LUMO = -0.0231216460904
+beta HOMO = -0.250071067879  LUMO = -0.0946052174689
+  HOMO = -0.250071067879214  LUMO = -0.0946052174689318  gap/eV = 4.23044
+cycle= 8 E= -270.979928170081  delta_E= -6.33e-07  |g|= 0.000333  |ddm|= 0.00248
+alpha HOMO = -0.250662699859  LUMO = -0.0231185344266
+beta HOMO = -0.250095492221  LUMO = -0.0946160104893
+  HOMO = -0.25009549222132  LUMO = -0.0946160104893105  gap/eV = 4.23081
+cycle= 9 E= -270.979928243644  delta_E= -7.36e-08  |g|= 0.000198  |ddm|= 0.000621
+alpha HOMO = -0.25065052147  LUMO = -0.0231162774611
+beta HOMO = -0.250086733978  LUMO = -0.094630805286
+  HOMO = -0.250086733977678  LUMO = -0.0946308052860434  gap/eV = 4.23017
+cycle= 10 E= -270.97992828115  delta_E= -3.75e-08  |g|= 6.98e-05  |ddm|= 0.000386
+alpha HOMO = -0.250649571049  LUMO = -0.0231161488982
+beta HOMO = -0.250085822269  LUMO = -0.0946213742048
+  HOMO = -0.2500858222686  LUMO = -0.0946213742048239  gap/eV = 4.23040
+cycle= 11 E= -270.979928287606  delta_E= -6.46e-09  |g|= 6.5e-05  |ddm|= 0.000152
+alpha HOMO = -0.250654273491  LUMO = -0.0231191162691
+beta HOMO = -0.250090137444  LUMO = -0.09462544105
+  HOMO = -0.25009013744385  LUMO = -0.0946254410500015  gap/eV = 4.23041
+cycle= 12 E= -270.979928293451  delta_E= -5.85e-09  |g|= 2.63e-05  |ddm|= 0.000121
+alpha HOMO = -0.250651304421  LUMO = -0.0231164013226
+beta HOMO = -0.250086476841  LUMO = -0.0946268842994
+  HOMO = -0.250086476841044  LUMO = -0.0946268842993738  gap/eV = 4.23027
+cycle= 13 E= -270.979928295769  delta_E= -2.32e-09  |g|= 1.41e-05  |ddm|= 0.000104
+alpha HOMO = -0.250654170068  LUMO = -0.0231181384047
+beta HOMO = -0.250088671429  LUMO = -0.0946265565402
+  HOMO = -0.250088671428876  LUMO = -0.0946265565401978  gap/eV = 4.23034
+cycle= 14 E= -270.979928296229  delta_E= -4.6e-10  |g|= 8.43e-06  |ddm|= 5.11e-05
+converged SCF energy = -270.979928296229  <S^2> = 0.7528495  2S+1 = 2.0028475
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = rad_benzyl_df_dft_b3lyp_aug_cc_pvtz
+xyz = rad_benzyl.xyz
+method = df-dft
+xc = b3lyp
+basis = aug-cc-pvtz
+charge = 0
+spin = 1
+solvent = none
+grad = false
+hessian = false
+atoms = 14
+basis_functions = 483
+status = converged
+exchange = density-fitted
+scf_cycles = 14
+energy_hartree = -270.9799282962288
+time_s = 2.276836
+scf_time_s = 2.276836
+compile_time_s = 0.089919
+kernels_compiled = 1
+gpu_memory_gb = 1.1777
+average_power_w = 158.64
+peak_power_w = 268.84
+gpu_energy_j = 366.787

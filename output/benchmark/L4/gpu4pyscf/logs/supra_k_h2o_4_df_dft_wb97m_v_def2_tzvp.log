@@ -1,0 +1,143 @@
+System: uname_result(system='Linux', release='6.6.159+', version='#1 SMP Thu Oct 22 03:07:54 UTC 2026', machine='x86_64')  Threads 12
+Python 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]
+numpy 2.4.6  scipy 1.16.3  h5py 3.14.0
+Date: Fri Dec  4 01:03:29 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.13/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.0.1
+    CUDA Path None
+    CUDA Build Version 13000
+    CUDA Driver Version 13000
+    CUDA Runtime Version 13000
+CUDA toolkit
+    cuSolver (12, 0, 4)
+    cuBLAS 130101
+    cuTENSOR None
+Device info
+    Device name b'NVIDIA L4'
+    Device global memory 22.03 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.13/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 13
+[INPUT] num. electrons = 58
+[INPUT] charge = 1
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 K      0.000000000000   0.000000000000   0.000000000000 AA    0.000000000000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT]  2 O      0.000000000000   2.600000000000   0.000000000000 AA    0.000000000000   4.913287923869   0.000000000000 Bohr   0.0
+[INPUT]  3 H      0.759061990800   3.187728588800   0.000000000000 AA    1.434419274179   6.023933992278   0.000000000000 Bohr   0.0
+[INPUT]  4 H     -0.759061990800   3.187728588800   0.000000000000 AA   -1.434419274179   6.023933992278   0.000000000000 Bohr   0.0
+[INPUT]  5 O     -1.807514917600   0.866666666700   1.655831728000 AA   -3.415708160330   1.637762641353   3.129068474285 Bohr   0.0
+[INPUT]  6 H     -1.887922455000   1.747026956700   2.030131591400 AA   -3.567656384367   3.301402480395   3.836392704573 Bohr   0.0
+[INPUT]  7 H     -2.544282912400   0.378125435900   2.030131591400 AA   -4.807997887847   0.714553514583   3.836392704573 Bohr   0.0
+[INPUT]  8 O      0.214306985700  -0.866666666700  -2.441917567200 AA    0.404981509554  -1.637762641353  -4.614555420772 Bohr   0.0
+[INPUT]  9 H     -0.474116978200  -1.244786904900  -2.993911707800 AA   -0.895951239804  -2.352306333706  -5.657673168871 Bohr   0.0
+[INPUT] 10 H      0.999618905200  -0.880365487700  -2.993911707800 AA    1.889005959766  -1.663649661272  -5.657673168871 Bohr   0.0
+[INPUT] 11 O      0.000000000000  -2.600000000000   0.000000000000 AA    0.000000000000  -4.913287923869   0.000000000000 Bohr   0.0
+[INPUT] 12 H     -0.759061990800  -3.187728588800   0.000000000000 AA   -1.434419274179  -6.023933992278   0.000000000000 Bohr   0.0
+[INPUT] 13 H      0.759061990800  -3.187728588800   0.000000000000 AA    1.434419274179  -6.023933992278   0.000000000000 Bohr   0.0
+
+nuclear repulsion = 262.545379043869
+number of shells = 89
+number of NR pGTOs = 313
+number of NR cGTOs = 205
+basis = def2-tzvp
+ecp = {}
+CPU time:         4.62
+
+
+******** <class 'gpu4pyscf.df.df_jk.DFRKS'> ********
+method = DFRKS
+initial guess = minao
+damping factor = None
+level_shift factor = None
+DIIS = <class 'gpu4pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 100
+direct_scf = False
+chkfile to save SCF result = /tmp/tmp0phz7u59
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x798425bf16c0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x798425bf1800>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x798425bf16c0>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x798425bf1800>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 154880
+tot grids = 47872
+Create RSH-DF object <gpu4pyscf.df.df.DF object at 0x798423feafd0> for omega=0.3
+init E= -905.292054488582
+  HOMO = -0.469512628657474  LUMO = -0.0769643868441825  gap/eV = 10.68178
+cycle= 1 E= -905.3090999405  delta_E= -0.017  |g|= 1.13  |ddm|= 2.04
+  HOMO = -0.424510969842378  LUMO = -0.1004906667611  gap/eV = 8.81704
+cycle= 2 E= -905.325870023032  delta_E= -0.0168  |g|= 1.16  |ddm|= 1.03
+  HOMO = -0.563772658581138  LUMO = -0.113506262968546  gap/eV = 12.25237
+cycle= 3 E= -905.539576215282  delta_E= -0.214  |g|= 0.0602  |ddm|= 0.501
+  HOMO = -0.559394675682398  LUMO = -0.113716015119879  gap/eV = 12.12753
+cycle= 4 E= -905.54021746116  delta_E= -0.000641  |g|= 0.0105  |ddm|= 0.0316
+  HOMO = -0.559502426078142  LUMO = -0.113506819720009  gap/eV = 12.13616
+cycle= 5 E= -905.54025342847  delta_E= -3.6e-05  |g|= 0.00204  |ddm|= 0.012
+  HOMO = -0.559870628131397  LUMO = -0.113538441853649  gap/eV = 12.14532
+cycle= 6 E= -905.540254289897  delta_E= -8.61e-07  |g|= 0.00133  |ddm|= 0.00233
+  HOMO = -0.559726777690427  LUMO = -0.113543504367345  gap/eV = 12.14127
+cycle= 7 E= -905.540254573315  delta_E= -2.83e-07  |g|= 0.000161  |ddm|= 0.000661
+  HOMO = -0.559737195504877  LUMO = -0.113544528732303  gap/eV = 12.14152
+cycle= 8 E= -905.54025458128  delta_E= -7.97e-09  |g|= 4.02e-05  |ddm|= 0.000188
+  HOMO = -0.559736518585075  LUMO = -0.113544981689374  gap/eV = 12.14149
+cycle= 9 E= -905.540254582055  delta_E= -7.75e-10  |g|= 7.27e-06  |ddm|= 6.21e-05
+converged SCF energy = -905.540254582055
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = supra_k_h2o_4_df_dft_wb97m_v_def2_tzvp
+xyz = supra_k_h2o_4.xyz
+method = df-dft
+xc = wb97m-v
+basis = def2-tzvp
+charge = 1
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 13
+basis_functions = 205
+status = converged
+exchange = density-fitted
+scf_cycles = 9
+energy_hartree = -905.5402545820552
+time_s = 6.335824
+scf_time_s = 6.335824
+kernels_compiled = 1
+gpu_memory_gb = 0.4922
+average_power_w = 43.29
+peak_power_w = 48.85
+gpu_energy_j = 276.796

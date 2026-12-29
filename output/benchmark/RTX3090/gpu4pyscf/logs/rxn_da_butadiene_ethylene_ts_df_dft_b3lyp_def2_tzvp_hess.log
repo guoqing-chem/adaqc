@@ -1,0 +1,160 @@
+System: uname_result(system='Linux', release='6.8.0-151-generic', version='#151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026', machine='x86_64')  Threads 96
+Python 3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]
+numpy 2.1.0  scipy 1.18.0  h5py 3.16.0
+Date: Wed Dec  9 02:08:58 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.12/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.2.0
+    CUDA Path /usr/local/cuda-13.4/targets/x86_64-linux
+    CUDA Build Version 13020
+    CUDA Driver Version 13040
+    CUDA Runtime Version 13020
+CUDA toolkit
+    cuSolver (12, 3, 2)
+    cuBLAS 130700
+    cuTENSOR None
+Device info
+    Device name b'NVIDIA GeForce RTX 3090'
+    Device global memory 23.56 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.12/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 16
+[INPUT] num. electrons = 46
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 C     -1.420000000000  -0.710000000000  -0.550000000000 AA   -2.683411096882  -1.341705548441  -1.039349368511 Bohr   0.0
+[INPUT]  2 C     -0.690000000000  -1.400000000000   0.250000000000 AA   -1.303911025950  -2.645616574391   0.472431531141 Bohr   0.0
+[INPUT]  3 C      0.690000000000  -1.400000000000   0.250000000000 AA    1.303911025950  -2.645616574391   0.472431531141 Bohr   0.0
+[INPUT]  4 C      1.420000000000  -0.710000000000  -0.550000000000 AA    2.683411096882  -1.341705548441  -1.039349368511 Bohr   0.0
+[INPUT]  5 C     -0.700000000000   1.250000000000   0.300000000000 AA   -1.322808287196   2.362157655706   0.566917837370 Bohr   0.0
+[INPUT]  6 C      0.700000000000   1.250000000000   0.300000000000 AA    1.322808287196   2.362157655706   0.566917837370 Bohr   0.0
+[INPUT]  7 H     -2.470000000000  -0.650000000000  -0.300000000000 AA   -4.667623527676  -1.228321980967  -0.566917837370 Bohr   0.0
+[INPUT]  8 H     -1.150000000000  -0.550000000000  -1.580000000000 AA   -2.173185043250  -1.039349368511  -2.985767276813 Bohr   0.0
+[INPUT]  9 H     -1.250000000000  -1.850000000000   1.050000000000 AA   -2.362157655706  -3.495993330445   1.984212430793 Bohr   0.0
+[INPUT] 10 H      1.250000000000  -1.850000000000   1.050000000000 AA    2.362157655706  -3.495993330445   1.984212430793 Bohr   0.0
+[INPUT] 11 H      2.470000000000  -0.650000000000  -0.300000000000 AA    4.667623527676  -1.228321980967  -0.566917837370 Bohr   0.0
+[INPUT] 12 H      1.150000000000  -0.550000000000  -1.580000000000 AA    2.173185043250  -1.039349368511  -2.985767276813 Bohr   0.0
+[INPUT] 13 H     -1.260000000000   1.650000000000  -0.530000000000 AA   -2.381054916952   3.118048105532  -1.001554846019 Bohr   0.0
+[INPUT] 14 H     -1.240000000000   1.380000000000   1.230000000000 AA   -2.343260394461   2.607822051900   2.324363133215 Bohr   0.0
+[INPUT] 15 H      1.260000000000   1.650000000000  -0.530000000000 AA    2.381054916952   3.118048105532  -1.001554846019 Bohr   0.0
+[INPUT] 16 H      1.240000000000   1.380000000000   1.230000000000 AA    2.343260394461   2.607822051900   2.324363133215 Bohr   0.0
+
+nuclear repulsion = 230.389654561402
+number of shells = 106
+number of NR pGTOs = 356
+number of NR cGTOs = 246
+basis = def2-tzvp
+ecp = {}
+CPU time:         4.93
+
+
+******** <class 'gpu4pyscf.df.df_jk.DFRKS'> ********
+method = DFRKS
+initial guess = minao
+damping factor = None
+level_shift factor = None
+DIIS = <class 'gpu4pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 100
+direct_scf = False
+chkfile to save SCF result = /tmp/tmpze8jdqiy
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = b3lyp
+radial grids: 
+    Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+    
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x716e5d12a200>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x716e5d12a2a0>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 183040
+init E= -235.244958755927
+  HOMO = -0.275683648937792  LUMO = -0.113110843845861  gap/eV = 4.42383
+cycle= 1 E= -234.519991476434  delta_E= 0.725  |g|= 0.547  |ddm|= 2.88
+  HOMO = -0.129075494071019  LUMO = 0.0429425013655132  gap/eV = 4.68085
+cycle= 2 E= -234.47096748518  delta_E= 0.049  |g|= 0.695  |ddm|= 1.46
+  HOMO = -0.219366117451828  LUMO = -0.0268791325059908  gap/eV = 5.23784
+cycle= 3 E= -234.598511887124  delta_E= -0.128  |g|= 0.0659  |ddm|= 1.05
+  HOMO = -0.217172611930511  LUMO = -0.0240891680803657  gap/eV = 5.25407
+cycle= 4 E= -234.599274528836  delta_E= -0.000763  |g|= 0.0372  |ddm|=  0.1
+  HOMO = -0.215822666395536  LUMO = -0.0232423653933599  gap/eV = 5.24038
+cycle= 5 E= -234.599579608537  delta_E= -0.000305  |g|= 0.0149  |ddm|= 0.0437
+  HOMO = -0.216510160513944  LUMO = -0.0235068797440372  gap/eV = 5.25189
+cycle= 6 E= -234.59963999662  delta_E= -6.04e-05  |g|= 0.00159  |ddm|= 0.0164
+  HOMO = -0.216397108129434  LUMO = -0.0236033734896148  gap/eV = 5.24618
+cycle= 7 E= -234.599640623949  delta_E= -6.27e-07  |g|= 0.000703  |ddm|= 0.00239
+  HOMO = -0.216446024750821  LUMO = -0.02357504982981  gap/eV = 5.24829
+cycle= 8 E= -234.599640755184  delta_E= -1.31e-07  |g|= 0.000115  |ddm|= 0.000746
+  HOMO = -0.216445175537577  LUMO = -0.023579464163455  gap/eV = 5.24814
+cycle= 9 E= -234.599640758709  delta_E= -3.52e-09  |g|= 9.33e-06  |ddm|= 0.000165
+  HOMO = -0.216444375900811  LUMO = -0.0235788880553475  gap/eV = 5.24814
+cycle= 10 E= -234.599640758732  delta_E= -2.31e-11  |g|= 2.24e-06  |ddm|= 2e-05
+converged SCF energy = -234.599640758732
+
+
+******** <class 'gpu4pyscf.df.hessian.rks.Hessian'> for <class 'gpu4pyscf.df.df_jk.DFRKS'> ********
+Max_memory 4000 MB (current use 1020 MB)
+Solving CPHF equation for atoms [0:16]
+Secondary grids defined for CPHF in Hessian
+tot grids = 68608
+krylov cycle 0, r = 1.861e-01, 45 equations
+Secondary grids defined for CPHF in Hessian
+krylov cycle 1, r = 2.342e-02, 45 equations
+Secondary grids defined for CPHF in Hessian
+krylov cycle 2, r = 1.894e-03, 44 equations
+Secondary grids defined for CPHF in Hessian
+krylov cycle 3, r = 7.169e-05, 10 equations
+Secondary grids defined for CPHF in Hessian
+krylov cycle 4, r = 0.000e+00, 0 equations
+krylov space size 192
+Secondary grids defined for CPHF in Hessian
+harmonic_analysis: Hessian symmetrized, max |H - H^T| = 8.88e-16 Eh/bohr^2
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = rxn_da_butadiene_ethylene_ts_df_dft_b3lyp_def2_tzvp_hess
+xyz = rxn_da_butadiene_ethylene_ts.xyz
+method = df-dft
+xc = b3lyp
+basis = def2-tzvp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = true
+atoms = 16
+basis_functions = 246
+status = converged
+exchange = density-fitted
+scf_cycles = 10
+energy_hartree = -234.59964075873182
+time_s = 23.188693
+scf_time_s = 2.527318
+hessian_time_s = 20.661375
+kernels_compiled = 0
+gpu_memory_gb = 0.5996
+average_power_w = 194.73
+peak_power_w = 217.25
+gpu_energy_j = 4524.059
+imaginary_frequencies = 2
+lowest_frequency_cm1 = -585.9982
+zero_point_energy_hartree = 0.14025733749361147
+frequencies_cm1 = -585.9982, -128.7212, 53.7725, 169.357, 255.436, 318.9245, 450.2198, 545.4677, 573.8654, 640.4547, 774.5817, 784.0769, 847.2116, 932.1013, 942.0773, 949.175, 993.5971, 998.7795, 1007.7328, 1027.3828, 1135.9514, 1160.925, 1206.2062, 1222.6214, 1369.1827, 1406.4429, 1463.0984, 1476.8932, 1518.0177, 1537.0561, 1877.5111, 1903.277, 3150.7604, 3158.6753, 3158.9389, 3161.9538, 3210.4009, 3214.6338, 3228.7131, 3233.2052, 3252.0857, 3255.0909

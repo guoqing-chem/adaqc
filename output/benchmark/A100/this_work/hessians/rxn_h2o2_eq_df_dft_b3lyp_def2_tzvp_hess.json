@@ -1,0 +1,13 @@
+{
+ "task_id": "rxn_h2o2_eq_df_dft_b3lyp_def2_tzvp_hess",
+ "imaginary_frequencies": 0,
+ "zero_point_energy_hartree": 0.025967748015516167,
+ "frequencies_cm1": [
+  238.4776,
+  912.2617,
+  1272.8447,
+  1391.3706,
+  3777.5112,
+  3806.0581
+ ]
+}

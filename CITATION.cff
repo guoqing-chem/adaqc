@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use AdaQC in your research, please cite it. The article is in preparation."
+type: software
+title: "AdaQC: Hardware-adaptive quantum chemistry on GPUs"
+version: "1.0"
+license: PolyForm-Noncommercial-1.0.0
+authors:
+  - family-names: Zhang
+    given-names: Guoqing

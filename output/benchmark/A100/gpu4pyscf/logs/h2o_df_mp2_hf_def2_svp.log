@@ -1,0 +1,116 @@
+System: uname_result(system='Linux', release='6.8.0-138-generic', version='#138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC ', machine='x86_64')  Threads 30
+Python 3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]
+numpy 2.1.0  scipy 1.18.0  h5py 3.16.0
+Date: Tue Dec 15 01:54:01 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.12/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.0.1
+    CUDA Path /usr/local/cuda/targets/x86_64-linux
+    CUDA Build Version 13000
+    CUDA Driver Version 13040
+    CUDA Runtime Version 13000
+CUDA toolkit
+    cuSolver (12, 3, 2)
+    cuBLAS 130700
+    cuTENSOR None
+Device info
+    Device name b'NVIDIA A100-SXM4-80GB'
+    Device global memory 79.44 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.12/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 3
+[INPUT] num. electrons = 10
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 O      0.005826501800   0.397772277700   0.000000000000 AA    0.011010492666   0.751680664797   0.000000000000 Bohr   0.0
+[INPUT]  2 H     -0.766299519200  -0.187704052200   0.000000000000 AA   -1.448096220674  -0.354709251129   0.000000000000 Bohr   0.0
+[INPUT]  3 H      0.760473017400  -0.210068225400   0.000000000000 AA    1.437085728008  -0.396971413479   0.000000000000 Bohr   0.0
+
+nuclear repulsion = 9.08426430237009
+number of shells = 12
+number of NR pGTOs = 38
+number of NR cGTOs = 24
+basis = def2-svp
+ecp = {}
+CPU time:         6.95
+
+
+******** <class 'gpu4pyscf.df.df_jk.DFRHF'> ********
+method = DFRHF
+initial guess = minao
+damping factor = None
+level_shift factor = None
+DIIS = <class 'gpu4pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 100
+direct_scf = False
+chkfile to save SCF result = /tmp/tmptgiiq3rs
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+init E= -75.7848558871364
+  HOMO = -0.476531994727164  LUMO = 0.0966570062983444  gap/eV = 15.59727
+cycle= 1 E= -75.9200977590608  delta_E= -0.135  |g|= 0.451  |ddm|= 1.33
+  HOMO = -0.411224559580428  LUMO = 0.17427718819607  gap/eV = 15.93231
+cycle= 2 E= -75.9502492691626  delta_E= -0.0302  |g|= 0.236  |ddm|= 0.423
+  HOMO = -0.50112424839491  LUMO = 0.169721087392207  gap/eV = 18.25463
+cycle= 3 E= -75.9598689643427  delta_E= -0.00962  |g|= 0.0246  |ddm|= 0.149
+  HOMO = -0.495069050081767  LUMO = 0.174429229493429  gap/eV = 18.21798
+cycle= 4 E= -75.9600501486752  delta_E= -0.000181  |g|= 0.00633  |ddm|= 0.0199
+  HOMO = -0.496984363807076  LUMO = 0.174390595913688  gap/eV = 18.26904
+cycle= 5 E= -75.9600666820785  delta_E= -1.65e-05  |g|= 0.00101  |ddm|= 0.00748
+  HOMO = -0.49735270130149  LUMO = 0.174315108216671  gap/eV = 18.27701
+cycle= 6 E= -75.9600671941694  delta_E= -5.12e-07  |g|= 0.000158  |ddm|= 0.00142
+  HOMO = -0.497406386197604  LUMO = 0.174309483953286  gap/eV = 18.27832
+cycle= 7 E= -75.9600672073122  delta_E= -1.31e-08  |g|= 1.68e-05  |ddm|= 0.000266
+  HOMO = -0.497404232725609  LUMO = 0.174308518795753  gap/eV = 18.27823
+cycle= 8 E= -75.9600672074903  delta_E= -1.78e-10  |g|= 4.53e-06  |ddm|= 3.01e-05
+converged SCF energy = -75.9600672074903
+e_corr_os: -0.15282611322982065
+e_corr_ss: -0.05146216175261813
+E(DFMP2) = -76.1643554824728  E_corr = -0.204288274982439
+E(SCS-DFMP2) = -76.1606125972836  E_corr = -0.200545389793324
+E_corr(same-spin) = -0.0514621617526181
+E_corr(oppo-spin) = -0.152826113229821
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = h2o_df_mp2_hf_def2_svp
+xyz = h2o.xyz
+method = df-mp2
+xc = hf
+basis = def2-svp
+charge = 0
+spin = 0
+solvent = none
+grad = false
+hessian = false
+atoms = 3
+basis_functions = 24
+status = converged
+exchange = density-fitted
+scf_cycles = 8
+energy_hartree = -76.16435548247276
+scf_energy_hartree = -75.96006720749031
+correlation_energy_hartree = -0.2042882749824388
+time_s = 0.534327
+scf_time_s = 0.403139
+mp2_time_s = 0.131188
+compile_time_s = 0.396139
+kernels_compiled = 5
+gpu_memory_gb = 0.9277
+average_power_w = 82.42
+peak_power_w = 84.57
+gpu_energy_j = 47.015

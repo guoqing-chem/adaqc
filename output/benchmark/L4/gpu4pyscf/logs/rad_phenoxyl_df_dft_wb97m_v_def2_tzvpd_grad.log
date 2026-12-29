@@ -1,0 +1,203 @@
+System: uname_result(system='Linux', release='6.6.159+', version='#1 SMP Thu Oct 22 03:07:54 UTC 2026', machine='x86_64')  Threads 12
+Python 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]
+numpy 2.4.6  scipy 1.16.3  h5py 3.14.0
+Date: Fri Dec  4 01:11:51 2026
+PySCF version 2.15.1
+PySCF path  /usr/local/lib/python3.13/dist-packages/pyscf/__init__.py
+CUDA Environment
+    CuPy 14.0.1
+    CUDA Path None
+    CUDA Build Version 13000
+    CUDA Driver Version 13000
+    CUDA Runtime Version 13000
+CUDA toolkit
+    cuSolver (12, 0, 4)
+    cuBLAS 130101
+    cuTENSOR None
+Device info
+    Device name b'NVIDIA L4'
+    Device global memory 22.03 GB
+    CuPy memory fraction 0.9
+    Num. Devices 1
+GPU4PySCF 1.9.3
+GPU4PySCF path  /usr/local/lib/python3.13/dist-packages/gpu4pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 12
+[INPUT] num. electrons = 49
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 1
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = angstrom
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 O      2.750632328300  -0.271748647200   0.010192500900 AA    5.197941769862  -0.513530517929   0.019261035225 Bohr   0.0
+[INPUT]  2 C      1.367982180900  -0.135149707300   0.005068502300 AA    2.585111665186  -0.255395932612   0.009578081209 Bohr   0.0
+[INPUT]  3 C      0.551792200200  -1.272351829000   0.006349568200 AA    1.042736136049  -2.404396490899   0.011998944907 Bohr   0.0
+[INPUT]  4 C     -0.840395054800  -1.134334623000   0.001190974600 AA   -1.588116490011  -2.143581771082   0.002250615815 Bohr   0.0
+[INPUT]  5 C     -1.417280731900   0.140020241100  -0.005249428600 AA   -2.678272424914   0.264599907575  -0.009919982364 Bohr   0.0
+[INPUT]  6 C     -0.602153404200   1.276851449900  -0.006535845600 AA   -1.137905018913   2.412899542065  -0.012350958176 Bohr   0.0
+[INPUT]  7 C      0.790127257100   1.139777156900  -0.001379085300 AA    1.493124119473   2.153866669576  -0.002606093519 Bohr   0.0
+[INPUT]  8 H      0.995346490100  -2.259883623900   0.011327923800 AA    1.880932265336  -4.270561122561   0.021406673542 Bohr   0.0
+[INPUT]  9 H     -1.471300840600  -2.013782020200   0.002183868800 AA   -2.780355635576  -3.805496492751   0.004126913924 Bohr   0.0
+[INPUT] 10 H     -2.494369676800   0.246430650500  -0.009240001400 AA   -4.713675542572   0.465686438143  -0.017461072037 Bohr   0.0
+[INPUT] 11 H     -1.048750545500   2.262750591400  -0.011521694900 AA   -1.981851303983   4.275978905944  -0.021772847852 Bohr   0.0
+[INPUT] 12 H      1.418369797100   2.021420360800  -0.002387282900 AA    2.680330459874   3.819930864531  -0.004511310863 Bohr   0.0
+
+nuclear repulsion = 258.633584266269
+number of shells = 117
+number of NR pGTOs = 422
+number of NR cGTOs = 307
+basis = def2-tzvpd
+ecp = {}
+CPU time:         4.62
+XC library gpu4pyscf.dft.libxc version 7.1.2 (CUDA)
+    unable to decode the reference due to https://github.com/NVIDIA/cuda-python/issues/29
+XC functionals = wb97m-v
+radial grids: 
+Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x7868531f16c0>
+grids dens level: 3
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x7868531f1800>
+** Following is NLC and NLC Grids **
+NLC functional = vv10
+radial grids: 
+Treutler-Ahlrichs [JCP 102, 346 (1995); DOI:10.1063/1.469408] (M4) radial grids
+
+becke partition: Becke, JCP 88, 2547 (1988); DOI:10.1063/1.454033
+pruning grids: <function nwchem_prune at 0x7868531f16c0>
+grids dens level: 1
+symmetrized grids: False
+atomic radii adjust function: <function treutler_atomic_radii_adjust at 0x7868531f1800>
+small_rho_cutoff = 0
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao
+tot grids = 147968
+tot grids = 48640
+Create RSH-DF object <gpu4pyscf.df.df.DF object at 0x7868515f7110> for omega=0.3
+init E= -308.134245321746
+
+WARN: 1 small eigenvectors of overlap matrix removed because of linear dependency between AOs.
+The support for low-rank overlap matrix is not fully tested. Please report any bug you encountered to the developers.
+
+alpha HOMO = -0.24827579842  LUMO = -0.0342994490159
+beta HOMO = -0.271762961015  LUMO = -0.237540860549
+  HOMO = -0.248275798420126  LUMO = -0.237540860549034  gap/eV = 0.29211
+cycle= 1 E= -306.598078811601  delta_E= 1.54  |g|= 0.635  |ddm|= 2.46
+alpha HOMO = -0.0967915226385  LUMO = -0.0198322952891
+beta HOMO = -0.092912466021  LUMO = -0.074938686892
+  HOMO = -0.0929124660209823  LUMO = -0.0749386868920376  gap/eV = 0.48909
+cycle= 2 E= -306.204861920233  delta_E= 0.393  |g|=  1.2  |ddm|=  2.9
+alpha HOMO = -0.312740384537  LUMO = 0.026915322436
+beta HOMO = -0.340228176823  LUMO = -0.11265518564
+  HOMO = -0.312740384537425  LUMO = -0.112655185639763  gap/eV = 5.44460
+cycle= 3 E= -306.799525771071  delta_E= -0.595  |g|= 0.0655  |ddm|= 2.15
+alpha HOMO = -0.331835934417  LUMO = 0.0253600596941
+beta HOMO = -0.348424752866  LUMO = -0.0899299317307
+  HOMO = -0.331835934417148  LUMO = -0.0899299317306694  gap/eV = 6.58260
+cycle= 4 E= -306.804893504414  delta_E= -0.00537  |g|= 0.0533  |ddm|= 0.242
+alpha HOMO = -0.336113847091  LUMO = 0.0320230546473
+beta HOMO = -0.358217686464  LUMO = -0.0822975431326
+  HOMO = -0.336113847091353  LUMO = -0.0822975431326202  gap/eV = 6.90669
+cycle= 5 E= -306.807706733302  delta_E= -0.00281  |g|= 0.0311  |ddm|= 0.11
+alpha HOMO = -0.340353449003  LUMO = 0.0331817521336
+beta HOMO = -0.363524265558  LUMO = -0.0762700352109
+  HOMO = -0.340353449002707  LUMO = -0.0762700352108904  gap/eV = 7.18608
+cycle= 6 E= -306.809961551837  delta_E= -0.00225  |g|= 0.0179  |ddm|= 0.124
+alpha HOMO = -0.344360032734  LUMO = 0.0347791242233
+beta HOMO = -0.367457370433  LUMO = -0.0721128569242
+  HOMO = -0.344360032734018  LUMO = -0.0721128569242335  gap/eV = 7.40822
+cycle= 7 E= -306.811021988067  delta_E= -0.00106  |g|= 0.00865  |ddm|= 0.116
+alpha HOMO = -0.344304140269  LUMO = 0.0349764056697
+beta HOMO = -0.366235764973  LUMO = -0.0706028768358
+  HOMO = -0.344304140269256  LUMO = -0.0706028768357868  gap/eV = 7.44779
+cycle= 8 E= -306.81116533562  delta_E= -0.000143  |g|= 0.00311  |ddm|= 0.0336
+alpha HOMO = -0.344116349088  LUMO = 0.0351292229895
+beta HOMO = -0.365964330858  LUMO = -0.0710353308896
+  HOMO = -0.344116349087822  LUMO = -0.071035330889561  gap/eV = 7.43091
+cycle= 9 E= -306.811194233002  delta_E= -2.89e-05  |g|= 0.00187  |ddm|= 0.0121
+alpha HOMO = -0.344268339897  LUMO = 0.0351918845385
+beta HOMO = -0.365800337079  LUMO = -0.071181576639
+  HOMO = -0.344268339897292  LUMO = -0.0711815766390265  gap/eV = 7.43107
+cycle= 10 E= -306.81120405833  delta_E= -9.83e-06  |g|= 0.00109  |ddm|= 0.00785
+alpha HOMO = -0.344114062932  LUMO = 0.035289695792
+beta HOMO = -0.36553450176  LUMO = -0.0709144361149
+  HOMO = -0.344114062932477  LUMO = -0.0709144361149322  gap/eV = 7.43414
+cycle= 11 E= -306.811208551321  delta_E= -4.49e-06  |g|= 0.000638  |ddm|= 0.00717
+alpha HOMO = -0.344043282877  LUMO = 0.0352464816586
+beta HOMO = -0.365591781343  LUMO = -0.0711537659961
+  HOMO = -0.344043282876653  LUMO = -0.0711537659960701  gap/eV = 7.42570
+cycle= 12 E= -306.811209385042  delta_E= -8.34e-07  |g|= 0.000455  |ddm|= 0.00331
+alpha HOMO = -0.344052238485  LUMO = 0.0352789298392
+beta HOMO = -0.365515182431  LUMO = -0.0710428893843
+  HOMO = -0.344052238485449  LUMO = -0.0710428893843212  gap/eV = 7.42896
+cycle= 13 E= -306.811210191233  delta_E= -8.06e-07  |g|= 0.000134  |ddm|= 0.00329
+alpha HOMO = -0.344029732714  LUMO = 0.0352790322611
+beta HOMO = -0.365495258503  LUMO = -0.0710822975715
+  HOMO = -0.344029732713759  LUMO = -0.0710822975714796  gap/eV = 7.42728
+cycle= 14 E= -306.81121026501  delta_E= -7.38e-08  |g|= 5.91e-05  |ddm|= 0.00069
+alpha HOMO = -0.344033844641  LUMO = 0.0352769592908
+beta HOMO = -0.365507090394  LUMO = -0.0710912934715
+  HOMO = -0.344033844641188  LUMO = -0.0710912934715315  gap/eV = 7.42715
+cycle= 15 E= -306.811210277134  delta_E= -1.21e-08  |g|= 2.91e-05  |ddm|= 0.00022
+alpha HOMO = -0.344029846222  LUMO = 0.0352762641264
+beta HOMO = -0.365505100572  LUMO = -0.0710949182435
+  HOMO = -0.344029846222203  LUMO = -0.0710949182434926  gap/eV = 7.42694
+cycle= 16 E= -306.811210279959  delta_E= -2.82e-09  |g|= 1e-05  |ddm|= 0.000112
+alpha HOMO = -0.344029713134  LUMO = 0.03527609168
+beta HOMO = -0.365506337153  LUMO = -0.0710962850608
+  HOMO = -0.344029713133639  LUMO = -0.0710962850607504  gap/eV = 7.42690
+cycle= 17 E= -306.811210280265  delta_E= -3.06e-10  |g|= 3.94e-06  |ddm|= 3.38e-05
+converged SCF energy = -306.811210280265  <S^2> = 0.79442122  2S+1 = 2.0439386
+
+
+******** <class 'gpu4pyscf.df.grad.uks.Gradients'> for <class 'gpu4pyscf.df.df_jk.DFUKS'> ********
+unit = Eh/Bohr
+max_memory 4000 MB (current use 942 MB)
+--------------- DFUKS gradients ---------------
+         x                y                z
+0 O     0.0803600859    -0.0079435267     0.0002963507
+1 C    -0.0849407176     0.0084145783    -0.0003160359
+2 C     0.0242819779     0.0097389045     0.0000471871
+3 C    -0.0145248263    -0.0025020749    -0.0000409132
+4 C    -0.0071629765     0.0006828892    -0.0000247781
+5 C    -0.0137350622     0.0053215265    -0.0000651448
+6 C     0.0219227399    -0.0143301849     0.0001250677
+7 H    -0.0025681861    -0.0023583904    -0.0000003406
+8 H    -0.0006957275    -0.0002103296    -0.0000015844
+9 H    -0.0002410320     0.0000237851    -0.0000009279
+10 H    -0.0006403178     0.0003422212    -0.0000034307
+11 H    -0.0020543749     0.0028153858    -0.0000167739
+----------------------------------------------
+
+
+******** Result (added after the calculation, same values as in results.csv) ********
+task_id = rad_phenoxyl_df_dft_wb97m_v_def2_tzvpd_grad
+xyz = rad_phenoxyl.xyz
+method = df-dft
+xc = wb97m-v
+basis = def2-tzvpd
+charge = 0
+spin = 1
+solvent = none
+grad = true
+hessian = false
+atoms = 12
+basis_functions = 307
+status = converged
+exchange = density-fitted
+scf_cycles = 17
+energy_hartree = -306.8112102802647
+time_s = 24.928647
+scf_time_s = 20.927741
+gradient_time_s = 4.000906
+kernels_compiled = 0
+gpu_memory_gb = 0.7344
+average_power_w = 53.42
+peak_power_w = 55.92
+gpu_energy_j = 1334.837
+gradient_rms = 0.020875691667992913
+gradient_max = 0.08494071763767597
