@@ -148,6 +148,8 @@ To run other tasks, set `run` to `true` in `tasks/task.json`. Our own results ar
 
 Please cite AdaQC as: *AdaQC*, version 1.0; 2026. https://github.com/guoqing-chem/adaqc, and/or Guoqing, Zhang. Adaptively Breaking the FP64 and Memory Walls for Quantum Chemistry on GPUs. *ChemRxiv* **2026**. https://doi.org/10.26434/chemrxiv.15014946/v1
 
+When you use AdaQC, please also give sincere respect to the contributors of [PySCF](https://github.com/pyscf/pyscf), [GPU4PySCF](https://github.com/pyscf/gpu4pyscf), [JoltQC](https://github.com/ByteDance-Seed/joltqc) and the other projects it builds on by citing their work.
+
 ## License
 
 AdaQC is free for academic and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Companies need a paid license for commercial use. To get one, contact the author, Guoqing Zhang, at [z.guoqing@outlook.com](mailto:z.guoqing@outlook.com).
