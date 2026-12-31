@@ -152,4 +152,6 @@ When you use AdaQC, please also give sincere respect to the contributors of [PyS
 
 ## License
 
-AdaQC is source-available and free for academic and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](https://github.com/guoqing-chem/adaqc/blob/main/LICENSE).
+AdaQC is open source under the [Apache License 2.0](https://github.com/guoqing-chem/adaqc/blob/main/LICENSE). You can use, change and share it for free, including for commercial purposes. If you share it, keep the license and the [NOTICE](https://github.com/guoqing-chem/adaqc/blob/main/NOTICE) file, which also lists the parts by others.
+
+Version 1.0 on PyPI still shows the earlier noncommercial license. You can use it under the Apache License 2.0 as well.

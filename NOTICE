@@ -1,11 +1,11 @@
-Required Notice: Copyright 2026 Guoqing Zhang
+AdaQC
+Copyright 2026 Guoqing Zhang
 
-AdaQC is free for academic and other noncommercial use under the PolyForm
-Noncommercial License 1.0.0 (see LICENSE). Commercial use needs a separate paid
-license from the author, z.guoqing@outlook.com.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
 
-The license covers everything in this folder and in the adaqc package on PyPI,
-except for the parts by others listed below.
+The license covers everything in this folder and in the adaqc and adaqc-cuda12
+packages on PyPI, including version 1.0, except for the parts by others listed
+below.
 
 
 JoltQC
